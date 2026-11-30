@@ -1071,3 +1071,4 @@ body.has-cartbar{padding-bottom:84px}
 .igb .ord-off{grid-column:1/-1}
 .iglinks{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
 .cartbar .cb1{font-style:normal;white-space:nowrap}
+.oos{opacity:.55;cursor:not-allowed;pointer-events:none}
