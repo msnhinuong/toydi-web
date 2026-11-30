@@ -90,6 +90,21 @@
     save(); render();
   });
   document.addEventListener('td:cart', render);
+
+  /* gợi ý sửa email gõ nhầm tên miền (gmial.com, gmail.con…) */
+  (() => {
+    const inp = document.getElementById('co-contact'); if (!inp) return;
+    const DOM = ['gmail.com', 'yahoo.com', 'icloud.com', 'hotmail.com', 'outlook.com', 'yahoo.com.vn'];
+    const lev = (a, b) => { const m = Array.from({ length: a.length + 1 }, (_, i) => [i]); for (let j = 1; j <= b.length; j++) m[0][j] = j; for (let i = 1; i <= a.length; i++) for (let j = 1; j <= b.length; j++) m[i][j] = Math.min(m[i - 1][j] + 1, m[i][j - 1] + 1, m[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); return m[a.length][b.length]; };
+    const box = document.createElement('small'); box.className = 'co-sug'; box.hidden = true; inp.insertAdjacentElement('afterend', box);
+    const check = () => {
+      const v = inp.value.trim().toLowerCase(); const at = v.lastIndexOf('@'); box.hidden = true;
+      if (at < 1) return; const d = v.slice(at + 1); if (!d || DOM.includes(d)) return;
+      const best = DOM.map((x) => [x, lev(d, x)]).sort((a, b) => a[1] - b[1])[0];
+      if (best[1] > 0 && best[1] <= 2) { const fix = v.slice(0, at + 1) + best[0]; box.innerHTML = `Có phải ý bạn là <button type="button" class="linkbtn">${fix}</button>?`; box.hidden = false; box.querySelector('button').onclick = () => { inp.value = fix; box.hidden = true; inp.dispatchEvent(new Event('input', { bubbles: true })); }; }
+    };
+    inp.addEventListener('blur', check); inp.addEventListener('change', check);
+  })();
   const f = $('#co-form');
   const MEM = 'td_buyer';
   try { const m = JSON.parse(localStorage.getItem(MEM) || 'null'); if (m) { ['phone', 'contact', 'ig', 'addr', 'name'].forEach((k) => { if (m[k]) f.elements[k].value = m[k]; }); f.remember.checked = true; } } catch (e) {}
