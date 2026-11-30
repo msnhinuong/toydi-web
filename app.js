@@ -7,13 +7,13 @@
   const IG = 'https://ig.me/m/toydi.vn';
   const track = window.tdTrack = (n, p) => { try { if (window.gtag) gtag('event', n, p || {}); } catch (e) {} };
 
-  /* ngày nhận dự kiến trên trang sản phẩm (HN 1–2 ngày, tỉnh 3–4 ngày, bỏ qua Chủ nhật) */
+  /* ngày nhận dự kiến trên trang sản phẩm (HN/HCM 1–2 ngày, tỉnh 3–4 ngày, bỏ qua Chủ nhật) */
   (() => {
     const el = document.querySelector('[data-eta]'); if (!el || document.querySelector('.pinfo .oos')) return;
     const T = ['Chủ nhật', 'thứ Hai', 'thứ Ba', 'thứ Tư', 'thứ Năm', 'thứ Sáu', 'thứ Bảy'];
     const add = (n) => { const d = new Date(); if (d.getHours() >= 17) n++; let k = 0; while (k < n) { d.setDate(d.getDate() + 1); if (d.getDay() !== 0) k++; } return d; };
     const f = (d) => `${T[d.getDay()]} ${d.getDate()}/${d.getMonth() + 1}`;
-    el.innerHTML = `<b>Đặt hôm nay, nhận dự kiến:</b> Hà Nội ${f(add(2))} · tỉnh khác ${f(add(4))}`;
+    el.innerHTML = `<b>Đặt hôm nay, nhận dự kiến:</b> Hà Nội/HCM ${f(add(2))} · tỉnh khác ${f(add(4))}`;
     el.hidden = false;
   })();
   const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
