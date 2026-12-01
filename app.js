@@ -7,6 +7,19 @@
   const IG = 'https://ig.me/m/toydi.vn';
   const track = window.tdTrack = (n, p) => { try { if (window.gtag) gtag('event', n, p || {}); } catch (e) {} };
 
+  /* chọn loại hộp (3c/10c…) trên trang sản phẩm */
+  (() => {
+    const box = document.querySelector('.vsel'); if (!box) return;
+    const fmt = (n) => (+n).toLocaleString('vi-VN') + 'đ';
+    const base = box.querySelector('[data-vslug]').dataset.vslug;
+    box.addEventListener('click', (ev) => {
+      const b = ev.target.closest('[data-vslug]'); if (!b) return;
+      box.querySelectorAll('[data-vslug]').forEach((x) => x.setAttribute('aria-checked', x === b));
+      document.querySelectorAll('[data-vprice]').forEach((x) => { x.textContent = fmt(b.dataset.vp); });
+      document.querySelectorAll('[data-buy],[data-add]').forEach((x) => { if ((x.dataset.slug || '').split('~')[0] === base) { x.dataset.slug = b.dataset.vslug; x.dataset.n = b.dataset.vn; x.dataset.p = b.dataset.vp; } });
+      track && track('select_item', { item_id: b.dataset.vslug, price: +b.dataset.vp });
+    });
+  })();
   /* ngày nhận dự kiến trên trang sản phẩm (HN/HCM 1–2 ngày, tỉnh 3–4 ngày, bỏ qua Chủ nhật) */
   (() => {
     const el = document.querySelector('[data-eta]'); if (!el || document.querySelector('.pinfo .oos')) return;
@@ -246,7 +259,7 @@
     render();
   }
   function card(p) {
-    return `<a class="card" href="${ROOT}san-pham/${p.slug}/index.html"><div class="ph"><img src="${ROOT}${p.img}" alt="${p.name}" width="600" height="600" loading="lazy">${p.label ? `<span class="tag">${p.label}</span>` : ''}${p.noimg ? `<span class="ph-name">${p.name}<small>Ảnh đang cập nhật</small></span>` : ''}</div><h3>${p.name}</h3><p class="short">${p.short}</p><div class="row"><span class="price">${p.price.toLocaleString('vi-VN')}đ</span><span class="dm ord-off" data-dm="${p.name}">Nhắn tin đặt</span>${p.oos ? `<span class="dm ord-on oos" aria-disabled="true">Tạm hết hàng</span>` : `<span class="dm ord-on" role="button" tabindex="0" data-add data-slug="${p.slug}" data-n="${p.name}" data-p="${p.price}" data-img="${p.img}">+ Thêm vào giỏ</span>`}</div></a>`;
+    return `<a class="card" href="${ROOT}san-pham/${p.slug}/index.html"><div class="ph"><img src="${ROOT}${p.img}" alt="${p.name}" width="600" height="600" loading="lazy">${p.label ? `<span class="tag">${p.label}</span>` : ''}${p.noimg ? `<span class="ph-name">${p.name}<small>Ảnh đang cập nhật</small></span>` : ''}</div><h3>${p.name}</h3><p class="short">${p.short}</p><div class="row"><span class="price">${p.variants ? 'từ ' : ''}${p.price.toLocaleString('vi-VN')}đ</span><span class="dm ord-off" data-dm="${p.name}">Nhắn tin đặt</span>${p.oos ? `<span class="dm ord-on oos" aria-disabled="true">Tạm hết hàng</span>` : `<span class="dm ord-on" role="button" tabindex="0" data-add data-slug="${p.slug}" data-n="${p.name}" data-p="${p.price}" data-img="${p.img}">+ Thêm vào giỏ</span>`}</div></a>`;
   }
   window.toydiCard = card;
 })();
