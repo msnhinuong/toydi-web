@@ -82,7 +82,9 @@
     const ks = new Set(ls.map((x) => KIND[x.slug]));
     const hint = ks.has('toy') && !t.disc ? '<p class="co-hint">Thêm 1 gel bôi trơn hoặc bao cao su để được <b>giảm 5%</b> cả đơn.</p>' : t.disc ? '<p class="co-hint ok">Đã áp dụng <b>giảm 5%</b> combo đồ chơi + gel/bao cao su.</p>' : '';
     $('#co-free').innerHTML = hint + (t.sub ? (left > 0 ? `Thêm <b>${vnd(left)}</b> nữa để được miễn phí ship` : '<b>Đơn được miễn phí ship</b>') + `<i><span style="width:${Math.min(100, (t.sub / FREE) * 100)}%"></span></i>` : '');
-    const ups = UPS.filter((s) => P[s] && !cart[s] && !OOS.has(s)).slice(0, 2);
+    // chỉ 1 món đồ chơi dưới 400K → gợi ý gel Vanessa (rẻ) thay vì Sagami, hợp ngân sách khách
+    const toys = ls.filter((x) => KIND[x.slug] === 'toy'), cheap1 = toys.length === 1 && toys[0].qty === 1 && toys[0].p < 400000;
+    const ups = (cheap1 ? ['gel-vanessa', ...UPS.filter((s) => s !== 'gel-vanessa' && s !== 'gel-sagami')] : UPS).filter((s) => P[s] && !cart[s] && !OOS.has(s)).slice(0, 2);
     $('#co-ups').innerHTML = ls.length && ups.length ? `<p class="co-h3">Thường mua kèm</p><div class="co-upg">${ups.map((s) => { const p = P[s]; return `<div class="co-up"><img src="${R}${p.img}" alt="" width="300" height="300" loading="lazy"><div><b>${esc(p.name)}</b><small>${vnd(p.price)}</small></div><button type="button" class="pill" data-add data-slug="${s}" data-n="${esc(p.name)}" data-p="${p.price}" data-img="${p.img}">+ Thêm</button></div>`; }).join('')}</div>` : '';
     $('#co-sum').innerHTML = t.sub ? `<p><span>Tạm tính</span><span>${vnd(t.sub)}</span></p>${t.disc ? `<p class="co-disc"><span>Combo đồ chơi + gel/bao cao su (−5%)</span><span>−${vnd(t.disc)}</span></p>` : ''}<p><span>Phí ship</span><span>${t.ship ? vnd(t.ship) : 'Miễn phí'}</span></p><p class="tot"><span>Tổng</span><span>${vnd(t.tot)}</span></p>` : '';
     $('#co-form').hidden = !ls.length;
