@@ -901,6 +901,7 @@ header.site nav a{white-space:nowrap}
 .qpw .qpics{max-width:none;margin-top:0;flex:1;min-height:420px}
 @media (max-width:760px){.quiz{grid-template-columns:1fr;grid-template-areas:"intro" "pics" "wiz"}.qpw .qpics{min-height:0}}
 @media(min-width:701px){.reels.vgrid{grid-template-columns:repeat(4,minmax(0,1fr));max-width:none;gap:32px 22px}.reels.vgrid .reel figcaption b{font-size:22px}}
+@media(min-width:1100px){.reels.vgrid{grid-template-columns:repeat(6,minmax(0,1fr));gap:28px 16px}.reels.vgrid .reel figcaption b{font-size:18px}.reels.vgrid .reel .rl-t{font-size:13px}.reels.vgrid .rl-play::after{width:46px;height:46px;margin:-23px 0 0 -23px;background-size:21px}.reels.vgrid .rl-v{border-radius:12px}}
 @media(max-width:760px){header.site nav{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}}
 .afaq{margin-top:34px}.afaq h2{font:500 clamp(26px,2.6vw,32px)/1.2 var(--serif);margin:0 0 14px;color:#F1E6E3}
 @media(max-width:700px){.ball .post h3{font-size:17px;line-height:1.25}}
