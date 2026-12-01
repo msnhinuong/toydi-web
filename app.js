@@ -270,8 +270,9 @@
   const ch = document.querySelectorAll('.bchips button'); if (!ch.length) return;
   ch.forEach(b => b.onclick = () => {
     ch.forEach(x => x.setAttribute('aria-pressed', x === b));
-    document.querySelectorAll('.ball .post').forEach(p => p.hidden = !(b.dataset.bc === 'all' || p.dataset.cat === b.dataset.bc));
+    document.querySelectorAll('.ball .post').forEach(p => p.hidden = !(b.dataset.bc === 'all' || (b.dataset.bc === 'vis' ? p.dataset.vis === '1' : p.dataset.cat === b.dataset.bc)));
   });
+  if (location.hash === '#tuong-tac') { const v = document.querySelector('.bchips [data-bc="vis"]'); if (v) { v.click(); setTimeout(() => document.getElementById('tuong-tac').scrollIntoView({ block: 'start' }), 60); } }
 })();
 /* video sản phẩm: chạm để phát / dừng, chỉ một video phát cùng lúc */
 document.addEventListener('click', ev => {
