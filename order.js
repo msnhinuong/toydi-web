@@ -169,12 +169,25 @@
     return !first;
   };
   ['phone', 'contact', 'ig', 'addr'].forEach((n) => f.elements[n].addEventListener('blur', () => { if (f.elements[n].closest('.co-f').classList.contains('bad')) check(); }));
+  // phễu đặt hàng: xem giỏ → bắt đầu điền → đủ địa chỉ → chọn thanh toán → bấm đặt → lỗi/thành công
+  const fv = () => ({ currency: 'VND', value: totals().tot });
+  if (lines().length) track('view_cart', { ...fv(), items_n: lines().length });
+  let fStart = false, shipT = false;
+  f.addEventListener('focusin', () => { if (!fStart) { fStart = true; track('checkout_form_start', fv()); } });
+  const shipChk = () => {
+    if (shipT) return;
+    const ph = f.phone.value.replace(/[\s.\-]/g, ''), ad = f.addr.value.trim();
+    if (/^(0|\+84)\d{9}$/.test(ph) && /@/.test(f.contact.value) && ad.length >= 12) { shipT = true; track('add_shipping_info', fv()); }
+  };
+  ['phone', 'contact', 'addr'].forEach((n) => f.elements[n].addEventListener('blur', shipChk));
+  f.addEventListener('change', (ev) => { if (ev.target.name === 'pay') track('add_payment_info', { ...fv(), payment_type: ev.target.value }); });
 
   const ERR = { phone: 'Số điện thoại chưa đúng, bạn xem lại giúp Toydi nhé.', contact: 'Email chưa đúng, bạn xem lại giúp Toydi nhé.', addr: 'Địa chỉ còn thiếu, bạn ghi rõ hơn giúp Toydi nhé.', receipt: 'Ảnh chuyển khoản chưa gửi được, bạn chọn lại ảnh giúp Toydi nhé.', items: 'Giỏ hàng có món không còn bán, bạn tải lại trang giúp Toydi nhé.', busy: 'Bạn vừa gửi đơn rồi. Đợi vài phút hoặc nhắn Instagram nếu cần sửa đơn.', server: 'Hệ thống đang bận.' };
   f.addEventListener('submit', async (ev) => {
     ev.preventDefault();
-    if (!check()) return;
-    if (isCK() && !receipt) { $('#co-rc-er').textContent = 'Bạn tải ảnh chụp giao dịch chuyển khoản lên trước nhé.'; $('#co-rc').scrollIntoView({ block: 'center', behavior: 'smooth' }); return; }
+    shipChk(); track('checkout_submit', { ...fv(), payment_type: f.pay.value });
+    if (!check()) { track('checkout_invalid', { fields: [...f.querySelectorAll('.co-f.bad [name]')].map((x) => x.name).join(',') || 'unknown' }); return; }
+    if (isCK() && !receipt) { track('checkout_invalid', { fields: 'receipt' }); $('#co-rc-er').textContent = 'Bạn tải ảnh chụp giao dịch chuyển khoản lên trước nhé.'; $('#co-rc').scrollIntoView({ block: 'center', behavior: 'smooth' }); return; }
     const b = $('#co-submit'); b.disabled = true; b.textContent = 'Đang gửi đơn…';
     $('#co-fail').hidden = true;
     const payload = { phone: f.phone.value.trim(), contact: f.contact.value.trim(), ig: f.ig.value.trim(), addr: f.addr.value.trim(), name: f.name.value.trim(), note: f.note.value.trim(), pay: f.pay.value, website: f.website.value, ref: isCK() ? REF : '', receipt: isCK() ? receipt : '', items: lines().map((x) => ({ slug: x.slug, qty: x.qty })) };
