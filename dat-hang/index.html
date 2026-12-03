@@ -12,6 +12,7 @@
 <div id="co-main">
 <div class="crumbs"><a href="../index.html">Trang chủ</a> / <a href="../san-pham/index.html">Sản phẩm</a> / Đặt hàng</div>
 <h1 class="co-h1">Giỏ hàng <em>& đặt hàng</em></h1>
+<div class="co-top"><span><b>Ship 35.000đ</b>, miễn phí từ 500.000đ</span><span data-eta hidden></span><span><b>Hộp kín</b>, COD kiểm tra rồi mới trả</span></div>
 <div class="co-grid">
  <div class="co-cart">
   <div id="co-items"></div>
@@ -20,12 +21,14 @@
  </div>
  <form class="co-form" id="co-form" novalidate hidden>
   <h2 class="co-h2">Thông tin giao hàng</h2>
-  <p class="co-reqnote">Mục có dấu <i class="req">*</i> là bắt buộc.</p>
   <div class="co-f"><label for="co-phone">Số điện thoại <i class="req" aria-hidden="true">*</i></label><input id="co-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="Ví dụ: 0901 234 567…" required><small>Chỉ để shipper gọi khi giao, Toydi không gọi hay nhắn quảng cáo.</small><span class="co-er" aria-live="polite"></span></div>
   <div class="co-f"><label for="co-contact">Email <i class="req" aria-hidden="true">*</i></label><input id="co-contact" name="contact" type="email" inputmode="email" autocomplete="email" spellcheck="false" autocapitalize="off" placeholder="Ví dụ: vy.nguyen@gmail.com…" required><small>Toydi gửi xác nhận đơn qua email này.</small><span class="co-er" aria-live="polite"></span></div>
-  <div class="co-f"><label for="co-ig">Instagram (không bắt buộc)</label><input id="co-ig" name="ig" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="Ví dụ: @vy.nguyen…"><span class="co-er" aria-live="polite"></span></div>
   <div class="co-f"><label for="co-addr">Địa chỉ nhận hàng (trước sáp nhập) <i class="req" aria-hidden="true">*</i></label><textarea id="co-addr" name="addr" rows="2" autocomplete="street-address" placeholder="Ví dụ: 12 Bạch Đằng, P. Thạch Thang, Q. Hải Châu, Đà Nẵng…" required></textarea><small>Ghi theo địa chỉ cũ trước sáp nhập: số nhà, đường, phường/xã, quận/huyện, tỉnh/thành.</small><span class="co-er" aria-live="polite"></span></div>
-  <div class="co-f"><label for="co-name">Tên người nhận (không bắt buộc)</label><input id="co-name" name="name" autocomplete="name" placeholder="Ví dụ: Vy…"></div>
+  <details class="co-more"><summary>Thêm tên người nhận, Instagram, ghi chú <small>(không bắt buộc)</small></summary>
+  <div class="co-f"><label for="co-name">Tên người nhận</label><input id="co-name" name="name" autocomplete="name" placeholder="Ví dụ: Vy…"></div>
+  <div class="co-f"><label for="co-ig">Instagram </label><input id="co-ig" name="ig" autocomplete="off" spellcheck="false" autocapitalize="off" placeholder="Ví dụ: @vy.nguyen…"><span class="co-er" aria-live="polite"></span></div>
+  <div class="co-f"><label for="co-note">Ghi chú</label><textarea id="co-note" name="note" rows="2" placeholder="Ví dụ: giao giờ hành chính, gọi trước 15 phút…"></textarea></div>
+  </details>
   <div class="co-f"><span class="co-lg" id="co-lgp">Thanh toán</span><div class="co-chips" role="radiogroup" aria-labelledby="co-lgp"><label><input type="radio" name="pay" value="cod" checked>Khi nhận hàng (COD)</label><label><input type="radio" name="pay" value="ck">Chuyển khoản</label></div></div>
   <div class="co-bank" id="co-bank" hidden>
    <p class="co-bstep"><b>Bước 1.</b> Chuyển khoản trước, quét mã hoặc chép thông tin bên dưới</p>
@@ -36,7 +39,6 @@
    <span class="co-er" id="co-rc-er" aria-live="polite"></span>
    <small>Chỉ khi có ảnh chuyển khoản, nút xác nhận đơn mới bấm được. Toydi đối chiếu rồi gửi hàng, không thu thêm khi&nbsp;nhận.</small>
   </div>
-  <div class="co-f"><label for="co-note">Ghi chú (không bắt buộc)</label><textarea id="co-note" name="note" rows="2" placeholder="Ví dụ: giao giờ hành chính, gọi trước 15 phút…"></textarea></div>
   <input class="co-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
   <div class="co-sum" id="co-sum"></div>
   <p class="co-ship"><b>Đơn qua website giao tiêu chuẩn, 1–4 ngày.</b> Cần giao hỏa tốc trong ngày ở Hà Nội, TP.HCM hoặc Đà Nẵng? <a href="https://www.instagram.com/toydi.vn/" target="_blank" rel="noopener">Nhắn Instagram @toydi.vn</a> để&nbsp;đặt.</p>

@@ -154,7 +154,7 @@
   $$('.co-copy').forEach((b) => b.addEventListener('click', () => copy(b)));
   function copy(b) { const txt = b.dataset.copy; const ok = () => { const o = b.textContent; b.textContent = 'Đã chép'; setTimeout(() => { b.textContent = o; }, 1200); }; try { navigator.clipboard.writeText(txt).then(ok, ok); } catch (e) { ok(); } }
 
-  const setErr = (name, msg) => { const w = f.elements[name].closest('.co-f'); w.classList.toggle('bad', !!msg); $('.co-er', w).textContent = msg || ''; return msg ? f.elements[name] : null; };
+  const setErr = (name, msg) => { const w = f.elements[name].closest('.co-f'); if (msg) { const d = w.closest('details'); if (d) d.open = true; } w.classList.toggle('bad', !!msg); $('.co-er', w).textContent = msg || ''; return msg ? f.elements[name] : null; };
   const check = () => {
     const bad = [];
     const ph = f.phone.value.replace(/[\s.\-]/g, '');
@@ -169,6 +169,7 @@
     return !first;
   };
   ['phone', 'contact', 'ig', 'addr'].forEach((n) => f.elements[n].addEventListener('blur', () => { if (f.elements[n].closest('.co-f').classList.contains('bad')) check(); }));
+  { const d = f.querySelector('.co-more'); if (d && ['name', 'ig', 'note'].some((n) => f.elements[n].value.trim())) d.open = true; }
   // phễu đặt hàng: xem giỏ → bắt đầu điền → đủ địa chỉ → chọn thanh toán → bấm đặt → lỗi/thành công
   const fv = () => ({ currency: 'VND', value: totals().tot });
   if (lines().length) track('view_cart', { ...fv(), items_n: lines().length });
