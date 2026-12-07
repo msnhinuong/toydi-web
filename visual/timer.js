@@ -6,7 +6,7 @@
   const MAX = 168;
   const LANES = [
     { name: 'Levonorgestrel', sub: 'hiệu quả nhất khi uống sớm', end: 72, fade: true },
-    { name: 'Ulipristal acetate · vòng tránh thai chứa đồng', sub: 'đến 120 giờ', end: 120 },
+    { name: 'Thuốc ulipristal acetate · đặt vòng chứa đồng', sub: 'đến 120 giờ', end: 120 },
     { name: 'PEP phòng HIV', sub: 'càng sớm càng tốt', end: 72, fade: true },
   ];
   const lanes = q('lanes');
@@ -35,7 +35,7 @@
     rows.forEach(({ L, row, past, nw }) => { nw.style.left = pct + '%'; past.style.width = Math.min(t, L.end) / MAX * 100 + '%'; row.classList.toggle('over', t > L.end); });
     const ok = LANES.filter((L) => t <= L.end).map((L) => L.name.split(' · ')[0]);
     status.textContent = t > 120 ? `Giờ thứ ${h}: đã qua các mốc tránh thai khẩn cấp và PEP. Hãy đến cơ sở y tế để được tư vấn, và xét nghiệm sau khoảng 2 tuần.`
-      : t > 72 ? `Giờ thứ ${h}: levonorgestrel và PEP đã qua mốc 72 giờ. Ulipristal acetate hoặc vòng tránh thai chứa đồng vẫn còn đến giờ thứ 120.`
+      : t > 72 ? `Giờ thứ ${h}: levonorgestrel và PEP đã qua mốc 72 giờ. Thuốc ulipristal acetate, hoặc để bác sĩ đặt vòng tránh thai chứa đồng, vẫn còn kịp đến giờ thứ 120.`
       : `Giờ thứ ${h}: còn kịp ${ok.length === 3 ? 'cả ba lựa chọn' : ok.join(', ')}. Càng sớm càng tốt.`;
   };
   const tick = (ts) => {
