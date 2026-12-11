@@ -5,7 +5,7 @@
   // ---- phần chạy ngay, trước code chính của app.js (slide Noel, lọc Quà Noel, dòng thông báo)
   /* ---- Noel extras (chạy ngay, trước app.js) ---- */
 (function(){
-  var GIFT=['co-zung','coc-grenade','coc-moon','coc-otouch','gel-sagami','gel-vanessa','kep-ti-no-chuong','nhan-ciu','okamoto-0-01-l','quan-lot-zung-mini','set-vong-doi','son-zung','tai-tho-heat','thien-nga-swan','trung-luoi-rung-galaku','trung-tenga','trung-zung-lilo-dieu-khien','trung-zung-whale','vong-rung-erocome'];
+  var GIFT=['co-zung','coc-grenade','coc-moon','coc-otouch','gel-sagami','gel-vanessa','kep-ti-no-chuong','nhan-ciu','sagami-0-02','quan-lot-zung-mini','set-vong-doi','son-zung','tai-tho-heat','thien-nga-swan','trung-luoi-rung-galaku','trung-tenga','trung-zung-lilo-dieu-khien','trung-zung-whale','vong-rung-erocome'];
   var R=(document.querySelector('link[rel=stylesheet][href$="style.css"]')||{getAttribute:function(){return 'style.css'}}).getAttribute('href').replace('style.css','');
   var now=Date.now();
   // 1) dòng thông báo theo ngày
@@ -92,7 +92,7 @@ body .pill.solid:not(.oos):hover{background:linear-gradient(135deg,#B3202A,#8E15
 `;document.head.appendChild(st2);
   var runX=function(){
   var GIFT_SVG='<svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="9.5" rx="1"/><rect x="3" y="7.5" width="18" height="3.5" rx="1"/><path d="M12 7.5v13"/><path d="M12 7.5c-1.2-2.8-4.6-3.6-5-1.6-.3 1.6 2.6 1.6 5 1.6zM12 7.5c1.2-2.8 4.6-3.6 5-1.6.3 1.6-2.6 1.6-5 1.6z"/></svg>';
-  var GIFT=['co-zung','coc-grenade','coc-moon','coc-otouch','gel-sagami','gel-vanessa','kep-ti-no-chuong','nhan-ciu','okamoto-0-01-l','quan-lot-zung-mini','set-vong-doi','son-zung','tai-tho-heat','thien-nga-swan','trung-luoi-rung-galaku','trung-tenga','trung-zung-lilo-dieu-khien','trung-zung-whale','vong-rung-erocome'];
+  var GIFT=['co-zung','coc-grenade','coc-moon','coc-otouch','gel-sagami','gel-vanessa','kep-ti-no-chuong','nhan-ciu','sagami-0-02','quan-lot-zung-mini','set-vong-doi','son-zung','tai-tho-heat','thien-nga-swan','trung-luoi-rung-galaku','trung-tenga','trung-zung-lilo-dieu-khien','trung-zung-whale','vong-rung-erocome'];
   function tagCards(root){(root||document).querySelectorAll('a.card').forEach(function(c){var m=c.getAttribute('href').match(/san-pham\/([a-z0-9-]+)\//);if(m&&GIFT.indexOf(m[1])>=0){var ph=c.querySelector('.ph');if(ph&&!ph.querySelector('.xm-gift'))ph.insertAdjacentHTML('beforeend','<span class="xm-gift">'+GIFT_SVG+'QUÀ NOEL</span>')}})}
   tagCards();new MutationObserver(function(){tagCards()}).observe(document.body,{childList:true,subtree:true});
   // viền tuyết
