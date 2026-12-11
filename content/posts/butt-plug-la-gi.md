@@ -46,7 +46,7 @@ Nguyên tắc vàng: **nhỏ hơn bạn nghĩ**. Size cỡ một ngón tay (đư
 
 - **[Butt plug trái tim](sp:buttplug-trai-tim):** size nhỏ, đường kính 1,8 cm, bằng hợp kim nhôm, hợp nhất cho lần đầu.
 - **[Butt plug 5 nấc](sp:buttplug-5-nac):** một cây 5 nấc từ 1,7 đến 2,8 cm, đưa vào tới đâu tùy bạn, bằng TPE dẻo.
-- **[Set 4 butt plug](sp:set-4-buttplug):** 4 size từ 2,2 đến 4 cm để tập dần trong nhiều tuần. Chất liệu jelly nên nhớ đeo bao cao su lên plug khi dùng và vệ sinh kỹ.
+- **[Set 4 butt plug](sp:set-4-buttplug):** 4 size từ 2,2 đến 4 cm để tập dần trong nhiều tuần, bằng nhựa dẻo. Muốn vệ sinh nhanh hơn, bạn có thể đeo bao cao su lên plug khi dùng, nhưng không bắt buộc.
 - **[Butt plug rung 3 nấc](sp:buttplug-zung-3-nac):** dành cho lúc đã quen, đường kính từ 2,9 cm.
 
 ## Cách dùng butt plug cho người mới

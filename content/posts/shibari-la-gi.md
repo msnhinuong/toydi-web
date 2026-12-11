@@ -6,7 +6,7 @@ excerpt: "Shibari là gì, khác kinbaku ra sao, cần chuẩn bị gì và tró
 card: "Nghệ thuật trói Nhật Bản: đẹp mắt, nhiều cảm xúc, nhưng phải biết an toàn trước."
 cat: BDSM
 date: 2026-12-11
-products: [bang-dinh-sm, cong-chu-x, set-vong-co-va-tay, set-bdsm-10-mon]
+products: [set-bdsm-10-mon, bang-dinh-sm, cong-chu-x, set-vong-co-va-tay]
 faq:
   - q: Shibari và kinbaku có giống nhau không?
     a: Hai từ thường được dùng thay nhau. Shibari nghĩa gốc là "trói", còn kinbaku nhấn mạnh phần cảm xúc và trải nghiệm giữa hai người khi trói.
@@ -64,7 +64,7 @@ Vì vậy, người được trói phải nói ngay khi thấy **tê, châm chí
 - **Giữ thời gian ngắn:** 10 đến 15 phút cho lần đầu, kiểm tra cảm giác mỗi vài phút.
 - **Không treo người:** treo là kỹ thuật nâng cao, cần người hướng dẫn trực tiếp.
 
-Toydi chưa bán dây shibari chuyên dụng. Nếu muốn làm quen cảm giác bị giữ chặt trước khi học trói dây, cặp đôi có thể thử **[băng dính SM](sp:bang-dinh-sm)** (dính vào nhau chứ không dính da, xé ra dễ) hoặc **[còng chữ X](sp:cong-chu-x)** có khóa tháo nhanh. Bộ **[set vòng cổ và tay](sp:set-vong-co-va-tay)** cũng là lựa chọn dễ chơi cho lần đầu.
+Muốn tập trói ngay ở nhà, **[set BDSM 10 món](sp:set-bdsm-10-mon)** của Toydi có kèm **dây thừng** để hai bạn thử các nút cơ bản như trói một cột ở cổ tay. Nếu muốn làm quen cảm giác bị giữ chặt trước khi học trói dây, cặp đôi có thể thử **[băng dính SM](sp:bang-dinh-sm)** (dính vào nhau chứ không dính da, xé ra dễ) hoặc **[còng chữ X](sp:cong-chu-x)** có khóa tháo nhanh. Bộ **[set vòng cổ và tay](sp:set-vong-co-va-tay)** cũng là lựa chọn dễ chơi cho lần đầu.
 
 ## Sau khi cởi dây
 
