@@ -74,7 +74,7 @@
 <div class="bar">Giao hàng kín đáo<span class="hide-m"> · Bảo mật thông tin 100% · Hỏa tốc trong ngày ở Hà Nội, TP.HCM &amp; Đà Nẵng</span> · <b>Đặt hàng ngay trên web</b></div>
 <header class="site"><div class="wrap"><a class="logo" href="index.html" translate="no"><img src="assets/logo-cream.svg" alt="Toydi" width="66" height="28"></a>
 <nav><a href="index.html">Trang chủ</a><a href="san-pham/index.html">Sản phẩm</a><a href="cam-nang/index.html">Cẩm nang</a><a href="video/index.html">Video trực quan</a><a href="chia-se-kien-thuc/index.html">Góc 18+</a><a class="ord-off" href="cach-dat-hang/index.html">Cách đặt hàng</a></nav>
-<a class="pill ord-off" href="#" data-dm="">Nhắn tin đặt hàng</a><a class="pill hcart ord-on" href="dat-hang/index.html" aria-label="Giỏ hàng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.4 11.2a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>Giỏ hàng<b data-cart-count hidden>0</b></a></div></header><div id="main" tabindex="-1"></div><section class="b12band" aria-label="Ưu đãi 12.12"><div class="b12-in">
+<a class="pill ord-off" href="#" data-dm="">Nhắn tin đặt hàng</a><a class="pill hcart ord-on" href="dat-hang/index.html" aria-label="Giỏ hàng"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 7h14l-1.4 11.2a2 2 0 0 1-2 1.8H8.4a2 2 0 0 1-2-1.8z"/><path d="M9 9V6a3 3 0 0 1 6 0v3"/></svg>Giỏ hàng<b data-cart-count hidden>0</b></a></div></header><div id="main" tabindex="-1"></div><section class="b12band" aria-label="Ưu đãi 12.12" hidden><div class="b12-in">
 <div class="b12-h"><span class="b12-d">12.12</span><p class="b12-big"><span>Giảm <em>15%</em></span> <span>toàn bộ sản phẩm</span></p><p class="b12-sub"><span>Giảm thẳng trên giá, không cần mã</span><span class="b12-dot"> · </span><span>00:00 12/12 – 23:59 15/12</span></p></div>
 <div class="b12-cd"><p class="b12-cl" data-b12-l>Bắt đầu sau</p><div class="b12-boxes"><span><b data-b12="d">0</b><i>ngày</i></span><span><b data-b12="h">00</b><i>giờ</i></span><span><b data-b12="m">00</b><i>phút</i></span><span><b data-b12="s">00</b><i>giây</i></span></div></div>
 <div class="b12-act"><a class="b12-go" href="san-pham/index.html">Mua ngay</a><p>Không áp dụng cùng khuyến mãi khác, kể cả combo giảm 5%.</p></div>
@@ -154,7 +154,8 @@
   var slot=Math.floor((Date.now()+7*36e5)/(6*36e5)); if(window.PM12_SET!=null) slot=window.PM12_SET;
   var set=[0,1,2].map(function(i){return LIST[(slot*3+i)%LIST.length]});
   var band=document.querySelector('.b12band'), el=document.getElementById('pm12');
-  if(Date.now()>=E){if(band)band.remove();if(el)el.remove();return}
+  var SHOW=Date.parse('2026-12-11T22:00:00+07:00');if(Date.now()>=E||Date.now()<SHOW){if(band)band.remove();if(el)el.remove();return}
+  if(band)band.hidden=false;
   var bar=document.querySelector('.bar');
   if(bar){bar.classList.add('b12');bar.innerHTML='<b>12.12 giảm 15% toàn bộ sản phẩm</b><span class="hide-m"> · 00:00 12/12 – 23:59 15/12 · Giảm thẳng trên giá</span>'}
   function two(x){return String(x).padStart(2,'0')}
