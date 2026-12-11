@@ -2,6 +2,113 @@
 (function(){
   var S=Date.parse('2026-12-16T00:00:00+07:00'),E=Date.parse('2026-12-27T00:00:00+07:00'),n=Date.now();
   if(n<S||n>=E)return;
+  // ---- phần chạy ngay, trước code chính của app.js (slide Noel, lọc Quà Noel, dòng thông báo)
+  /* ---- Noel extras (chạy ngay, trước app.js) ---- */
+(function(){
+  var GIFT=['co-zung','coc-grenade','coc-moon','coc-otouch','gel-sagami','gel-vanessa','kep-ti-no-chuong','nhan-ciu','okamoto-0-01-l','quan-lot-zung-mini','set-vong-doi','son-zung','tai-tho-heat','thien-nga-swan','trung-luoi-rung-galaku','trung-tenga','trung-zung-lilo-dieu-khien','trung-zung-whale','vong-rung-erocome'];
+  var R=(document.querySelector('link[rel=stylesheet][href$="style.css"]')||{getAttribute:function(){return 'style.css'}}).getAttribute('href').replace('style.css','');
+  var now=Date.now();
+  // 1) dòng thông báo theo ngày
+  var bar=document.querySelector('.bar');
+  if(bar&&!bar.classList.contains('b12')){
+    var D=function(s){return Date.parse(s+'T00:00:00+07:00')},msg;
+    if(now<D('2026-12-21'))msg='<b>Đặt trước 20/12</b> để kịp nhận quà trước Giáng sinh · Hộp kín không tên sản phẩm';
+    else if(now<D('2026-12-25'))msg='Cần quà gấp? <b>Hỏa tốc trong ngày</b> ở Hà Nội, TP.HCM &amp; Đà Nẵng';
+    else msg='Toydi chúc bạn <b>Giáng sinh ấm áp</b> · Giao hàng kín đáo, bảo mật 100%';
+    bar.innerHTML='<span>'+msg+'</span>';
+  }
+  // 2) gắn nhóm quà Noel vào dữ liệu + ô lọc
+  (window.PRODUCTS||[]).forEach(function(p){if(GIFT.indexOf(p.slug)>=0&&p.cats.indexOf('noel')<0)p.cats.push('noel')});
+  var chips=document.querySelector('.chips');
+  if(chips&&chips.querySelector('[data-cat="all"]')){chips.querySelector('[data-cat="all"]').insertAdjacentHTML('afterend','<button data-cat="noel" class="xm-chip">Quà Noel</button>')}
+  // 3) slide Noel đầu hero (chỉ trang chủ)
+  var hs=document.querySelector('.hero.hs');
+  if(hs){
+    var first=hs.querySelector('.hslide');
+    // 3 món trên slide Noel, đổi bộ mỗi 2 ngày (16–26/12)
+    var SETS=[
+      ['2026-12-16',[['thien-nga-swan','Thiên nga Swan','CHO NÀNG'],['trung-zung-whale','Trứng rung Whale','BÁN CHẠY'],['coc-otouch','Cốc Otouch','CHO CHÀNG']]],
+      ['2026-12-18',[['tai-tho-heat','Tai thỏ Heat','CHO NÀNG'],['trung-zung-lilo-dieu-khien','Lilo điều khiển','CẶP ĐÔI'],['coc-grenade','Cốc Grenade','CHO CHÀNG']]],
+      ['2026-12-20',[['quan-lot-zung-mini','Quần lót rung mini','CHO NÀNG'],['vong-rung-erocome','Vòng rung Erocome','CẶP ĐÔI'],['coc-moon','Cốc Moon','CHO CHÀNG']]],
+      ['2026-12-22',[['son-zung','Son rung','CHO NÀNG'],['set-vong-doi','Set vòng đôi','CẶP ĐÔI'],['trung-tenga','Trứng Tenga','CHO CHÀNG']]],
+      ['2026-12-24',[['co-zung','Cọ rung','CHO NÀNG'],['kep-ti-no-chuong','Kẹp ti nơ chuông','CẶP ĐÔI'],['coc-grenade','Cốc Grenade','CHO CHÀNG']]],
+      ['2026-12-26',[['trung-luoi-rung-galaku','Galaku','CHO NÀNG'],['trung-zung-lilo-dieu-khien','Lilo điều khiển','CẶP ĐÔI'],['coc-moon','Cốc Moon','CHO CHÀNG']]]];
+    var set=SETS[0][1];SETS.forEach(function(s){if(now>=Date.parse(s[0]+'T00:00:00+07:00'))set=s[1]});
+    var prod=function(cls,slug,name,tag){return '<a class="'+cls+'" href="'+R+'san-pham/'+slug+'/index.html"><img src="'+R+'img/products/md/'+slug+'.webp" alt="'+name+'" loading="eager">'+(tag?'<i>'+tag+'</i>':'')+'<b>'+name+'</b></a>'};
+    var slide='<div class="hslide scene xm-slide" style="--ar:2.402" role="group" aria-roledescription="slide" aria-label="Quà Noel"><div class="xm-spark"></div><div class="wrap">'+
+      '<div class="xm-col">'+set.map(function(x,i){return prod('c'+(i+1),x[0],x[1],x[2])}).join('')+'</div>'+
+      '<div class="copy"><span class="sx hsx">Giáng sinh 2026</span><span class="tag">MÙA QUÀ 18+</span><h2 class="ht">Quà Noel <em>cho người ấy</em></h2>'+
+      '<p class="sub">Món quà riêng tư nhất mùa này: gói hộp kín, không tên sản phẩm, giao tận tay trước đêm 24.</p>'+
+      '<div class="ctas"><a class="pill solid xm-solid" href="'+R+'cam-nang/qua-noel-cho-nguoi-yeu-nu/index.html">Quà cho nàng</a><a class="pill" href="'+R+'cam-nang/qua-noel-cho-nguoi-yeu-nam/index.html">Quà cho chàng</a><a class="pill" href="'+R+'cam-nang/qua-noel-gia-re-y-nghia/index.html">Dưới 400K</a></div>'+
+      '<p class="htrust">Đặt trước 20/12 để kịp nhận trước Giáng sinh · COD, kiểm tra rồi trả</p></div></div></div>';
+    first.insertAdjacentHTML('beforebegin',slide);
+    // đặt slide Noel làm slide đang hiện, đánh số lại
+    var sl=hs.querySelectorAll('.hslide');sl.forEach(function(s,i){s.classList.toggle('on',i===0);if(i)s.setAttribute('aria-hidden','true');else s.removeAttribute('aria-hidden');s.setAttribute('aria-label',(i+1)+' / '+sl.length)});
+    var dots=hs.querySelector('.hdots');
+    if(dots){var d0=dots.querySelector('.hdot');d0.insertAdjacentHTML('beforebegin','<button class="hdot" aria-label="Xem quà Noel" data-i="0"><span></span></button>');
+      dots.querySelectorAll('.hdot').forEach(function(d,i){d.dataset.i=i;d.classList.toggle('on',i===0)})}
+  }
+})();
+  var st2=document.createElement('style');st2.textContent=`/* ---- Noel extras ---- */
+.hslide.xm-slide{background:radial-gradient(120% 90% at 78% 40%,#2B5A3E 0,#173527 38%,#0E1F17 70%,#0B1712 100%)!important}
+.xm-slide .wrap{position:relative;display:flex;align-items:center}
+.xm-slide .copy{position:relative;z-index:2;max-width:560px}
+.xm-slide .ht em{color:#F4C978}
+.xm-slide .tag{border-color:#F4C978;color:#F4C978}
+.xm-slide .sx{color:#F2C9D3}
+.xm-col{position:absolute;right:calc(7vw + clamp(96px,10vw,150px));top:50%;transform:translateY(-46%);width:min(40%,560px);height:80%;z-index:1}
+.xm-col a{position:absolute;display:block;background:#FBF6EE;padding:10px 10px 34px;border-radius:6px;box-shadow:0 22px 40px -14px rgba(0,0,0,.65);transition:transform .4s}
+.xm-col a:hover{transform:translateY(-6px) rotate(0)!important}
+.xm-col img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:3px}
+.xm-col a b{position:absolute;left:0;right:0;bottom:7px;text-align:center;font:600 13px/1.2 var(--sans,inherit);color:#173527}
+.xm-col a i{position:absolute;top:-14px;left:14px;font-style:normal;background:#B3202A;color:#fff;font-size:11px;letter-spacing:.12em;padding:5px 10px;border-radius:99px;font-weight:700}
+.xm-col .c1{width:44%;left:2%;top:8%;transform:rotate(-7deg)}
+.xm-col .c2{width:46%;left:34%;top:0;transform:rotate(4deg);z-index:2}
+.xm-col .c3{width:40%;right:0;top:38%;transform:rotate(-3deg)}
+.xm-spark{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#F4C978 1px,transparent 1.6px),radial-gradient(rgba(255,255,255,.6) 1px,transparent 1.5px);background-size:46px 46px,73px 73px;background-position:0 0,20px 30px;opacity:.35}
+.xm-slide .pill.xm-solid{background:#B3202A;border-color:#B3202A;color:#fff}
+@media (max-width:760px){
+ .xm-slide .wrap{display:block}
+ .xm-col{position:absolute;left:16px;right:16px;top:20px;transform:none;width:auto;height:calc(100vw - 60px)}
+ .xm-col .c1{width:40%;left:4%;top:12%}.xm-col .c2{width:44%;left:30%;top:2%}.xm-col .c3{width:38%;right:3%;top:30%}
+}
+/* nhãn quà noel trên thẻ */
+.card .ph .xm-gift{position:absolute;right:8px;top:8px;z-index:2;background:#B3202A;color:#fff;font-size:10.5px;font-weight:700;letter-spacing:.12em;padding:4px 9px 4px 8px;border-radius:99px;display:inline-flex;gap:5px;align-items:center;box-shadow:0 4px 10px -4px rgba(0,0,0,.4)}
+.card .ph .xm-gift svg{width:12px;height:12px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.chips button.xm-chip{border-color:#B3202A}
+.chips button.xm-chip[aria-pressed="true"]{background:#B3202A;border-color:#B3202A;color:#fff}
+/* viền tuyết */
+.xm-cap{position:absolute;left:0;right:0;height:22px;pointer-events:none;z-index:5}
+.xm-cap svg{display:block;width:100%;height:100%}
+footer{position:relative}
+footer>.xm-cap{top:-18px}
+/* nhựa ruồi cạnh tiêu đề */
+.xm-holly{display:inline-block;width:.9em;height:.9em;margin-right:.28em;vertical-align:-.06em}
+/* nút đặt ngay đỏ ánh vàng */
+body .pill.solid:not(.oos){background:linear-gradient(135deg,#A61E2E,#7A1524 60%,#5E0F1C)!important;border-color:#C9A14A!important;color:#FFF4E0!important;box-shadow:inset 0 0 0 1px rgba(244,201,120,.35),0 8px 24px -10px rgba(166,30,46,.6)!important}
+body .pill.solid:not(.oos):hover{background:linear-gradient(135deg,#B3202A,#8E1520)!important}
+/* trang cảm ơn */
+.co-done .xm-ty{margin:10px auto 0;max-width:520px;color:#F4C978;font-weight:600}
+`;document.head.appendChild(st2);
+  var runX=function(){
+  var GIFT_SVG='<svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="9.5" rx="1"/><rect x="3" y="7.5" width="18" height="3.5" rx="1"/><path d="M12 7.5v13"/><path d="M12 7.5c-1.2-2.8-4.6-3.6-5-1.6-.3 1.6 2.6 1.6 5 1.6zM12 7.5c1.2-2.8 4.6-3.6 5-1.6.3 1.6-2.6 1.6-5 1.6z"/></svg>';
+  var GIFT=['co-zung','coc-grenade','coc-moon','coc-otouch','gel-sagami','gel-vanessa','kep-ti-no-chuong','nhan-ciu','okamoto-0-01-l','quan-lot-zung-mini','set-vong-doi','son-zung','tai-tho-heat','thien-nga-swan','trung-luoi-rung-galaku','trung-tenga','trung-zung-lilo-dieu-khien','trung-zung-whale','vong-rung-erocome'];
+  function tagCards(root){(root||document).querySelectorAll('a.card').forEach(function(c){var m=c.getAttribute('href').match(/san-pham\/([a-z0-9-]+)\//);if(m&&GIFT.indexOf(m[1])>=0){var ph=c.querySelector('.ph');if(ph&&!ph.querySelector('.xm-gift'))ph.insertAdjacentHTML('beforeend','<span class="xm-gift">'+GIFT_SVG+'QUÀ NOEL</span>')}})}
+  tagCards();new MutationObserver(function(){tagCards()}).observe(document.body,{childList:true,subtree:true});
+  // viền tuyết
+  function cap(flip){var W=1440,p='M0 '+(flip?0:22)+' ';for(var x=0;x<=W;x+=36){var h=6+((x*7919)%11);p+='Q'+(x+18)+' '+(flip?h+6:22-h-6)+' '+(x+36)+' '+(flip?h*.4:22-h*.4)+' '}p+='L'+W+' '+(flip?0:22)+'Z';
+    return '<div class="xm-cap" aria-hidden="true"><svg viewBox="0 0 1440 22" preserveAspectRatio="none"><path d="'+p+'" fill="#F7F4EE"/></svg></div>'}
+  var hero=document.querySelector('.hero');
+  var ft=document.querySelector('footer');if(ft)ft.insertAdjacentHTML('afterbegin',cap(false));
+  // nhựa ruồi cạnh tiêu đề trang chủ
+  if(hero)document.querySelectorAll('.sec-head h2').forEach(function(h){if(h.querySelector('.xm-holly'))return;var sx=h.querySelector('.sx');var ic='<svg class="xm-holly" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 13 C9 9 3 10 2 6 C5 7 6 4 9 5 C9 8 11 10 12 13Z" fill="#2E6B45"/><path d="M12 13 C15 9 21 10 22 6 C19 7 18 4 15 5 C15 8 13 10 12 13Z" fill="#1F4D33"/><circle cx="10.6" cy="14.6" r="2.3" fill="#C0272D"/><circle cx="13.6" cy="14.9" r="2.3" fill="#B3202A"/><circle cx="12" cy="17.6" r="2.3" fill="#D23A3F"/></svg>';
+    if(sx)sx.insertAdjacentHTML('afterend',ic);else h.insertAdjacentHTML('afterbegin',ic)});
+  // favicon mũ Noel
+  document.querySelectorAll('link[rel="icon"]').forEach(function(l,i){if(i===0){l.href=l.href.replace('logo-round.svg','logo-round-xmas.svg')}else l.remove()});
+  // trang cảm ơn
+  var h1=document.querySelector('#co-done .co-h1');if(h1){h1.innerHTML='Toydi đã <em>nhận đơn</em> rồi nè';h1.insertAdjacentHTML('afterend','<p class="xm-ty">Quà của bạn sẽ được gói kín thật xinh. Giáng sinh vui vẻ nha!</p>')}
+};
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',runX);else runX();
   var st=document.createElement('style');st.textContent=`/* ---------- Noel evergreen ---------- */
 .logo{position:relative}
 .xm-hat{position:absolute;left:31.5%;top:27%;width:34%;height:auto;transform:translate(-46%,-86%) rotate(-14deg);pointer-events:none}
