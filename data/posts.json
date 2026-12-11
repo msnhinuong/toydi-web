@@ -1396,7 +1396,7 @@
   "card": "Cực khoái ở nữ có những kiểu nào, vì sao nhiều nàng khó lên đỉnh khi quan hệ và cách tăng khả năng đạt cực khoái, dựa trên nghiên cứu và Mayo Clinic.",
   "cat": "Cơ thể",
   "date": "2026-11-28",
-  "modified": "2026-11-28",
+  "modified": "2026-12-11",
   "visual": false,
   "products": [
    "but-zung-mini",
@@ -1404,6 +1404,10 @@
    "soc-hong"
   ],
   "faq": [
+   [
+    "Tại sao phụ nữ quan hệ không lên đỉnh?",
+    "Thường vì chỉ có thâm nhập mà thiếu kích thích âm vật, dạo đầu quá ngắn, khô hạn hoặc đau, căng thẳng, ngại nói ra mình thích gì, hoặc tác dụng phụ của một số thuốc. Đưa kích thích âm vật vào cuộc yêu và trò chuyện thẳng thắn với người ấy giúp nhiều người lên đỉnh dễ hơn."
+   ],
    [
     "Không lên đỉnh khi quan hệ có phải là bệnh không?",
     "Không nhất thiết. Theo Mayo Clinic, không đạt cực khoái khi quan hệ không bị coi là rối loạn nếu bạn không thấy phiền lòng. Nên đi khám khi điều này kéo dài và làm bạn buồn."
@@ -1778,14 +1782,14 @@
  },
  {
   "slug": "aftercare-sau-cuoc-yeu",
-  "title": "Aftercare: chăm sóc nhau sau cuộc yêu để gắn kết hơn",
-  "seo": "Aftercare: chăm sóc nhau sau cuộc yêu",
+  "title": "Aftercare là gì? Chăm sóc nhau sau cuộc yêu để gắn kết hơn",
+  "seo": "Aftercare là gì? Chăm sóc nhau sau cuộc yêu",
   "excerpt": "Aftercare là chăm sóc nhau sau cuộc yêu, không chỉ trong BDSM: vì sao âu yếm sau quan hệ quan trọng, đi tiểu để giảm nguy cơ nhiễm trùng tiểu và vệ sinh đúng.",
   "lede": "Aftercare là chăm sóc nhau sau cuộc yêu, không chỉ trong BDSM: vì sao âu yếm sau quan hệ quan trọng, đi tiểu để giảm nguy cơ nhiễm trùng tiểu và vệ sinh đúng.",
   "card": "Aftercare là chăm sóc nhau sau cuộc yêu, không chỉ trong BDSM: vì sao âu yếm sau quan hệ quan trọng, đi tiểu để giảm nguy cơ nhiễm trùng tiểu và vệ sinh đúng.",
   "cat": "Chăm sóc",
   "date": "2026-11-28",
-  "modified": "2026-11-28",
+  "modified": "2026-12-11",
   "visual": false,
   "products": [
    "malizia-uomo",
@@ -1826,7 +1830,8 @@
     "Mayo Clinic: Urinary tract infection (UTI)",
     "https://www.mayoclinic.org/diseases-conditions/urinary-tract-infection/symptoms-causes/syc-20353447"
    ]
-  ]
+  ],
+  "headline": "Aftercare là gì? Chăm sóc nhau sau cuộc yêu để gắn kết hơn"
  },
  {
   "slug": "benh-lay-qua-duong-tinh-duc",
@@ -2480,14 +2485,14 @@
  },
  {
   "slug": "coc-thu-dam-cho-nguoi-moi",
-  "title": "Cốc thủ dâm là gì? Cách chọn, cách dùng và vệ sinh cho người mới",
-  "seo": "Cốc thủ dâm là gì? Cách chọn và dùng cho người mới",
+  "title": "Cốc thủ dâm là gì? Cách dùng, có hại không và cách chọn cho người mới",
+  "seo": "Cốc thủ dâm là gì? Cách dùng, có hại không, cách chọn",
   "excerpt": "Cốc thủ dâm là sextoy cho nam dễ dùng nhất. Thủ dâm có hại không, nên chọn cốc thủ dâm loại nào cho lần đầu, cách dùng với gel và vệ sinh để dùng lâu.",
   "lede": "Cốc thủ dâm là sextoy cho nam dễ dùng nhất. Thủ dâm có hại không, nên chọn cốc thủ dâm loại nào cho lần đầu, cách dùng với gel và vệ sinh để dùng lâu.",
   "card": "Cốc thủ dâm là sextoy cho nam dễ dùng nhất. Thủ dâm có hại không, nên chọn cốc thủ dâm loại nào cho lần đầu, cách dùng với gel và vệ sinh để dùng lâu.",
   "cat": "Cho chàng",
   "date": "2026-11-21",
-  "modified": "2026-11-21",
+  "modified": "2026-12-11",
   "visual": false,
   "products": [
    "trung-tenga",
@@ -2517,7 +2522,8 @@
     "SMSNA – How Can One Use Sex Toys Safely?",
     "https://smsna.org/patients/did-you-know/how-can-one-use-sex-toys-safely"
    ]
-  ]
+  ],
+  "headline": "Cốc thủ dâm là gì? Cách dùng, có hại không và cách chọn cho người mới"
  },
  {
   "slug": "bdsm-nhe-cho-nguoi-moi",
