@@ -1,5 +1,7 @@
 # Toydi SEO roadmap (cập nhật 11/12/2026)
 
+**Trạng thái 11/12:** đã đăng bài 1–8, đã sửa 3 bài cũ. Còn lại: bài 9–10. Kiểm tra lại Search Console khoảng 25/12.
+
 Nguồn: Search Console (dữ liệu từ 7–8/12, 137 truy vấn, 1.130 lượt hiển thị, 100 click, vị trí TB 7,2), 68 bài đã đăng.
 Index: 220 trang đã lập chỉ mục; sitemap đọc thành công 10/12 (160 URL). 404 chủ yếu là link web cũ (Haravan); đã sửa 1 link lỗi {R} ở trang Cẩm nang.
 
