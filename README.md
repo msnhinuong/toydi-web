@@ -30,3 +30,6 @@ Bài tương tác (có khối `ve`) và các trang tiện ích được sửa tr
 - `tools/posts.py`: thẻ bài, markdown → HTML, trang bài, trang Cẩm nang, sitemap, llms.txt
 - `tools/products.py`, `tools/new_product.py`, `tools/new_post.py`, `tools/images.py`, `tools/sync_partials.py`
 - `data/products.json` (85 sản phẩm), `data/posts.json` (68 bài, mới nhất trước)
+
+## Tạm hết hàng
+- Ankni (11/12/2026): nhãn cũ "RUNG THỤT", chip trang sp "RUNG THỤT"; slide hero cũ lưu ở data/hero-ankni-slide.html (slide đầu tiên).

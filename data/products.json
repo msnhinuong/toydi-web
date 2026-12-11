@@ -95,9 +95,10 @@
   "tags": [
    "dadang"
   ],
-  "label": "RUNG THỤT",
+  "label": "Tạm hết hàng",
   "bdsm": false,
-  "k": "toy"
+  "k": "toy",
+  "oos": true
  },
  {
   "slug": "trung-zung-lilo-dieu-khien",
