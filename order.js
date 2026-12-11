@@ -23,7 +23,7 @@
   const lines = () => Object.values(cart).filter((x) => x && x.qty > 0);
   // combo: đồ chơi + gel hoặc bao cao su → tự giảm 5% tiền hàng (khớp với Apps Script)
   const KIND = Object.fromEntries((window.PRODUCTS || []).map((p) => [p.slug, p.k || '']));
-  const combo = () => { const ks = new Set(lines().map((x) => KIND[x.slug])); return ks.has('toy') && (ks.has('gel') || ks.has('bcs')); };
+  const combo = () => { if (window.TD_SALE && window.TD_SALE.on()) return false; const ks = new Set(lines().map((x) => KIND[x.slug])); return ks.has('toy') && (ks.has('gel') || ks.has('bcs')); };
   const totals = () => {
     const sub = lines().reduce((s, x) => s + x.p * x.qty, 0); const ship = !sub || sub >= FREE ? 0 : SHIP;
     const disc = combo() ? Math.round(sub * 0.05 / 1000) * 1000 : 0;
@@ -41,7 +41,8 @@
     bar.hidden = !n; document.body.classList.toggle('has-cartbar', !!n);
   };
   const item = (el) => ({ slug: el.dataset.slug, n: el.dataset.n, p: +el.dataset.p, img: el.dataset.img });
-  const add = (it, q = 1) => { if (!it.slug || !it.p) return; const c = cart[it.slug] || { ...it, qty: 0 }; c.qty = Math.min(10, c.qty + q); Object.assign(c, it, { qty: c.qty }); cart[it.slug] = c; save(); track('add_to_cart', { currency: 'VND', value: it.p, items: [{ item_id: it.slug, item_name: it.n, price: it.p, quantity: q }] }); };
+  const SP = (n) => (window.TD_SALE ? window.TD_SALE.p(n) : n);
+  const add = (it, q = 1) => { if (!it.slug || !it.p) return; it = { ...it, p: SP(it.p) }; const c = cart[it.slug] || { ...it, qty: 0 }; c.qty = Math.min(10, c.qty + q); Object.assign(c, it, { qty: c.qty }); cart[it.slug] = c; save(); track('add_to_cart', { currency: 'VND', value: it.p, items: [{ item_id: it.slug, item_name: it.n, price: it.p, quantity: q }] }); };
   const toast = (h) => { const t = $('.toast'); if (!t) return; t.innerHTML = h; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 3600); };
 
   document.addEventListener('click', (ev) => {
@@ -58,6 +59,9 @@
     if (el.classList.contains('pill') || el.classList.contains('dm')) { const o = el.textContent; el.textContent = '✓ Đã thêm'; el.classList.add('added'); setTimeout(() => { el.textContent = o; el.classList.remove('added'); }, 1400); }
   }, true);
   document.addEventListener('keydown', (ev) => { const el = ev.target.closest && ev.target.closest('span[data-add]'); if (el && (ev.key === 'Enter' || ev.key === ' ')) { ev.preventDefault(); el.click(); } });
+  { const PP = Object.fromEntries((window.PRODUCTS || []).map((p) => [p.slug, p])); let ch = 0;
+    Object.values(cart).forEach((c) => { if (!c) return; const [b, vk] = c.slug.split('~'), p = PP[b]; if (!p) return; const v = p.variants ? (vk ? p.variants.find((x) => x[0] === vk) : p.variants[0]) : null; const np = SP(v ? v[2] : p.price); if (np && c.p !== np) { c.p = np; ch = 1; } });
+    if (ch) save(); }
   count();
 
   /* ---------- trang đặt hàng ---------- */
@@ -69,7 +73,7 @@
     if (!p) { delete cart[c.slug]; return; }
     const vs = p.variants, v = vs ? (vk ? vs.find((x) => x[0] === vk) : vs[0]) : null;
     if (vs && !v) { delete cart[c.slug]; return; }
-    Object.assign(c, v ? { n: `${p.name} · ${v[1].toLowerCase()}`, p: v[2], img: p.img } : { n: p.name, p: p.price, img: p.img });
+    Object.assign(c, v ? { n: `${p.name} · ${v[1].toLowerCase()}`, p: SP(v[2]), img: p.img } : { n: p.name, p: SP(p.price), img: p.img });
   });
   save();
   const UPS = ['gel-sagami', 'playah-true-fit', 'sagami-0-02', 'gel-vanessa'];
@@ -77,15 +81,15 @@
   const render = () => {
     const ls = lines(), t = totals();
     $('#co-items').innerHTML = ls.length ? ls.map((x) => `<div class="co-item"><a href="${R}san-pham/${x.slug.split('~')[0]}/index.html"><img src="${R}${x.img}" alt="" width="88" height="88"></a><div><a href="${R}san-pham/${x.slug}/index.html"><b>${esc(x.n)}</b></a><small>${vnd(x.p)}</small></div><div class="co-qty"><button type="button" data-q="${x.slug}" data-d="-1" aria-label="Bớt ${esc(x.n)}">−</button><span>${x.qty}</span><button type="button" data-q="${x.slug}" data-d="1" aria-label="Thêm ${esc(x.n)}">+</button></div></div>`).join('')
-      : `<p class="co-empty">Giỏ đang trống. <a href="${R}san-pham/index.html">Xem tất cả sản phẩm →</a></p>${(() => { const mix = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }; const ok = (window.PRODUCTS || []).filter((p) => !p.oos && !p.noimg && p.price && p.k === 'toy'); const best = mix(ok.filter((p) => /bán chạy|best/i.test(p.label || ''))).slice(0, 1); const pick = best.concat(mix(ok.filter((p) => !best.includes(p)))).slice(0, 4); return pick.length ? `<p class="co-h3">Gợi ý cho bạn</p><div class="co-upg co-best">${pick.map((p) => `<div class="co-up"><a href="${R}san-pham/${p.slug}/index.html"><img src="${R}${p.img}" alt="" width="300" height="300" loading="lazy"></a><div><b>${esc(p.name)}</b><small>${vnd(p.price)}</small></div><button type="button" class="pill" data-add data-slug="${p.slug}" data-n="${esc(p.name)}" data-p="${p.price}" data-img="${p.img}">+ Thêm</button></div>`).join('')}</div>` : ''; })()}`;
+      : `<p class="co-empty">Giỏ đang trống. <a href="${R}san-pham/index.html">Xem tất cả sản phẩm →</a></p>${(() => { const mix = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }; const ok = (window.PRODUCTS || []).filter((p) => !p.oos && !p.noimg && p.price && p.k === 'toy'); const best = mix(ok.filter((p) => /bán chạy|best/i.test(p.label || ''))).slice(0, 1); const pick = best.concat(mix(ok.filter((p) => !best.includes(p)))).slice(0, 4); return pick.length ? `<p class="co-h3">Gợi ý cho bạn</p><div class="co-upg co-best">${pick.map((p) => `<div class="co-up"><a href="${R}san-pham/${p.slug}/index.html"><img src="${R}${p.img}" alt="" width="300" height="300" loading="lazy"></a><div><b>${esc(p.name)}</b><small>${vnd(SP(p.price))}</small></div><button type="button" class="pill" data-add data-slug="${p.slug}" data-n="${esc(p.name)}" data-p="${p.price}" data-img="${p.img}">+ Thêm</button></div>`).join('')}</div>` : ''; })()}`;
     const left = FREE - t.sub;
     const ks = new Set(ls.map((x) => KIND[x.slug]));
-    const hint = ks.has('toy') && !t.disc ? '<p class="co-hint">Thêm 1 gel bôi trơn hoặc bao cao su để được <b>giảm 5%</b> cả đơn.</p>' : t.disc ? '<p class="co-hint ok">Đã áp dụng <b>giảm 5%</b> combo đồ chơi + gel/bao cao su.</p>' : '';
+    const hint = (window.TD_SALE && window.TD_SALE.on()) ? '<p class="co-hint ok">Đã áp dụng <b>giảm 15% ưu đãi 12.12</b> trên giá từng món.</p>' : ks.has('toy') && !t.disc ? '<p class="co-hint">Thêm 1 gel bôi trơn hoặc bao cao su để được <b>giảm 5%</b> cả đơn.</p>' : t.disc ? '<p class="co-hint ok">Đã áp dụng <b>giảm 5%</b> combo đồ chơi + gel/bao cao su.</p>' : '';
     $('#co-free').innerHTML = hint + (t.sub ? (left > 0 ? `Thêm <b>${vnd(left)}</b> nữa để được miễn phí ship` : '<b>Đơn được miễn phí ship</b>') + `<i><span style="width:${Math.min(100, (t.sub / FREE) * 100)}%"></span></i>` : '');
     // đơn dưới 500K → gợi ý gel Vanessa (rẻ) thay vì Sagami, hợp ngân sách khách
     const cheap1 = t.sub < 500000;
     const ups = (cheap1 ? ['gel-vanessa', ...UPS.filter((s) => s !== 'gel-vanessa' && s !== 'gel-sagami')] : UPS).filter((s) => P[s] && !cart[s] && !OOS.has(s)).slice(0, 2);
-    $('#co-ups').innerHTML = ls.length && ups.length ? `<p class="co-h3">Thường mua kèm</p><div class="co-upg">${ups.map((s) => { const p = P[s]; return `<div class="co-up"><img src="${R}${p.img}" alt="" width="300" height="300" loading="lazy"><div><b>${esc(p.name)}</b><small>${vnd(p.price)}</small></div><button type="button" class="pill" data-add data-slug="${s}" data-n="${esc(p.name)}" data-p="${p.price}" data-img="${p.img}">+ Thêm</button></div>`; }).join('')}</div>` : '';
+    $('#co-ups').innerHTML = ls.length && ups.length ? `<p class="co-h3">Thường mua kèm</p><div class="co-upg">${ups.map((s) => { const p = P[s]; return `<div class="co-up"><img src="${R}${p.img}" alt="" width="300" height="300" loading="lazy"><div><b>${esc(p.name)}</b><small>${vnd(SP(p.price))}</small></div><button type="button" class="pill" data-add data-slug="${s}" data-n="${esc(p.name)}" data-p="${p.price}" data-img="${p.img}">+ Thêm</button></div>`; }).join('')}</div>` : '';
     $('#co-sum').innerHTML = t.sub ? `<p><span>Tạm tính</span><span>${vnd(t.sub)}</span></p>${t.disc ? `<p class="co-disc"><span>Combo đồ chơi + gel/bao cao su (−5%)</span><span>−${vnd(t.disc)}</span></p>` : ''}<p><span>Phí ship</span><span>${t.ship ? vnd(t.ship) : 'Miễn phí'}</span></p><p class="tot"><span>Tổng</span><span>${vnd(t.tot)}</span></p>` : '';
     $('#co-form').hidden = !ls.length;
     $('#co-submit').textContent = `Xác nhận đặt hàng · ${vnd(t.tot)}`;

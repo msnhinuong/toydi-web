@@ -1,3 +1,28 @@
+/* ---------- 12.12: giảm 15% toàn bộ sản phẩm, 00:00 12/12 – 23:59 15/12 (giờ VN) ---------- */
+(() => {
+  const S = Date.parse('2026-12-12T00:00:00+07:00'), E = Date.parse('2026-12-16T00:00:00+07:00'), PCT = 15;
+  const on = () => { const n = Date.now(); return n >= S && n < E; };
+  const p = (n) => (on() ? Math.round(n * (100 - PCT) / 100 / 1000) * 1000 : n);
+  window.TD_SALE = { on, p, pct: PCT, S, E };
+  if (!on()) return;
+  const vnd = (n) => n.toLocaleString('vi-VN').replace(/,/g, '.') + 'đ';
+  const css = document.createElement('style');
+  css.textContent = '.sale-o{opacity:.6;font-weight:400;font-size:.72em;margin-right:.35em;text-decoration:line-through}.sale-t{display:inline-block;margin-left:.4em;padding:1px 7px;border-radius:99px;background:#702B49;color:#fff;font-size:.62em;font-weight:600;vertical-align:middle;letter-spacing:.02em}';
+  document.head.appendChild(css);
+  const fix = (el) => {
+    if (el.closest('.pm12')) return;
+    const txt = el.textContent.trim();
+    if (el.dataset.saleDone === txt) return;
+    const m = txt.match(/^(từ )?(\d{1,3}(?:\.\d{3})+)đ$/);
+    if (!m) return;
+    const base = +m[2].replace(/\./g, ''), sp = p(base);
+    el.innerHTML = `${m[1] || ''}<s class="sale-o">${vnd(base)}</s>${vnd(sp)}<span class="sale-t">−${PCT}%</span>`;
+    el.dataset.saleDone = el.textContent.trim();
+  };
+  const run = (root) => root.querySelectorAll('.price, [data-vprice]').forEach(fix);
+  const go = () => { run(document); new MutationObserver((ms) => ms.forEach((m) => { const t = m.target.nodeType === 1 ? m.target : m.target.parentElement; if (!t) return; if (t.matches && t.matches('.price, [data-vprice]')) fix(t); else if (t.querySelectorAll) run(t); })).observe(document.body, { subtree: true, childList: true, characterData: true }); };
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+})();
 (() => {
   // after-dark extras: candle-light cursor glow + curtain reveals
   document.body.classList.add('js');
