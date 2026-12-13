@@ -5,7 +5,7 @@
   // ---- phần chạy ngay, trước code chính của app.js (slide Noel, lọc Quà Noel, dòng thông báo)
   /* ---- Noel extras (chạy ngay, trước app.js) ---- */
 (function(){
-  var GIFT=['co-zung','coc-grenade','coc-moon','coc-otouch','gel-sagami','gel-vanessa','kep-ti-no-chuong','nhan-ciu','sagami-0-02','quan-lot-zung-mini','set-vong-doi','son-zung','tai-tho-heat','thien-nga-swan','trung-luoi-rung-galaku','trung-tenga','trung-zung-lilo-dieu-khien','trung-zung-whale','vong-rung-erocome'];
+  var GIFT=['co-zung','coc-grenade','coc-moon','coc-otouch','gel-sagami','gel-vanessa','kep-ti-no-chuong','nhan-ciu','sagami-0-02','quan-lot-zung-mini','set-vong-doi','son-zung','tai-tho-heat','thien-nga-swan','trung-luoi-rung-galaku','trung-tenga','trung-zung-lilo-dieu-khien','trung-zung-whale'];
   var R=(document.querySelector('link[rel=stylesheet][href$="style.css"]')||{getAttribute:function(){return 'style.css'}}).getAttribute('href').replace('style.css','');
   var now=Date.now();
   // 1) dòng thông báo theo ngày
@@ -29,7 +29,7 @@
     var SETS=[
       ['2026-12-16',[['thien-nga-swan','Thiên nga Swan','CHO NÀNG'],['trung-zung-whale','Trứng rung Whale','BÁN CHẠY'],['coc-otouch','Cốc Otouch','CHO CHÀNG']]],
       ['2026-12-18',[['tai-tho-heat','Tai thỏ Heat','CHO NÀNG'],['trung-zung-lilo-dieu-khien','Lilo điều khiển','CẶP ĐÔI'],['coc-grenade','Cốc Grenade','CHO CHÀNG']]],
-      ['2026-12-20',[['quan-lot-zung-mini','Quần lót rung mini','CHO NÀNG'],['vong-rung-erocome','Vòng rung Erocome','CẶP ĐÔI'],['coc-moon','Cốc Moon','CHO CHÀNG']]],
+      ['2026-12-20',[['quan-lot-zung-mini','Quần lót rung mini','CHO NÀNG'],['trung-zung-aphojoy','Trứng rung Aphojoy','CẶP ĐÔI'],['coc-moon','Cốc Moon','CHO CHÀNG']]],
       ['2026-12-22',[['son-zung','Son rung','CHO NÀNG'],['set-vong-doi','Set vòng đôi','CẶP ĐÔI'],['trung-tenga','Trứng Tenga','CHO CHÀNG']]],
       ['2026-12-24',[['co-zung','Cọ rung','CHO NÀNG'],['kep-ti-no-chuong','Kẹp ti nơ chuông','CẶP ĐÔI'],['coc-grenade','Cốc Grenade','CHO CHÀNG']]],
       ['2026-12-26',[['trung-luoi-rung-galaku','Galaku','CHO NÀNG'],['trung-zung-lilo-dieu-khien','Lilo điều khiển','CẶP ĐÔI'],['coc-moon','Cốc Moon','CHO CHÀNG']]]];
@@ -92,7 +92,7 @@ body .pill.solid:not(.oos):hover{background:linear-gradient(135deg,#B3202A,#8E15
 `;document.head.appendChild(st2);
   var runX=function(){
   var GIFT_SVG='<svg viewBox="0 0 24 24"><rect x="4" y="11" width="16" height="9.5" rx="1"/><rect x="3" y="7.5" width="18" height="3.5" rx="1"/><path d="M12 7.5v13"/><path d="M12 7.5c-1.2-2.8-4.6-3.6-5-1.6-.3 1.6 2.6 1.6 5 1.6zM12 7.5c1.2-2.8 4.6-3.6 5-1.6.3 1.6-2.6 1.6-5 1.6z"/></svg>';
-  var GIFT=['co-zung','coc-grenade','coc-moon','coc-otouch','gel-sagami','gel-vanessa','kep-ti-no-chuong','nhan-ciu','sagami-0-02','quan-lot-zung-mini','set-vong-doi','son-zung','tai-tho-heat','thien-nga-swan','trung-luoi-rung-galaku','trung-tenga','trung-zung-lilo-dieu-khien','trung-zung-whale','vong-rung-erocome'];
+  var GIFT=['co-zung','coc-grenade','coc-moon','coc-otouch','gel-sagami','gel-vanessa','kep-ti-no-chuong','nhan-ciu','sagami-0-02','quan-lot-zung-mini','set-vong-doi','son-zung','tai-tho-heat','thien-nga-swan','trung-luoi-rung-galaku','trung-tenga','trung-zung-lilo-dieu-khien','trung-zung-whale'];
   function tagCards(root){(root||document).querySelectorAll('a.card').forEach(function(c){var m=c.getAttribute('href').match(/san-pham\/([a-z0-9-]+)\//);if(m&&GIFT.indexOf(m[1])>=0){var ph=c.querySelector('.ph');if(ph&&!ph.querySelector('.xm-gift'))ph.insertAdjacentHTML('beforeend','<span class="xm-gift">'+GIFT_SVG+'QUÀ NOEL</span>')}})}
   tagCards();new MutationObserver(function(){tagCards()}).observe(document.body,{childList:true,subtree:true});
   // viền tuyết
@@ -357,7 +357,7 @@ body .pill.solid:not(.oos):hover{background:linear-gradient(135deg,#B3202A,#8E15
     const pool = () => P.map((p, i) => i);
     let pi = day % P.length, fi = day % DAILY.facts.length;
     const dots = n => '●'.repeat(n) + '○'.repeat(3 - n);
-    const FALLBACK = ['vong-rung-erocome', 'trung-zung-lilo-dieu-khien', 'gel-sagami', 'quan-lot-zung-mini', 'nhan-ciu', 'but-zung-mini'];
+    const FALLBACK = ['trung-zung-lilo-dieu-khien', 'trung-zung-aphojoy', 'gel-sagami', 'quan-lot-zung-mini', 'nhan-ciu', 'but-zung-mini'];
     const toyFor = (p, i) => { const L = window.PRODUCTS || []; return L.find(x => x.slug === (p.toy || FALLBACK[i % FALLBACK.length])) || null; };
     const showPos = () => {
       const p = P[pi];
