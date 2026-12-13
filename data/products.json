@@ -1341,21 +1341,6 @@
   "k": "gel"
  },
  {
-  "slug": "care-wild-wild-wet",
-  "name": "Gel Care Wild Wild Wet",
-  "price": 69000,
-  "img": "img/products/sm/care-wild-wild-wet.webp",
-  "short": "Gốc nước, gói nhỏ tiện mang theo",
-  "cats": [
-   "gel"
-  ],
-  "tags": [],
-  "label": "",
-  "bdsm": false,
-  "noimg": false,
-  "k": "gel"
- },
- {
   "slug": "wettrust",
   "name": "Gel Inner Wettrust",
   "price": 200000,
