@@ -197,9 +197,10 @@
    "public",
    "dadang"
   ],
-  "label": "CÓ REMOTE",
+  "label": "Hết hàng",
   "bdsm": false,
-  "k": "toy"
+  "k": "toy",
+  "oos": true
  },
  {
   "slug": "trung-tenga",
