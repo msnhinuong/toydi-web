@@ -972,7 +972,7 @@
  {
   "slug": "playah-last-long",
   "name": "PlayAh Last Long",
-  "price": 87000,
+  "price": 228000,
   "img": "img/products/sm/playah-last-long.webp",
   "short": "Gel có Benzocaine giúp kéo dài, mỏng 0,03 mm",
   "cats": [
@@ -994,7 +994,10 @@
     228000
    ]
   ],
-  "k": "bcs"
+  "k": "bcs",
+  "oos_v": [
+   "3c"
+  ]
  },
  {
   "slug": "playah-super-invisible",

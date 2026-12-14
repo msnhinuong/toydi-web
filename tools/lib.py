@@ -119,6 +119,8 @@ def prices_json(P):
         v = p.get('variants')
         if v:
             for i, (code, label, price) in enumerate(v):
+                if code in p.get('oos_v', []):
+                    continue
                 key = p['slug'] if i == 0 else f"{p['slug']}~{code}"
                 out[key] = {'n': f"{p['name']} · {label[:1].lower() + label[1:]}", 'p': price, 'k': p['k']}
         else:
