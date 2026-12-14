@@ -53,6 +53,7 @@
 .b12-act{display:flex;flex-direction:column;gap:6px;max-width:220px}
 .b12-go{display:inline-flex;justify-content:center;padding:14px 30px;border-radius:99px;background:#702B49;color:#fff!important;font-weight:600;letter-spacing:.1em;text-transform:uppercase;font-size:14px;text-decoration:none}
 .b12-act p{margin:0;font-size:11.5px;line-height:1.4;color:#5A5560!important;text-align:center}
+.b12band .b12-lastrow{display:flex;justify-content:center;margin:0 auto 12px;max-width:100%}.b12band .b12-last,.pm12 .b12-last{display:inline-flex;max-width:100%;white-space:normal;text-align:center;line-height:1.35;align-items:center;gap:8px;margin:0 0 6px;padding:5px 12px;border-radius:99px;background:#702B49;color:#fff!important;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;}.b12-last i{flex:none;width:8px;height:8px;border-radius:50%;background:#FFD7E1;animation:b12p 1.2s ease-in-out infinite}@keyframes b12p{50%{opacity:.25;transform:scale(.7)}}@media (prefers-reduced-motion:reduce){.b12-last i{animation:none}}
 @media (max-width:900px){
 .b12band{padding-block:14px}
 .b12-in{grid-template-columns:1fr auto;gap:12px 14px}
@@ -156,8 +157,15 @@
   var band=document.querySelector('.b12band'), el=document.getElementById('pm12');
   var SHOW=Date.parse('2026-12-11T22:00:00+07:00');if(Date.now()>=E||Date.now()<SHOW){if(band)band.remove();if(el)el.remove();return}
   if(band)band.hidden=false;
+  // ngày cuối (15/12): thêm dòng "Ngày sale cuối cùng"
+  if(Date.now()>=Date.parse('2026-12-15T00:00:00+07:00')){
+    var LAST='<p class="b12-last"><i aria-hidden="true"></i>Ngày sale cuối cùng · hết 23:59 hôm nay</p>';
+    if(band)band.insertAdjacentHTML('afterbegin','<div class="b12-lastrow">'+LAST+'</div>');
+    var pk=el&&el.querySelector('.pm12-k');if(pk)pk.insertAdjacentHTML('afterend',LAST);
+    window.PM12_LAST=1;
+  }
   var bar=document.querySelector('.bar');
-  if(bar){bar.classList.add('b12');bar.innerHTML='<b>12.12 giảm 15% toàn bộ sản phẩm</b><span class="hide-m"> · 00:00 12/12 – 23:59 15/12 · Giảm thẳng trên giá</span>'}
+  if(bar){bar.classList.add('b12');bar.innerHTML=(window.PM12_LAST?'<b>Ngày cuối</b> · ':'')+'<b>12.12 giảm 15% toàn bộ sản phẩm</b><span class="hide-m"> · 00:00 12/12 – 23:59 15/12 · Giảm thẳng trên giá</span>'}
   function two(x){return String(x).padStart(2,'0')}
   function left(){var n=Date.now();return n<S?['Bắt đầu sau',S-n]:['Kết thúc sau',E-n]}
   if(el){
