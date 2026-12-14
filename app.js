@@ -249,7 +249,7 @@ body .pill.solid:not(.oos):hover{background:linear-gradient(135deg,#B3202A,#8E15
   (() => {
     const box = document.querySelector('.vsel'); if (!box) return;
     const fmt = (n) => (+n).toLocaleString('vi-VN') + 'đ';
-    const base = box.querySelector('[data-vslug]').dataset.vslug;
+    const base = box.querySelector('[data-vslug]').dataset.vslug.split('~')[0];
     box.addEventListener('click', (ev) => {
       const b = ev.target.closest('[data-vslug]'); if (!b) return;
       box.querySelectorAll('[data-vslug]').forEach((x) => x.setAttribute('aria-checked', x === b));

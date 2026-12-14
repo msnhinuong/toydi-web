@@ -19,6 +19,11 @@
   try { cart = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { cart = {}; }
   const OOS = new Set((window.PRODUCTS || []).filter((p) => p.oos).map((p) => p.slug));
   OOS.forEach((k) => { delete cart[k]; });
+  // loại (phân loại) hết hàng: p.oos_v = ['3c'] → bỏ khỏi giỏ, thêm vào giỏ thì tự chuyển sang loại còn hàng
+  const VK = (p, code) => { const i = (p.variants || []).findIndex((v) => v[0] === code); return i < 0 ? null : (i ? p.slug + '~' + code : p.slug); };
+  const VOOS = new Set(); (window.PRODUCTS || []).forEach((p) => (p.oos_v || []).forEach((c) => { const k = VK(p, c); if (k) VOOS.add(k); }));
+  VOOS.forEach((k) => { delete cart[k]; });
+  const vfix = (it) => { if (!VOOS.has(it.slug)) return it; const p = (window.PRODUCTS || []).find((x) => x.slug === it.slug.split('~')[0]); const v = p && (p.variants || []).find((x) => !VOOS.has(VK(p, x[0]))); return v ? { ...it, slug: VK(p, v[0]), n: p.name + ' · ' + v[1].charAt(0).toLowerCase() + v[1].slice(1), p: v[2] } : {}; };
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch (e) {} count(); };
   const lines = () => Object.values(cart).filter((x) => x && x.qty > 0);
   // combo: đồ chơi + gel hoặc bao cao su → tự giảm 5% tiền hàng (khớp với Apps Script)
@@ -42,7 +47,7 @@
   };
   const item = (el) => ({ slug: el.dataset.slug, n: el.dataset.n, p: +el.dataset.p, img: el.dataset.img });
   const SP = (n) => (window.TD_SALE ? window.TD_SALE.p(n) : n);
-  const add = (it, q = 1) => { if (!it.slug || !it.p) return; it = { ...it, p: SP(it.p) }; const c = cart[it.slug] || { ...it, qty: 0 }; c.qty = Math.min(10, c.qty + q); Object.assign(c, it, { qty: c.qty }); cart[it.slug] = c; save(); track('add_to_cart', { currency: 'VND', value: it.p, items: [{ item_id: it.slug, item_name: it.n, price: it.p, quantity: q }] }); };
+  const add = (it, q = 1) => { it = vfix(it); if (!it.slug || !it.p) return; it = { ...it, p: SP(it.p) }; const c = cart[it.slug] || { ...it, qty: 0 }; c.qty = Math.min(10, c.qty + q); Object.assign(c, it, { qty: c.qty }); cart[it.slug] = c; save(); track('add_to_cart', { currency: 'VND', value: it.p, items: [{ item_id: it.slug, item_name: it.n, price: it.p, quantity: q }] }); };
   const toast = (h) => { const t = $('.toast'); if (!t) return; t.innerHTML = h; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 3600); };
 
   document.addEventListener('click', (ev) => {
