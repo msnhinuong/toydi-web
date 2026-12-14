@@ -16,20 +16,20 @@ def post_card(x, R):
     vis = ' data-vis="1"' if x.get('visual') else ''
     badge = '<span class="vbadge"><span class="vdot" aria-hidden="true"></span>Bài tương tác</span>' if x.get('visual') else ''
     s = x['slug']
-    return (f'<a class="post" data-cat="{e(x["cat"])}"{vis} href="{R}cam-nang/{s}/index.html"><div class="pc own">'
+    return (f'<a class="post" data-cat="{e(x["cat"])}"{vis} href="{R}cam-nang/{s}/"><div class="pc own">'
             f'<img src="{R}img/blog/sm/{s}.webp" srcset="{R}img/blog/xs/{s}.webp 320w, {R}img/blog/sm/{s}.webp 600w" sizes="(max-width: 760px) 48vw, 300px" alt="" width="600" height="400" loading="lazy">{badge}</div>'
             f'<div class="pt"><span class="k">{e(x["cat"])}</span><h3>{e(tq(x["title"]))}</h3><p>{e(tq(x["card"]))}</p></div></a>')
 
 
 def bs_card(x, R, lazy=False):
     s = x['slug']
-    return (f'<a class="bs-card" href="{R}cam-nang/{s}/index.html"><div class="bs-img"><img src="{R}img/blog/{s}.webp" '
+    return (f'<a class="bs-card" href="{R}cam-nang/{s}/"><div class="bs-img"><img src="{R}img/blog/{s}.webp" '
             f'srcset="{R}img/blog/sm/{s}.webp 600w, {R}img/blog/md/{s}.webp 800w, {R}img/blog/{s}.webp 1200w" sizes="(max-width: 820px) 92vw, 640px" alt="" width="900" height="600"{' loading="lazy"' if lazy else ''}></div>'
             f'<div class="bs-txt"><span class="k">{e(x["cat"])}</span><h3>{e(tq(x["title"]))}</h3><p>{e(tq(x["card"]))}</p><span class="bs-more">Đọc bài →</span></div></a>')
 
 
-POST_RE = re.compile(r'<a class="post" data-cat="[^"]*"(?: data-vis="1")? href="(?:\.\./)*cam-nang/([a-z0-9-]+)/index\.html">.*?</div></a>', re.S)
-BS_RE = re.compile(r'<a class="bs-card" href="(?:\.\./)*cam-nang/([a-z0-9-]+)/index\.html">.*?</div></a>', re.S)
+POST_RE = re.compile(r'<a class="post" data-cat="[^"]*"(?: data-vis="1")? href="(?:\.\./)*cam-nang/([a-z0-9-]+)/(?:index\.html)?">.*?</div></a>', re.S)
+BS_RE = re.compile(r'<a class="bs-card" href="(?:\.\./)*cam-nang/([a-z0-9-]+)/(?:index\.html)?">.*?</div></a>', re.S)
 
 
 # ---------- markdown đơn giản -> HTML (cùng quy ước với bài cũ) ----------
@@ -42,11 +42,11 @@ def _inline(t, R):
     def link(m):
         txt, href = m.group(1), m.group(2)
         if href.startswith('sp:'):
-            return f'<a class="plink" href="{R}san-pham/{href[3:]}/index.html">{txt}</a>'
+            return f'<a class="plink" href="{R}san-pham/{href[3:]}/">{txt}</a>'
         if href.startswith('post:'):
-            return f'<a class="plink" href="{R}cam-nang/{href[5:]}/index.html">{txt}</a>'
+            return f'<a class="plink" href="{R}cam-nang/{href[5:]}/">{txt}</a>'
         if href.startswith('cat:'):
-            return f'<a class="plink" href="{R}san-pham/index.html?dm={href[4:]}">{txt}</a>'
+            return f'<a class="plink" href="{R}san-pham/?dm={href[4:]}">{txt}</a>'
         return f'<a href="{href}" target="_blank" rel="noopener">{txt}</a>'
     return re.sub(r'\[([^\]]+)\]\(([^)]+)\)', link, t)
 
@@ -117,18 +117,18 @@ def render_post(x, body_html, allposts, P):
     src = ''
     if x.get('sources'):
         src = '<div class="srcs"><h3>Nguồn tham khảo</h3><ul>' + ''.join(f'<li><a href="{u}" target="_blank" rel="noopener">{e(t)}</a></li>' for t, u in x['sources']) + '</ul></div>'
-    art = (f'<article class="wrap art"><div class="crumbs"><a href="{R}index.html">Trang chủ</a> / <a href="{R}cam-nang/index.html">Cẩm nang</a> / {e(x["cat"])}</div>\n'
+    art = (f'<article class="wrap art"><div class="crumbs"><a href="{R or './'}">Trang chủ</a> / <a href="{R}cam-nang/">Cẩm nang</a> / {e(x["cat"])}</div>\n'
            f'<span class="k">{e(x["cat"])}</span><h1>{e(title)}</h1><p class="lede">{e(tq(x["excerpt"]))}</p>{cover}\n'
            f'<div class="prose">{body_html}</div>{faq}{src}\n'
            f'<div class="ctas"><a class="pill solid" href="#" data-dm="">Nhắn Toydi tư vấn</a><button class="pill" data-share="{e(title)} – Cẩm nang Toydi">Gửi cho người ấy</button></div></article>\n')
     B = {p['slug']: p for p in P}
     prods = [B[k] for k in x.get('products', []) if k in B]
-    sec_p = (f'<section class="sec blush"><div class="wrap"><div class="sec-head"><h2>Món được <em>nhắc đến</em></h2><a class="more" href="{R}san-pham/index.html">Xem tất cả</a></div>'
+    sec_p = (f'<section class="sec blush"><div class="wrap"><div class="sec-head"><h2>Món được <em>nhắc đến</em></h2><a class="more" href="{R}san-pham/">Xem tất cả</a></div>'
              f'<div class="grid">{"".join(lib.card(p, R) for p in prods)}</div></div></section>\n') if prods else ''
     rel = [y for y in allposts if y['slug'] != s and y['cat'] == x['cat']][:3]
     if len(rel) < 3:
         rel += [y for y in allposts if y['slug'] != s and y not in rel][:3 - len(rel)]
-    sec_r = (f'<section class="sec stone"><div class="wrap"><div class="sec-head"><h2>Đọc <em>tiếp</em></h2><a class="more" href="{R}cam-nang/index.html">Tất cả bài</a></div>'
+    sec_r = (f'<section class="sec stone"><div class="wrap"><div class="sec-head"><h2>Đọc <em>tiếp</em></h2><a class="more" href="{R}cam-nang/">Tất cả bài</a></div>'
              f'<div class="posts">{"".join(post_card(y, R) for y in rel)}</div></div></section>\n')
     tpl = lib.read('cam-nang/trung-rung-gia-bao-nhieu/index.html')
     tail = tpl[tpl.index('<footer'):]

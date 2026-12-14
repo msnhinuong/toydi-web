@@ -37,7 +37,18 @@ def read(path):
         return f.read()
 
 
+# Link sạch: 'san-pham/x/index.html' -> 'san-pham/x/' ; 'index.html' -> './'
+# (Google gộp về 1 địa chỉ; GitHub Pages tự mở index.html của thư mục)
+_LK1 = re.compile(r"(?<=/)index\.html(?=[#?\"'`])")
+_LK2 = re.compile(r"(?<=[\"'`=])index\.html(?=[#?\"'`])")
+
+def clean_links(s):
+    return _LK2.sub('./', _LK1.sub('', s))
+
+
 def write(path, s):
+    if path.endswith(('.html', '.js')):
+        s = clean_links(s)
     full = os.path.join(SITE, path)
     os.makedirs(os.path.dirname(full) or '.', exist_ok=True)
     with open(full, 'w', encoding='utf-8') as f:
@@ -92,7 +103,7 @@ def card(p, R):
     else:
         btn = (f'<span class="dm ord-on" role="button" tabindex="0" data-add data-slug="{p["slug"]}" '
                f'data-n="{e(p["name"])}" data-p="{p["price"]}" data-img="{sm}">+ Thêm vào giỏ</span>')
-    return (f'<a class="card" href="{R}san-pham/{p["slug"]}/index.html"><div class="ph">'
+    return (f'<a class="card" href="{R}san-pham/{p["slug"]}/"><div class="ph">'
             f'<img src="{R}{sm}" srcset="{R}{xs} 320w, {R}{sm} 600w" sizes="(max-width: 760px) 48vw, 300px" '
             f'alt="{e(p["name"])}" width="600" height="600" loading="lazy">{lab}</div>'
             f'<h3>{e(tq(p["name"]))}</h3><p class="short">{e(tq(p["short"]))}</p><div class="row">'
@@ -100,7 +111,7 @@ def card(p, R):
             f'<span class="dm ord-off" data-dm="{e(p["name"])}">Nhắn tin đặt</span>{btn}</div></a>')
 
 
-CARD_RE = re.compile(r'<a class="card" href="(?:\.\./)*san-pham/([a-z0-9-]+)/index\.html">.*?</div></a>', re.S)
+CARD_RE = re.compile(r'<a class="card" href="(?:\.\./)*san-pham/([a-z0-9-]+)/(?:index\.html)?">.*?</div></a>', re.S)
 
 
 # ---------- thẻ bài viết ----------
