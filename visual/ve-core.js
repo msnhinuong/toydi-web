@@ -37,7 +37,7 @@ window.VE = (() => {
     fn(S[0].dataset.step);
   };
   const card = (d, sub) => {
-    const a = document.createElement('a'); a.className = 've-pick'; a.href = `${R}san-pham/${d.slug}/index.html`;
+    const a = document.createElement('a'); a.className = 've-pick'; a.href = `${R}san-pham/${d.slug}/`;
     const im = document.createElement('img'); im.src = R + d.img; im.alt = d.name; im.loading = 'lazy'; im.width = 400; im.height = 400;
     const s = document.createElement('span'); s.textContent = d.name;
     const sm = document.createElement('small'); sm.textContent = sub;

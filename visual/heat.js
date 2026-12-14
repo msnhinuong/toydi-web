@@ -22,7 +22,7 @@
     const rs = D.rows.filter((r) => (filter === 'all' || r.cats.includes(filter)) && (lvf === 'all' || r.lv === lvf)).sort(SORT[sortSel.value]);
     body.replaceChildren(...rs.map((r) => {
       const tr = document.createElement('tr');
-      const a = document.createElement('a'); a.href = `${V.R}san-pham/${r.slug}/index.html`; a.className = 've-hprod';
+      const a = document.createElement('a'); a.href = `${V.R}san-pham/${r.slug}/`; a.className = 've-hprod';
       const im = document.createElement('img'); im.src = V.R + r.img; im.alt = ''; im.loading = 'lazy'; im.width = 48; im.height = 48;
       const s = document.createElement('span'); s.textContent = r.name;
       const sm = document.createElement('small'); sm.textContent = r.cats.map((c) => GN[c]).join(' · ') + (r.water ? ' · chống nước' : '');

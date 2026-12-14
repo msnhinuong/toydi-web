@@ -40,7 +40,7 @@
       circ.setAttribute('r', 0); ring.textContent = ''; appNote.setAttribute('opacity', 1);
       roomEls.forEach((rm) => { rm.r.setAttribute('fill-opacity', .2); rm.r.setAttribute('fill', '#D67A91'); });
       ans.textContent = `${data.app.length} món điều khiển qua app: cả căn hộ, cả khi người ấy ở thành phố khác.`;
-      data.app.forEach((d) => { const li = document.createElement('li'); const a = document.createElement('a'); a.className = 'plink'; a.href = `${VE.R}san-pham/${d.slug}/index.html`; a.textContent = d.name; li.append(a); list.append(li); });
+      data.app.forEach((d) => { const li = document.createElement('li'); const a = document.createElement('a'); a.className = 'plink'; a.href = `${VE.R}san-pham/${d.slug}/`; a.textContent = d.name; li.append(a); list.append(li); });
       track('remote_pick', { pick: 'app' }); return;
     }
     const r = +v; appNote.setAttribute('opacity', 0);

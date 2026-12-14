@@ -34,12 +34,12 @@
       ['2026-12-24',[['co-zung','Cọ rung','CHO NÀNG'],['kep-ti-no-chuong','Kẹp ti nơ chuông','CẶP ĐÔI'],['coc-grenade','Cốc Grenade','CHO CHÀNG']]],
       ['2026-12-26',[['trung-luoi-rung-galaku','Galaku','CHO NÀNG'],['trung-zung-lilo-dieu-khien','Lilo điều khiển','CẶP ĐÔI'],['coc-moon','Cốc Moon','CHO CHÀNG']]]];
     var set=SETS[0][1];SETS.forEach(function(s){if(now>=Date.parse(s[0]+'T00:00:00+07:00'))set=s[1]});
-    var prod=function(cls,slug,name,tag){return '<a class="'+cls+'" href="'+R+'san-pham/'+slug+'/index.html"><img src="'+R+'img/products/md/'+slug+'.webp" alt="'+name+'" loading="eager">'+(tag?'<i>'+tag+'</i>':'')+'<b>'+name+'</b></a>'};
+    var prod=function(cls,slug,name,tag){return '<a class="'+cls+'" href="'+R+'san-pham/'+slug+'/"><img src="'+R+'img/products/md/'+slug+'.webp" alt="'+name+'" loading="eager">'+(tag?'<i>'+tag+'</i>':'')+'<b>'+name+'</b></a>'};
     var slide='<div class="hslide scene xm-slide" style="--ar:2.402" role="group" aria-roledescription="slide" aria-label="Quà Noel"><div class="xm-spark"></div><div class="wrap">'+
       '<div class="xm-col">'+set.map(function(x,i){return prod('c'+(i+1),x[0],x[1],x[2])}).join('')+'</div>'+
       '<div class="copy"><span class="sx hsx">Giáng sinh 2026</span><span class="tag">MÙA QUÀ 18+</span><h2 class="ht">Quà Noel <em>cho người ấy</em></h2>'+
       '<p class="sub">Món quà riêng tư nhất mùa này: gói hộp kín, không tên sản phẩm, giao tận tay trước đêm 24.</p>'+
-      '<div class="ctas"><a class="pill solid xm-solid" href="'+R+'cam-nang/qua-noel-cho-nguoi-yeu-nu/index.html">Quà cho nàng</a><a class="pill" href="'+R+'cam-nang/qua-noel-cho-nguoi-yeu-nam/index.html">Quà cho chàng</a><a class="pill" href="'+R+'cam-nang/qua-noel-gia-re-y-nghia/index.html">Dưới 400K</a></div>'+
+      '<div class="ctas"><a class="pill solid xm-solid" href="'+R+'cam-nang/qua-noel-cho-nguoi-yeu-nu/">Quà cho nàng</a><a class="pill" href="'+R+'cam-nang/qua-noel-cho-nguoi-yeu-nam/">Quà cho chàng</a><a class="pill" href="'+R+'cam-nang/qua-noel-gia-re-y-nghia/">Dưới 400K</a></div>'+
       '<p class="htrust">Đặt trước 20/12 để kịp nhận trước Giáng sinh · COD, kiểm tra rồi trả</p></div></div></div>';
     first.insertAdjacentHTML('beforebegin',slide);
     // đặt slide Noel làm slide đang hiện, đánh số lại
@@ -335,7 +335,7 @@ body .pill.solid:not(.oos):hover{background:linear-gradient(135deg,#B3202A,#8E15
     const finish = () => {
       const L = pool().map(p => [score(p), p]).sort((a, b) => b[0] - a[0]).map(x => x[1]);
       const [p, ...alt] = L;
-      const card = (x, big) => `<a class="${big ? 'rmain' : 'ralt'}" href="${ROOT}san-pham/${x.slug}/index.html"><img src="${ROOT}${x.img}" alt="${x.name}" width="${big ? 160 : 72}" height="${big ? 160 : 72}"><span>${big ? '<span class="tag">Hợp với bạn nhất</span>' : ''}<b>${x.name}</b><i>${x.price.toLocaleString('vi-VN')}đ</i></span></a>`;
+      const card = (x, big) => `<a class="${big ? 'rmain' : 'ralt'}" href="${ROOT}san-pham/${x.slug}/"><img src="${ROOT}${x.img}" alt="${x.name}" width="${big ? 160 : 72}" height="${big ? 160 : 72}"><span>${big ? '<span class="tag">Hợp với bạn nhất</span>' : ''}<b>${x.name}</b><i>${x.price.toLocaleString('vi-VN')}đ</i></span></a>`;
       const over = +ans.budget && p.price > +ans.budget;
       r.innerHTML = card(p, true) + (over ? `<p class="rnote">Món đúng tính năng bạn chọn nhỉnh hơn ngân sách ${(p.price - ans.budget).toLocaleString('vi-VN')}đ. Nhắn Toydi để được tư vấn thêm.</p>` : '') + `<p class="rmore">Cũng hợp với bạn</p><div class="ralts">${alt.slice(0, 2).map(x => card(x)).join('')}</div><div class="ctas"><button type="button" class="pill solid ord-on" data-buy data-slug="${p.slug}" data-n="${p.name}" data-p="${p.price}" data-img="${p.img}">Đặt ngay ${p.name}</button><button type="button" class="pill ord-on" data-add data-slug="${p.slug}" data-n="${p.name}" data-p="${p.price}" data-img="${p.img}">Thêm vào giỏ</button><button class="pill solid ord-off" data-dm="${p.name}">Nhắn Toydi kèm kết quả</button><button class="pill ord-on" data-dm="${p.name}">Hỏi Toydi kèm kết quả</button></div>`;
       r.classList.add('show'); again.hidden = false;
@@ -369,7 +369,7 @@ body .pill.solid:not(.oos):hover{background:linear-gradient(135deg,#B3202A,#8E15
       $('[data-pos-steps]').innerHTML = p.steps.map(t => `<li>${t}</li>`).join('');
       $('[data-pos-why]').textContent = p.why; $('[data-pos-tip]').textContent = p.tip;
       const toy = $('[data-pos-toy]'), pr = toyFor(p, pi);
-      if (pr) { toy.href = `${ROOT}san-pham/${pr.slug}/index.html`; toy.innerHTML = `<img src="${ROOT}${pr.img}" alt="" width="64" height="64" loading="lazy"><span><small>Thêm cho vui</small>${pr.name} · ${pr.price.toLocaleString('vi-VN')}đ</span>`; toy.hidden = false; }
+      if (pr) { toy.href = `${ROOT}san-pham/${pr.slug}/`; toy.innerHTML = `<img src="${ROOT}${pr.img}" alt="" width="64" height="64" loading="lazy"><span><small>Thêm cho vui</small>${pr.name} · ${pr.price.toLocaleString('vi-VN')}đ</span>`; toy.hidden = false; }
       else toy.hidden = true;
       const sb = $('[data-share]', daily); if (sb) sb.dataset.share = `Tối nay thử "${p.name}" nhé? Toydi gợi ý`;
     };
@@ -395,7 +395,7 @@ body .pill.solid:not(.oos):hover{background:linear-gradient(135deg,#B3202A,#8E15
     const openModal = () => {
       const p = P[pi]; if (!modal) return;
       const mt = $('.pm-toy', modal), pr = toyFor(p, pi);
-      if (pr) { mt.href = `${ROOT}san-pham/${pr.slug}/index.html`; mt.innerHTML = `<img src="${ROOT}${pr.img}" alt="" width="84" height="84"><span><small>Gợi ý cho vui</small><b>${pr.name}</b><i>${pr.price.toLocaleString('vi-VN')}đ</i></span><em>Xem món</em>`; mt.hidden = false; } else mt.hidden = true;
+      if (pr) { mt.href = `${ROOT}san-pham/${pr.slug}/`; mt.innerHTML = `<img src="${ROOT}${pr.img}" alt="" width="84" height="84"><span><small>Gợi ý cho vui</small><b>${pr.name}</b><i>${pr.price.toLocaleString('vi-VN')}đ</i></span><em>Xem món</em>`; mt.hidden = false; } else mt.hidden = true;
       $('.pm-name', modal).textContent = p.name; $('.pm-en', modal).textContent = p.en + ' · ' + DAILY.levels[p.level] + ' · ' + DAILY.places[p.place]; $('.pm-why', modal).textContent = p.why;
       const art = $('.pm-art', modal); const src = `${ROOT}img/tu-the/${String(pi + 1).padStart(2, '0')}.webp`;
       art.innerHTML = `<span class="pm-num">${String(pi + 1).padStart(2, '0')}</span><span class="pm-dots">${'●'.repeat(p.level)}${'○'.repeat(3 - p.level)}</span>`;
@@ -497,7 +497,7 @@ body .pill.solid:not(.oos):hover{background:linear-gradient(135deg,#B3202A,#8E15
     render();
   }
   function card(p) {
-    return `<a class="card" href="${ROOT}san-pham/${p.slug}/index.html"><div class="ph"><img src="${ROOT}${p.img}" alt="${p.name}" width="600" height="600" loading="lazy">${p.label ? `<span class="tag">${p.label}</span>` : ''}${p.noimg ? `<span class="ph-name">${p.name}<small>Ảnh đang cập nhật</small></span>` : ''}</div><h3>${p.name}</h3><p class="short">${p.short}</p><div class="row"><span class="price">${p.variants ? 'từ ' : ''}${p.price.toLocaleString('vi-VN')}đ</span><span class="dm ord-off" data-dm="${p.name}">Nhắn tin đặt</span>${p.oos ? `<span class="dm ord-on oos" aria-disabled="true">Tạm hết hàng</span>` : `<span class="dm ord-on" role="button" tabindex="0" data-add data-slug="${p.slug}" data-n="${p.name}" data-p="${p.price}" data-img="${p.img}">+ Thêm vào giỏ</span>`}</div></a>`;
+    return `<a class="card" href="${ROOT}san-pham/${p.slug}/"><div class="ph"><img src="${ROOT}${p.img}" alt="${p.name}" width="600" height="600" loading="lazy">${p.label ? `<span class="tag">${p.label}</span>` : ''}${p.noimg ? `<span class="ph-name">${p.name}<small>Ảnh đang cập nhật</small></span>` : ''}</div><h3>${p.name}</h3><p class="short">${p.short}</p><div class="row"><span class="price">${p.variants ? 'từ ' : ''}${p.price.toLocaleString('vi-VN')}đ</span><span class="dm ord-off" data-dm="${p.name}">Nhắn tin đặt</span>${p.oos ? `<span class="dm ord-on oos" aria-disabled="true">Tạm hết hàng</span>` : `<span class="dm ord-on" role="button" tabindex="0" data-add data-slug="${p.slug}" data-n="${p.name}" data-p="${p.price}" data-img="${p.img}">+ Thêm vào giỏ</span>`}</div></a>`;
   }
   window.toydiCard = card;
 })();

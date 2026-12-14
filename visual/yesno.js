@@ -40,10 +40,10 @@
     sug.replaceChildren();
     if (prods.length) {
       const h = document.createElement('p'); h.className = 'bd-lab'; h.textContent = 'Món hợp với danh sách của bạn'; sug.append(h);
-      prods.forEach((p) => { const a = document.createElement('a'); a.className = 'bd-mini'; a.href = `${R}san-pham/${p.slug}/index.html`; a.innerHTML = `<img src="${R}${p.img}" alt="" width="56" height="56" loading="lazy"><span></span>`; a.querySelector('span').textContent = `${p.name} · ${vnd(p.price)}`; sug.append(a); });
+      prods.forEach((p) => { const a = document.createElement('a'); a.className = 'bd-mini'; a.href = `${R}san-pham/${p.slug}/`; a.innerHTML = `<img src="${R}${p.img}" alt="" width="56" height="56" loading="lazy"><span></span>`; a.querySelector('span').textContent = `${p.name} · ${vnd(p.price)}`; sug.append(a); });
     }
     const T = { 'bondage-troi-an-toan': 'Trói sao cho an toàn', 'spanking-impact-play-an-toan': 'Spanking: vùng nên và không nên', 'sensation-play-bit-mat-nen-da-lanh': 'Sensation play: bịt mắt, nến, đá lạnh', 'fantasy-nhap-vai-cho-nguoi-moi': 'Nhập vai cho người mới' };
-    posts.forEach((s) => { const a = document.createElement('a'); a.className = 'plink bd-postl'; a.href = `${R}cam-nang/${s}/index.html`; a.textContent = 'Đọc trước: ' + (T[s] || s); sug.append(a); });
+    posts.forEach((s) => { const a = document.createElement('a'); a.className = 'plink bd-postl'; a.href = `${R}cam-nang/${s}/`; a.textContent = 'Đọc trước: ' + (T[s] || s); sug.append(a); });
   };
   root.querySelectorAll('.bd-row').forEach((row) => {
     const k = row.dataset.act, bs = row.querySelectorAll('button');

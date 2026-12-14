@@ -123,14 +123,14 @@
         picks.appendChild(p); return;
       }
       fit.forEach((d) => {
-        const a = document.createElement('a'); a.className = 've-pick'; a.href = `${R}san-pham/${d.slug}/index.html`;
+        const a = document.createElement('a'); a.className = 've-pick'; a.href = `${R}san-pham/${d.slug}/`;
         const im = document.createElement('img'); im.src = R + d.img; im.alt = d.name; im.loading = 'lazy'; im.width = 400; im.height = 400;
         const s = document.createElement('span'); s.textContent = d.name;
         const sm = document.createElement('small'); sm.textContent = `Rộng ${cm(d.w)} cm · ${d.ppc ? 'khoảng ' + vnd(d.ppc) + '/chiếc' : vnd(d.price)}`;
         a.append(im, s, sm); picks.appendChild(a);
       });
       if (all.length > fit.length) {
-        const more = document.createElement('a'); more.className = 've-more'; more.href = `${R}san-pham/index.html?dm=bcs`;
+        const more = document.createElement('a'); more.className = 've-more'; more.href = `${R}san-pham/?dm=bcs`;
         more.textContent = `Xem cả ${all.length} loại vừa với bạn trong danh mục bao cao su →`; picks.appendChild(more);
       }
     };

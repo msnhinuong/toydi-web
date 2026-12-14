@@ -40,7 +40,7 @@
     $$('[data-cart-count]').forEach((b) => { b.textContent = n; b.hidden = !n; });
     // thanh giỏ dính dưới màn hình (trừ trang đặt hàng và trang sản phẩm đã có thanh mua riêng)
     if ($('#checkout') || $('.mbar')) return;
-    if (!bar) { bar = document.createElement('a'); bar.className = 'cartbar'; bar.href = R + 'dat-hang/index.html'; document.body.append(bar); }
+    if (!bar) { bar = document.createElement('a'); bar.className = 'cartbar'; bar.href = R + 'dat-hang/'; document.body.append(bar); }
     const t = totals();
     bar.innerHTML = `<span><em class="cb1"><b>${n} món</b> · ${vnd(t.sub - t.disc)}${t.disc ? ' (đã −5%)' : ''}</em>${t.sub < FREE ? `<small>Thêm ${vnd(FREE - t.sub)} để miễn phí ship</small>` : '<small>Đã được miễn phí ship</small>'}</span><i>Đặt hàng →</i>`;
     bar.hidden = !n; document.body.classList.toggle('has-cartbar', !!n);
@@ -56,10 +56,10 @@
     ev.preventDefault(); ev.stopPropagation();
     const el = a || b;
     if (OOS.has(el.dataset.slug)) { toast(`${esc(el.dataset.n || 'Món này')} đang tạm hết hàng`); return; }
-    if (b) { if (!cart[el.dataset.slug]) add(item(el)); track('begin_checkout', { currency: 'VND', value: totals().tot }); location.href = R + 'dat-hang/index.html'; return; }
+    if (b) { if (!cart[el.dataset.slug]) add(item(el)); track('begin_checkout', { currency: 'VND', value: totals().tot }); location.href = R + 'dat-hang/'; return; }
     add(item(el));
     if (el.dataset.also) { const [slug, n, p, img] = el.dataset.also.split('|'); if (!cart[slug]) add({ slug, n, p: +p, img }); }
-    toast(`Đã thêm ${esc(el.dataset.also ? 'cả hai món' : el.dataset.n)} vào giỏ · <a href="${R}dat-hang/index.html">Xem giỏ</a>`);
+    toast(`Đã thêm ${esc(el.dataset.also ? 'cả hai món' : el.dataset.n)} vào giỏ · <a href="${R}dat-hang/">Xem giỏ</a>`);
     document.dispatchEvent(new Event('td:cart'));
     if (el.classList.contains('pill') || el.classList.contains('dm')) { const o = el.textContent; el.textContent = '✓ Đã thêm'; el.classList.add('added'); setTimeout(() => { el.textContent = o; el.classList.remove('added'); }, 1400); }
   }, true);
@@ -85,8 +85,8 @@
 
   const render = () => {
     const ls = lines(), t = totals();
-    $('#co-items').innerHTML = ls.length ? ls.map((x) => `<div class="co-item"><a href="${R}san-pham/${x.slug.split('~')[0]}/index.html"><img src="${R}${x.img}" alt="" width="88" height="88"></a><div><a href="${R}san-pham/${x.slug}/index.html"><b>${esc(x.n)}</b></a><small>${vnd(x.p)}</small></div><div class="co-qty"><button type="button" data-q="${x.slug}" data-d="-1" aria-label="Bớt ${esc(x.n)}">−</button><span>${x.qty}</span><button type="button" data-q="${x.slug}" data-d="1" aria-label="Thêm ${esc(x.n)}">+</button></div></div>`).join('')
-      : `<p class="co-empty">Giỏ đang trống. <a href="${R}san-pham/index.html">Xem tất cả sản phẩm →</a></p>${(() => { const mix = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }; const ok = (window.PRODUCTS || []).filter((p) => !p.oos && !p.noimg && p.price && p.k === 'toy'); const best = mix(ok.filter((p) => /bán chạy|best/i.test(p.label || ''))).slice(0, 1); const pick = best.concat(mix(ok.filter((p) => !best.includes(p)))).slice(0, 4); return pick.length ? `<p class="co-h3">Gợi ý cho bạn</p><div class="co-upg co-best">${pick.map((p) => `<div class="co-up"><a href="${R}san-pham/${p.slug}/index.html"><img src="${R}${p.img}" alt="" width="300" height="300" loading="lazy"></a><div><b>${esc(p.name)}</b><small>${vnd(SP(p.price))}</small></div><button type="button" class="pill" data-add data-slug="${p.slug}" data-n="${esc(p.name)}" data-p="${p.price}" data-img="${p.img}">+ Thêm</button></div>`).join('')}</div>` : ''; })()}`;
+    $('#co-items').innerHTML = ls.length ? ls.map((x) => `<div class="co-item"><a href="${R}san-pham/${x.slug.split('~')[0]}/"><img src="${R}${x.img}" alt="" width="88" height="88"></a><div><a href="${R}san-pham/${x.slug}/"><b>${esc(x.n)}</b></a><small>${vnd(x.p)}</small></div><div class="co-qty"><button type="button" data-q="${x.slug}" data-d="-1" aria-label="Bớt ${esc(x.n)}">−</button><span>${x.qty}</span><button type="button" data-q="${x.slug}" data-d="1" aria-label="Thêm ${esc(x.n)}">+</button></div></div>`).join('')
+      : `<p class="co-empty">Giỏ đang trống. <a href="${R}san-pham/">Xem tất cả sản phẩm →</a></p>${(() => { const mix = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }; const ok = (window.PRODUCTS || []).filter((p) => !p.oos && !p.noimg && p.price && p.k === 'toy'); const best = mix(ok.filter((p) => /bán chạy|best/i.test(p.label || ''))).slice(0, 1); const pick = best.concat(mix(ok.filter((p) => !best.includes(p)))).slice(0, 4); return pick.length ? `<p class="co-h3">Gợi ý cho bạn</p><div class="co-upg co-best">${pick.map((p) => `<div class="co-up"><a href="${R}san-pham/${p.slug}/"><img src="${R}${p.img}" alt="" width="300" height="300" loading="lazy"></a><div><b>${esc(p.name)}</b><small>${vnd(SP(p.price))}</small></div><button type="button" class="pill" data-add data-slug="${p.slug}" data-n="${esc(p.name)}" data-p="${p.price}" data-img="${p.img}">+ Thêm</button></div>`).join('')}</div>` : ''; })()}`;
     const left = FREE - t.sub;
     const ks = new Set(ls.map((x) => KIND[x.slug]));
     const hint = (window.TD_SALE && window.TD_SALE.on()) ? '<p class="co-hint ok">Đã áp dụng <b>giảm 15% ưu đãi 12.12</b> trên giá từng món.</p>' : ks.has('toy') && !t.disc ? '<p class="co-hint">Thêm 1 gel bôi trơn hoặc bao cao su để được <b>giảm 5%</b> cả đơn.</p>' : t.disc ? '<p class="co-hint ok">Đã áp dụng <b>giảm 5%</b> combo đồ chơi + gel/bao cao su.</p>' : '';
