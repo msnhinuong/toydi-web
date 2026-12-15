@@ -23,7 +23,7 @@
   const VK = (p, code) => { const i = (p.variants || []).findIndex((v) => v[0] === code); return i < 0 ? null : (i ? p.slug + '~' + code : p.slug); };
   const VOOS = new Set(); (window.PRODUCTS || []).forEach((p) => (p.oos_v || []).forEach((c) => { const k = VK(p, c); if (k) VOOS.add(k); }));
   VOOS.forEach((k) => { delete cart[k]; });
-  const vfix = (it) => { if (!VOOS.has(it.slug)) return it; const p = (window.PRODUCTS || []).find((x) => x.slug === it.slug.split('~')[0]); const v = p && (p.variants || []).find((x) => !VOOS.has(VK(p, x[0]))); return v ? { ...it, slug: VK(p, v[0]), n: p.name + ' · ' + v[1].charAt(0).toLowerCase() + v[1].slice(1), p: v[2] } : {}; };
+  const vfix = (it) => { if (OOS.has(it.slug)) return {}; if (!VOOS.has(it.slug)) return it; const p = (window.PRODUCTS || []).find((x) => x.slug === it.slug.split('~')[0]); const v = p && (p.variants || []).find((x) => !VOOS.has(VK(p, x[0]))); return v ? { ...it, slug: VK(p, v[0]), n: p.name + ' · ' + v[1].charAt(0).toLowerCase() + v[1].slice(1), p: v[2] } : {}; };
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(cart)); } catch (e) {} count(); };
   const lines = () => Object.values(cart).filter((x) => x && x.qty > 0);
   // combo: đồ chơi + gel hoặc bao cao su → tự giảm 5% tiền hàng (khớp với Apps Script)
