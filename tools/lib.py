@@ -99,7 +99,7 @@ def card(p, R):
         lab += f'<span class="ph-name">{e(p["name"])}<small>Ảnh đang cập nhật</small></span>'
     frm = 'từ ' if p.get('variants') else ''
     if p.get('oos'):
-        btn = '<span class="dm ord-on oos" aria-disabled="true">Tạm hết hàng</span>'
+        btn = '<span class="dm ord-on oos" aria-disabled="true">Hết hàng</span>'
     else:
         btn = (f'<span class="dm ord-on" role="button" tabindex="0" data-add data-slug="{p["slug"]}" '
                f'data-n="{e(p["name"])}" data-p="{p["price"]}" data-img="{sm}">+ Thêm vào giỏ</span>')
