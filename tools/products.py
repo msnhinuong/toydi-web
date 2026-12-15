@@ -23,7 +23,7 @@ def sync():
     for f in lib.pages():
         t = lib.read(f); R = lib.rel(f); o = t
         t = PJ_RE.sub(lambda m: js, t)
-        t = lib.CARD_RE.sub(lambda m: lib.card(B[m.group(1)], R) if m.group(1) in B else m.group(0), t)
+        t = lib.CARD_RE.sub(lambda m: lib.card_sub(m, B[m.group(1)], R) if m.group(1) in B else m.group(0), t)
         if t != o: lib.write(f, t); changed.append(f)
     for p in P:
         f = f'san-pham/{p["slug"]}/index.html'

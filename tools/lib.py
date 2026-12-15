@@ -111,7 +111,7 @@ def card(p, R):
             f'<span class="dm ord-off" data-dm="{e(p["name"])}">Nhắn tin đặt</span>{btn}</div></a>')
 
 
-CARD_RE = re.compile(r'<a class="card" href="(?:\.\./)*san-pham/([a-z0-9-]+)/(?:index\.html)?">.*?</div></a>', re.S)
+CARD_RE = re.compile(r'<a class="card"(?: data-c="[^"]*")? href="(?:\.\./)*san-pham/([a-z0-9-]+)/(?:index\.html)?">.*?</div></a>', re.S)
 
 
 # ---------- thẻ bài viết ----------
@@ -186,3 +186,9 @@ def apply_partials(s, R):
         j = s.index(b, i) + len(b)
         s = s[:i] + partial(name).replace('{R}', R) + s[j:]
     return s
+
+
+def card_sub(m, p, R):
+    """Thay thẻ cũ bằng card() mới, giữ data-c (bộ lọc trang chủ) nếu có."""
+    c = re.match(r'<a class="card"( data-c="[^"]*")?', m.group(0)).group(1) or ''
+    return card(p, R).replace('<a class="card"', '<a class="card"' + c, 1)
