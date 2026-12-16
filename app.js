@@ -357,7 +357,7 @@ body .pill.solid:not(.oos):hover{background:linear-gradient(135deg,#B3202A,#8E15
     const pool = () => P.map((p, i) => i);
     let pi = day % P.length, fi = day % DAILY.facts.length;
     const dots = n => '●'.repeat(n) + '○'.repeat(3 - n);
-    const FALLBACK = ['trung-zung-lilo-dieu-khien', 'trung-zung-aphojoy', 'gel-sagami', 'quan-lot-zung-mini', 'nhan-ciu', 'but-zung-mini'];
+    const FALLBACK = ['trung-zung-lilo-dieu-khien', 'trung-zung-aphojoy', 'gel-sagami', 'quan-lot-zung-mini', 'nhan-ciu', 'gay-zung-bullet'];
     const toyFor = (p, i) => { const L = window.PRODUCTS || []; return L.find(x => x.slug === (p.toy || FALLBACK[i % FALLBACK.length])) || null; };
     const showPos = () => {
       const p = P[pi];
