@@ -485,6 +485,22 @@
   "k": "toy"
  },
  {
+  "slug": "ong-thut-ve-sinh",
+  "name": "Ống thụt vệ sinh",
+  "price": 68000,
+  "img": "img/products/sm/ong-thut-ve-sinh.webp",
+  "short": "Silicone y tế, 224 ml, vệ sinh cửa sau sạch sẽ, tự tin",
+  "cats": [
+   "cuasau"
+  ],
+  "tags": [
+   "moi"
+  ],
+  "label": "MỚI",
+  "bdsm": false,
+  "k": "toy"
+ },
+ {
   "slug": "chuoi-hat-4-nac",
   "name": "Chuỗi hạt 4 nấc",
   "price": 115000,
