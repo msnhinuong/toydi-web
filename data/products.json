@@ -529,9 +529,10 @@
    "moi",
    "nhogon"
   ],
-  "label": "",
+  "label": "Hết hàng",
   "bdsm": false,
-  "k": "toy"
+  "k": "toy",
+  "oos": true
  },
  {
   "slug": "buttplug-duoi-tho",
