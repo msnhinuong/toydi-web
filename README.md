@@ -33,3 +33,6 @@ Bài tương tác (có khối `ve`) và các trang tiện ích được sửa tr
 
 ## Tạm hết hàng
 - Ankni (11/12/2026): nhãn cũ "RUNG THỤT", chip trang sp "RUNG THỤT"; slide hero cũ lưu ở data/hero-ankni-slide.html (slide đầu tiên).
+
+## Feedback trên trang sản phẩm
+- `python3 tools/feedback.py`: mỗi trang sản phẩm hiện tối đa 4 ảnh feedback, ưu tiên feedback đúng món (data/feedback.json), rồi món cùng danh mục, rồi feedback chung. Chạy lại sau khi thêm sản phẩm hoặc thêm ảnh feedback.
