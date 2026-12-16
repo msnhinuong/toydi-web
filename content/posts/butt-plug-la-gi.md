@@ -14,6 +14,8 @@ faq:
     a: Lần đầu chỉ nên vài phút đến 15 phút. Khi đã quen có thể lâu hơn, nhưng thấy khó chịu, tê hoặc đau là tháo ra ngay.
   - q: Có cần thụt rửa trước khi dùng không?
     a: Không bắt buộc. Đi vệ sinh và tắm rửa trước là đủ cho đa số người. Nếu muốn thụt rửa, chỉ dùng nước ấm và làm nhẹ nhàng.
+  - q: Butt plug size bao nhiêu là vừa cho người mới?
+    a: Đường kính khoảng 1,8 đến 2,2 cm là điểm bắt đầu an toàn, ví dụ Butt plug trái tim (1,8 cm) hoặc nấc nhỏ của Butt plug 5 nấc. Thấy thoải mái sau vài lần dùng mới tăng lên size lớn hơn.
   - q: Dùng gel gốc nước hay silicone?
     a: Plug silicone dùng gel gốc nước. Plug kim loại hoặc thủy tinh dùng được cả hai loại. Gel cho cửa sau nên đặc một chút để bám lâu.
 sources:
@@ -49,6 +51,25 @@ Nguyên tắc vàng: **nhỏ hơn bạn nghĩ**. Size cỡ một ngón tay (đư
 - **[Set 4 butt plug](sp:set-4-buttplug):** 4 size từ 2,2 đến 4 cm để tập dần trong nhiều tuần, bằng nhựa dẻo. Muốn vệ sinh nhanh hơn, bạn có thể đeo bao cao su lên plug khi dùng, nhưng không bắt buộc.
 - **[Butt plug rung 3 nấc](sp:buttplug-zung-3-nac):** dành cho lúc đã quen, đường kính từ 2,9 cm.
 
+### Bảng so sánh size và chất liệu butt plug ở Toydi
+
+| Butt plug | Đường kính | Chất liệu | Giá | Hợp với |
+|---|---|---|---|---|
+| [Trái tim](sp:buttplug-trai-tim) | 1,8 cm | Kim loại | 115.000đ | Lần đầu |
+| [5 nấc](sp:buttplug-5-nac) | 1,7 → 2,8 cm | TPE dẻo | 125.000đ | Tập dần |
+| [Set 4 size](sp:set-4-buttplug) | 2,2 → 4 cm | Nhựa dẻo | 195.000đ | Lên size |
+| [Đuôi thỏ](sp:buttplug-duoi-tho) | 2,8 cm | Kim loại | 120.000đ | Nhập vai |
+| [Đuôi cáo](sp:buttplug-duoi-cao) | 2,8 cm | Kim loại | 245.000đ | Nhập vai |
+| [Rung 3 nấc](sp:buttplug-zung-3-nac) | 2,9 → 4,3 cm | Silicone | 395.000đ | Thêm rung |
+
+Cách đọc bảng: **đường kính** quyết định cảm giác căng nhiều hay ít, còn chiều dài ít quan trọng hơn với plug. Người mới nên bắt đầu dưới 2,5 cm, dùng vài lần thấy thoải mái rồi mới lên size tiếp theo, mỗi lần tăng khoảng 0,3 đến 0,5 cm.
+
+### Kim loại, silicone hay nhựa dẻo?
+
+- **Kim loại:** nhẵn, nặng, cảm giác chắc và "đầy" dù size nhỏ. Rửa sạch rất dễ, dùng được với mọi loại gel.
+- **Silicone, TPE dẻo:** mềm và ôm theo cơ thể, dễ chịu cho lần đầu. Chỉ dùng gel gốc nước để không làm hỏng bề mặt.
+- **Nhựa dẻo:** nhẹ, giá mềm, hợp để có cả bộ nhiều size tập dần.
+
 ## Cách dùng butt plug cho người mới
 
 1. **Thư giãn trước:** tắm nước ấm, dạo đầu, xoa vùng quanh hậu môn. Cơ vòng chỉ mở khi bạn thật sự thả lỏng.
@@ -58,6 +79,10 @@ Nguyên tắc vàng: **nhỏ hơn bạn nghĩ**. Size cỡ một ngón tay (đư
 5. **Tháo ra nhẹ nhàng:** hít thở sâu, thả lỏng và rút ra từ từ.
 
 Đừng dùng kem gây tê. Nó làm bạn không cảm nhận được khi cơ thể bảo dừng, dễ gây rách.
+
+## Mua butt plug ở đâu kín đáo?
+
+Toydi giao hàng trong hộp kín, không ghi tên sản phẩm, có thể chọn trả tiền khi nhận hàng. Nếu chưa chắc chọn size nào, bắt đầu với [Butt plug trái tim](sp:buttplug-trai-tim) hoặc [Butt plug 5 nấc](sp:buttplug-5-nac), cộng một chai [gel Vanessa & Co](sp:gel-vanessa). Xem thêm các món khác ở mục [Cửa sau](cat:cuasau).
 
 ## Vệ sinh và an toàn
 
