@@ -148,10 +148,9 @@
    "moi",
    "nhogon"
   ],
-  "label": "Hết hàng",
+  "label": "",
   "bdsm": false,
-  "k": "toy",
-  "oos": true
+  "k": "toy"
  },
  {
   "slug": "nhan-ciu",
