@@ -584,3 +584,9 @@ document.addEventListener('click', ev => {
   more.addEventListener('click', () => { lim += 24; show(); });
   show();
 })();
+
+/* Bấm khối feedback nhỏ cạnh nút mua -> cuộn tới mục feedback bên dưới */
+document.addEventListener('click', (e) => {
+  const f = e.target.closest('.pfb figure'); if (!f) return;
+  const s = document.querySelector('.pfbs'); if (s) s.scrollIntoView({ behavior: 'smooth', block: 'start' });
+});
