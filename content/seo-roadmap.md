@@ -1,26 +1,35 @@
-# Toydi SEO roadmap (cập nhật 11/12/2026)
+# Toydi SEO roadmap (cập nhật 18/12/2026)
 
-**Trạng thái 11/12:** đã đăng bài 1–8, đã sửa 3 bài cũ. Còn lại: bài 9–10. Kiểm tra lại Search Console khoảng 25/12.
+Nguồn: Search Console 28 ngày (21/11–18/12): 494 click, 4.970 lượt hiển thị, vị trí TB 7, 379 truy vấn, 153 trang.
+Đối thủ đã đối chiếu: lovestore.vn (~200 bài), chuyentinh.vn (~60 bài), lalendi.vn (17 bài), shophanhphuc.com (17 bài).
 
-Nguồn: Search Console (dữ liệu từ 7–8/12, 137 truy vấn, 1.130 lượt hiển thị, 100 click, vị trí TB 7,2), 68 bài đã đăng.
-Index: 220 trang đã lập chỉ mục; sitemap đọc thành công 10/12 (160 URL). 404 chủ yếu là link web cũ (Haravan); đã sửa 1 link lỗi {R} ở trang Cẩm nang.
+## Phát hiện chính
+- Các URL bài cũ thời Haravan vẫn được Google hiển thị ~1.000 lần/28 ngày nhưng đang chuyển về trang chung. Viết bài mới đúng chủ đề rồi trỏ URL cũ về bài đó là cách lấy lại nhanh nhất.
+- 18/12 đã trỏ lại: tim-hieu-ve-troi-nghe-thuat-cua-nhat-ban (303 lượt) → shibari-la-gi; sex-xong-roi… (21) → aftercare; cach-luyen-tap-co-kegel… → bai-tap-kegel.
 
 ## Bài mới (ưu tiên từ trên xuống)
-| # | Bài | Truy vấn đang có lượt hiển thị |
-|---|---|---|
-| 1 | Shibari là gì: nghệ thuật trói Nhật Bản cho người mới | shibari là gì, kinbaku, nghệ thuật trói, trói shibari, các kiểu trói |
-| 2 | Butt plug là gì: chọn size, cách dùng an toàn | butt plug (28), plug butt, butt pug |
-| 3 | Trứng Tenga là gì, dùng được mấy lần | tenga (17), trứng tenga |
-| 4 | Máu M, máu S là gì (thuật ngữ BDSM) | máu m là gì, máy bdsm |
-| 5 | Máy rung tai thỏ là gì, chọn loại nào | máy rung tai thỏ, máy rung cho nữ, máy rung |
-| 6 | Vòng cổ, roi, còng: đồ BDSM cho người mới | vòng cổ bdsm, roi da, roi đồ chơi td |
-| 7 | Chuỗi hạt hậu môn: cách dùng cho người mới | chuỗi hạt hậu môn, đồ chơi hậu môn |
-| 8 | Mua sextoy ở Đà Nẵng / Hà Nội / TP.HCM | sextoy da nang, shop đồ chơi người lớn uy tín, sextoy vn |
-| 9 | Cách đeo bao cao su đúng | (đề xuất từ trước) |
-| 10 | Gel bôi trơn là gì, cách dùng | (đề xuất từ trước) |
+| # | Bài | Bằng chứng | Trỏ URL cũ về |
+|---|---|---|---|
+| 1 | Squirt là gì? Có phải nước tiểu không, cách để nàng "ra nước" | URL cũ 121 lượt; squirt, squirt là gì, làm sao để squirt; lovestore + chuyentinh có | ban-biet-gi-ve-trai-nghiem-squirt-o-nu-gioi |
+| 2 | Phim gợi tình hay cho cặp đôi (phim chính thống trên nền tảng hợp pháp) | URL cũ 145 lượt; phim gợi tình 82 lượt vị trí 6,8 | top-nhung-bo-phim-goi-tinh…, list-phim-18…, goc-phim |
+| 3 | Sextoy cho người chưa quan hệ: món dùng bên ngoài, an toàn | URL cũ 50 lượt, 11 click | 4-san-pham-sex-toy-cho-ban-nu-chua-quan-he-tinh-duc |
+| 4 | Kỹ năng quan hệ bằng miệng cho chàng (an toàn + mẹo) | URL cũ 53 lượt, 9 click; blowjob, tips bj, các tư thế bj; lovestore ~10 bài | tips-blowjob-de-chang-xin-thua |
+| 5 | Tư thế giúp nàng dễ lên đỉnh (kèm món rung hợp từng tư thế) | lovestore, chuyentinh có nhiều; web có "Tư thế hôm nay" nhưng chưa có bài | — |
+| 6 | Bao cao su Sagami: so sánh các dòng (0.01, 0.02, Super Thin, 0.09, Miracle Fit, Exceed) | sagami superthin mỏng bao nhiêu, sagami 0.09, sagami size l, sagami original; lalendi có bài Sagami vs PlayAh | — |
+| 7 | Cosplay & đồ nhập vai cho cặp đôi | URL cũ 59 lượt; cosplay sex toy, sex toy cosplay | huong-dan-nang-lua-chon-do-cosplay-sexy |
+| 8 | Máy tập dương vật (penis pump): có làm to thật không, rủi ro | penis pump 16, dick pump, pump penis…; trang cũ may-penis-pump 34 lượt; lovestore có | — (Toydi không bán, bài thông tin, gợi ý vòng đeo) |
+| 9 | Âm đạo giả và cốc thủ dâm khác nhau thế nào | âm đạo giả 7 lượt vị trí 14; shophanhphuc, chuyentinh có | — |
+| 10 | Kích thích bằng tay (fingering) cho nàng | URL cũ cach-finger… 20 lượt; lovestore, chuyentinh có | cach-finger-sao-cho-dung-dieu |
+| 11 | Đồ chơi cho nam đồng tính | đồ chơi tình dục cho gay 6, máy rung gay 4 | — |
+| 12 | Quan hệ khi đến kỳ kinh: có nên không, lưu ý gì | lovestore có | — |
+| 13 | Vì sao không nên tự chế sextoy tại nhà | cách chế sex toy; chuyentinh, lovestore có bài hướng dẫn tự chế | — |
+| 14 | Kích thích núm vú & kẹp ti cho người mới | chuyentinh, lovestore có; Toydi bán kẹp ti nơ chuông | — |
 
-## Sửa bài cũ (thêm từ khoá vào tiêu đề / mục)
-- coc-thu-dam-cho-nguoi-moi: thêm "cách dùng cốc thủ dâm", "cốc thủ dâm có hại không" (cốc thủ dâm 18 lượt, vị trí 10)
-- aftercare-sau-cuoc-yeu: đưa "Aftercare là gì" vào tiêu đề (aftercare, aftercare là gì)
-- cuc-khoai-o-nu: thêm mục "Tại sao phụ nữ quan hệ không lên đỉnh"
-- bondage-troi-an-toan: link sang bài Shibari khi có
+## Sửa bài/trang cũ
+- do-choi-yeu-xa-dieu-khien-qua-app: thêm "sextoy không dây / kết nối Bluetooth" vào tiêu đề, mục riêng (sextoy ko dây 27 lượt, vị trí 8).
+- butt-plug-la-gi (74 lượt, vị trí 9,5), coc-thu-dam-cho-nguoi-moi (65, vị trí 9,8), trung-tenga-la-gi (tenga 58, vị trí 8,8): thêm liên kết nội bộ từ trang chủ/danh mục.
+- may-rung-la-gi: "máy rung" vị trí 15,7 → thêm bảng so sánh, liên kết từ trang danh mục Cho nàng.
+- phan-loai-…-phan-2 (113 lượt) đang trỏ về bài máy rung thụt/xoay: giữ nguyên.
+
+## Đã xong (11/12)
+Bài 1–8 roadmap cũ (shibari, butt plug, Tenga, máu M/S, tai thỏ, BDSM người mới, chuỗi hạt, mua sextoy ĐN/HN/HCM), bao cao su rách/tuột, gel gốc nước/silicone.
