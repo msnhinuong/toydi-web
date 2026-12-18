@@ -61,6 +61,7 @@ def main(path, cover=None):
     lib.write(f, posts.render_post(x, posts.md(body, R), P, PR))
     lib.save('posts.json', P)
     posts.update_index(P); posts.update_sitemap(x, today); posts.update_llms(x)
+    import tldr; tldr.run(m['slug'])
     print('OK', f)
 
 if __name__ == '__main__':

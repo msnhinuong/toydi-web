@@ -36,3 +36,6 @@ Bài tương tác (có khối `ve`) và các trang tiện ích được sửa tr
 
 ## Feedback trên trang sản phẩm
 - `python3 tools/feedback.py`: mỗi trang sản phẩm hiện tối đa 4 ảnh feedback, ưu tiên feedback đúng món (data/feedback.json), rồi món cùng danh mục, rồi feedback chung. Chạy lại sau khi thêm sản phẩm hoặc thêm ảnh feedback.
+
+## Tóm tắt nhanh (Cẩm nang)
+- `python3 tools/tldr.py [slug]`: chèn khung 3 ý chính sau đoạn mở bài. Tự lấy từ tiêu đề mục + câu đầu; sửa tay trong data/tldr.json. new_post.py tự chạy cho bài mới.
