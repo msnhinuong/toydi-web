@@ -1191,3 +1191,34 @@ footer .biz{font-size:12.5px;opacity:.75;margin:18px 0 0;line-height:1.6}
   .prose p,.prose li,.tldr li,.lede,.pdp .short,.hero .sub{font-weight:500}
   .prose p,.prose li{letter-spacing:.003em}
 }
+
+/* ---------- Đặt hàng trên điện thoại ---------- */
+.co-rm{display:inline-block;margin-top:2px;padding:6px 0;font:500 13px var(--sans);color:rgba(241,230,227,.7);text-decoration:underline;text-underline-offset:3px;min-height:32px}
+.co-rm:hover{color:#E89AB2}
+.co-item>div:nth-child(2){display:flex;flex-direction:column;align-items:flex-start}
+.co-bar{display:none}
+@media (max-width:760px){
+  .co-qty button{width:44px;height:44px;font-size:19px}
+  .co-qty{gap:2px}
+  .co-item{grid-template-columns:72px minmax(0,1fr) auto;gap:12px}
+  .co-item img{width:72px;height:72px}
+  .co-rm{min-height:40px;padding:10px 12px 10px 0}
+  body:has(#checkout) .xm-gar,body:has(#checkout) .bar{display:none}
+  .co-bar{display:block;position:fixed;left:0;right:0;bottom:0;z-index:35;background:rgba(18,12,24,.97);border-top:1px solid rgba(241,230,227,.14);box-shadow:0 -8px 24px rgba(0,0,0,.35);padding:10px max(16px,env(safe-area-inset-right,0px)) calc(10px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));transition:transform .25s,opacity .25s}
+  .co-bar[hidden]{display:none}
+  .co-bar.off{transform:translateY(110%);opacity:0;pointer-events:none}
+  .co-bar-row{display:flex;align-items:center;gap:12px}
+  .co-bar-t{flex:1;min-width:0;text-align:left;display:flex;flex-direction:column;gap:1px;min-height:44px;justify-content:center}
+  .co-bar-t small{font-size:12px;color:rgba(241,230,227,.75);text-decoration:underline;text-underline-offset:3px}
+  .co-bar-t b{font:700 19px/1.1 var(--sans);color:#F1E6E3;font-variant-numeric:tabular-nums}
+  .co-bar-go{flex:none;min-height:48px;padding:0 26px;justify-content:center;font-size:14px}
+  .co-bar-sum{max-height:50vh;overflow:auto;display:grid;gap:6px;font-size:14px;padding:4px 0 12px;margin-bottom:10px;border-bottom:1px solid rgba(241,230,227,.12)}
+  .co-bar-sum p{display:flex;justify-content:space-between;gap:12px;margin:0;font-variant-numeric:tabular-nums}
+  .co-bar-sum p span:first-child{min-width:0}
+  .co-bar-sum .sub{border-top:1px solid rgba(241,230,227,.12);padding-top:8px;margin-top:2px}
+  .co-bar-sum .tot{font-weight:700;font-size:16px}
+  body.cobar-on .exit{bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+  body.cobar-on .toast{bottom:150px}
+  body:has(#checkout) .co-wrap{padding-bottom:96px}
+  #checkout input,#checkout textarea{scroll-margin-top:90px;scroll-margin-bottom:170px}
+}

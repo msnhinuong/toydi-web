@@ -85,7 +85,7 @@
 
   const render = () => {
     const ls = lines(), t = totals();
-    $('#co-items').innerHTML = ls.length ? ls.map((x) => `<div class="co-item"><a href="${R}san-pham/${x.slug.split('~')[0]}/"><img src="${R}${x.img}" alt="" width="88" height="88"></a><div><a href="${R}san-pham/${x.slug}/"><b>${esc(x.n)}</b></a><small>${vnd(x.p)}</small></div><div class="co-qty"><button type="button" data-q="${x.slug}" data-d="-1" aria-label="Bớt ${esc(x.n)}">−</button><span>${x.qty}</span><button type="button" data-q="${x.slug}" data-d="1" aria-label="Thêm ${esc(x.n)}">+</button></div></div>`).join('')
+    $('#co-items').innerHTML = ls.length ? ls.map((x) => `<div class="co-item"><a href="${R}san-pham/${x.slug.split('~')[0]}/"><img src="${R}${x.img}" alt="" width="88" height="88"></a><div><a href="${R}san-pham/${x.slug}/"><b>${esc(x.n)}</b></a><small>${vnd(x.p)}</small><button type="button" class="co-rm" data-rm="${x.slug}" aria-label="Xóa ${esc(x.n)} khỏi giỏ">Xóa</button></div><div class="co-qty"><button type="button" data-q="${x.slug}" data-d="-1" aria-label="Bớt ${esc(x.n)}">−</button><span>${x.qty}</span><button type="button" data-q="${x.slug}" data-d="1" aria-label="Thêm ${esc(x.n)}">+</button></div></div>`).join('')
       : `<p class="co-empty">Giỏ đang trống. <a href="${R}san-pham/">Xem tất cả sản phẩm →</a></p>${(() => { const mix = (a) => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }; const ok = (window.PRODUCTS || []).filter((p) => !p.oos && !p.noimg && p.price && p.k === 'toy'); const best = mix(ok.filter((p) => /bán chạy|best/i.test(p.label || ''))).slice(0, 1); const pick = best.concat(mix(ok.filter((p) => !best.includes(p)))).slice(0, 4); return pick.length ? `<p class="co-h3">Gợi ý cho bạn</p><div class="co-upg co-best">${pick.map((p) => `<div class="co-up"><a href="${R}san-pham/${p.slug}/"><img src="${R}${p.img}" alt="" width="300" height="300" loading="lazy"></a><div><b>${esc(p.name)}</b><small>${vnd(SP(p.price))}</small></div><button type="button" class="pill" data-add data-slug="${p.slug}" data-n="${esc(p.name)}" data-p="${p.price}" data-img="${p.img}">+ Thêm</button></div>`).join('')}</div>` : ''; })()}`;
     const left = FREE - t.sub;
     const ks = new Set(ls.map((x) => KIND[x.slug]));
@@ -99,8 +99,10 @@
     $('#co-form').hidden = !ls.length;
     $('#co-submit').textContent = `Xác nhận đặt hàng · ${vnd(t.tot)}`;
     if (typeof bank === 'function') bank();
+    cobar();
   };
   co.addEventListener('click', (ev) => {
+    const rm = ev.target.closest('[data-rm]'); if (rm) { delete cart[rm.dataset.rm]; save(); render(); return; }
     const q = ev.target.closest('[data-q]'); if (!q) return;
     const c = cart[q.dataset.q]; if (!c) return;
     c.qty += +q.dataset.d; if (c.qty <= 0) delete cart[q.dataset.q];
@@ -139,6 +141,7 @@
     const lock = ck && !receipt;
     sb.disabled = lock; sb.classList.toggle('locked', lock);
     if (t.sub) sb.textContent = lock ? 'Tải ảnh chuyển khoản để xác nhận đơn' : `Xác nhận đặt hàng · ${vnd(t.tot)}`;
+    if (document.getElementById('co-bar')) cobar();
   };
   // nén ảnh về JPEG ≤1280px để gửi nhẹ
   const shrink = (file) => new Promise((ok, no) => {
@@ -163,8 +166,22 @@
   $$('.co-copy').forEach((b) => b.addEventListener('click', () => copy(b)));
   function copy(b) { const txt = b.dataset.copy; const ok = () => { const o = b.textContent; b.textContent = 'Đã chép'; setTimeout(() => { b.textContent = o; }, 1200); }; try { navigator.clipboard.writeText(txt).then(ok, ok); } catch (e) { ok(); } }
 
+  // địa chỉ: nhắc nếu thiếu tỉnh/thành hoặc phường/quận (chỉ nhắc 1 lần, bấm đặt lần nữa vẫn gửi được)
+  let addrWarned = null;
+  const noDau = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase();
+  const TINH = ['an giang','ba ria','vung tau','bac giang','bac kan','bac can','bac lieu','bac ninh','ben tre','binh dinh','binh duong','binh phuoc','binh thuan','ca mau','can tho','cao bang','da nang','dak lak','dac lac','dak nong','dien bien','dong nai','dong thap','gia lai','ha giang','ha nam','ha noi','ha tinh','hai duong','hai phong','hau giang','hoa binh','hung yen','khanh hoa','kien giang','kon tum','lai chau','lam dong','lang son','lao cai','long an','nam dinh','nghe an','ninh binh','ninh thuan','phu tho','phu yen','quang binh','quang nam','quang ngai','quang ninh','quang tri','soc trang','son la','tay ninh','thai binh','thai nguyen','thanh hoa','hue','thua thien','tien giang','tra vinh','tuyen quang','vinh long','vinh phuc','yen bai','ho chi minh','hcm','sai gon','saigon','tphcm','hn','dn','nha trang','da lat','vung tau','buon ma thuot','pleiku','quy nhon','hoi an'];
+  const addrMiss = (ad) => {
+    const s = ' ' + noDau(ad).replace(/[.,;\/\-]+/g, ' ').replace(/\s+/g, ' ') + ' ';
+    const tinh = TINH.some((x) => s.includes(' ' + x + ' ') || s.includes(' ' + x.replace(/ /g, '') + ' '));
+    const phuong = /\b(p|phuong|x|xa|thi tran|tt|khu pho|kp|ap|thon)\b/.test(s) || /\bp\d/.test(s);
+    const quan = /\b(q|quan|h|huyen|thi xa|tx|tp|thanh pho)\b/.test(s) || /\bq\d/.test(s);
+    const parts = ad.split(/[,;\n]+/).map((x) => x.trim()).filter(Boolean).length;
+    const du = (phuong && quan) || parts >= 4 || (parts >= 3 && (phuong || quan));
+    const thieu = [!du && !phuong && 'phường/xã', !du && !quan && 'quận/huyện', !tinh && 'tỉnh/thành'].filter(Boolean);
+    return thieu.length ? `Hình như địa chỉ chưa có ${thieu.join(', ')}. Bạn ghi thêm giúp shipper nhé, hoặc bấm đặt hàng lần nữa nếu địa chỉ đã đủ.` : '';
+  };
   const setErr = (name, msg) => { const w = f.elements[name].closest('.co-f'); if (msg) { const d = w.closest('details'); if (d) d.open = true; } w.classList.toggle('bad', !!msg); $('.co-er', w).textContent = msg || ''; return msg ? f.elements[name] : null; };
-  const check = () => {
+  const check = (sub) => {
     const bad = [];
     const ph = f.phone.value.replace(/[\s.\-]/g, '');
     bad.push(setErr('phone', /^(0|\+84)\d{9}$/.test(ph) ? '' : 'Số điện thoại cần 10 số, ví dụ 0901234567.'));
@@ -174,6 +191,7 @@
     bad.push(setErr('ig', !ig || /^@?[a-z0-9._]{2,30}$/i.test(ig) ? '' : 'Tên Instagram chỉ gồm chữ, số, dấu chấm và gạch dưới, ví dụ @vy.nguyen.'));
     const ad = f.addr.value.trim();
     bad.push(setErr('addr', ad.length >= 12 && /\d|đường|thôn|ấp|xóm|ngõ|hẻm|kiệt/i.test(ad) ? '' : 'Ghi đủ số nhà, đường, phường/xã, quận/huyện, tỉnh/thành (theo địa chỉ cũ) giúp shipper.'));
+    if (!bad[3]) { const miss = addrMiss(ad); if (miss) { if (!sub) { setErr('addr', miss); } else if (addrWarned !== ad) { addrWarned = ad; bad[3] = setErr('addr', miss); } } }
     const first = bad.find(Boolean); if (first) first.focus();
     return !first;
   };
@@ -196,7 +214,7 @@
   f.addEventListener('submit', async (ev) => {
     ev.preventDefault();
     shipChk(); track('checkout_submit', { ...fv(), payment_type: f.pay.value });
-    if (!check()) { track('checkout_invalid', { fields: [...f.querySelectorAll('.co-f.bad [name]')].map((x) => x.name).join(',') || 'unknown' }); return; }
+    if (!check(true)) { track('checkout_invalid', { fields: [...f.querySelectorAll('.co-f.bad [name]')].map((x) => x.name).join(',') || 'unknown' }); return; }
     if (isCK() && !receipt) { track('checkout_invalid', { fields: 'receipt' }); $('#co-rc-er').textContent = 'Bạn tải ảnh chụp giao dịch chuyển khoản lên trước nhé.'; $('#co-rc').scrollIntoView({ block: 'center', behavior: 'smooth' }); return; }
     const b = $('#co-submit'); b.disabled = true; b.textContent = 'Đang gửi đơn…';
     $('#co-fail').hidden = true;
@@ -220,10 +238,41 @@
   const crc16 = (s) => { let c = 0xFFFF; for (let i = 0; i < s.length; i++) { c ^= s.charCodeAt(i) << 8; for (let k = 0; k < 8; k++) c = c & 0x8000 ? ((c << 1) ^ 0x1021) & 0xFFFF : (c << 1) & 0xFFFF; } return c.toString(16).toUpperCase().padStart(4, '0'); };
   const vietqr = (amount, memo) => { const p = tlv('00', '01') + tlv('01', '12') + tlv('38', tlv('00', 'A000000727') + tlv('01', tlv('00', BANK.bin) + tlv('01', BANK.acc)) + tlv('02', 'QRIBFTTA')) + tlv('53', '704') + tlv('54', String(amount)) + tlv('58', 'VN') + tlv('62', tlv('08', memo)) + '6304'; return p + crc16(p); };
 
+  /* thanh tổng tiền + nút đặt hàng cố định cuối màn hình (điện thoại) */
+  function cobar() {
+    let b = document.getElementById('co-bar');
+    if (!b) {
+      b = document.createElement('div'); b.id = 'co-bar'; b.className = 'co-bar'; b.hidden = true;
+      b.innerHTML = '<div class="co-bar-sum" id="co-bar-sum" hidden></div><div class="co-bar-row"><button type="button" class="co-bar-t" id="co-bar-t" aria-expanded="false" aria-controls="co-bar-sum"></button><button type="button" class="pill solid co-bar-go" id="co-bar-go">Đặt hàng</button></div>';
+      document.body.appendChild(b);
+      const sum = b.querySelector('#co-bar-sum'), tg = b.querySelector('#co-bar-t');
+      tg.addEventListener('click', () => { const o = sum.hidden; sum.hidden = !o; tg.setAttribute('aria-expanded', String(o)); });
+      b.querySelector('#co-bar-go').addEventListener('click', () => {
+        sum.hidden = true; tg.setAttribute('aria-expanded', 'false');
+        const s = document.getElementById('co-submit');
+        if (f.hidden) return;
+        if (s.disabled) { s.scrollIntoView({ block: 'center', behavior: 'smooth' }); const r = document.getElementById('co-rc'); if (r && !document.getElementById('co-bank').hidden) r.scrollIntoView({ block: 'center', behavior: 'smooth' }); return; }
+        if (typeof f.requestSubmit === 'function') f.requestSubmit(s); else s.click();
+      });
+      // ẩn thanh khi nút xác nhận thật đang trên màn hình
+      const sub = document.getElementById('co-submit');
+      if ('IntersectionObserver' in window && sub) new IntersectionObserver((es) => { b.classList.toggle('off', es[0].isIntersecting); document.body.classList.toggle('cobar-on', !es[0].isIntersecting && !b.hidden); }).observe(sub);
+    }
+    const ls = lines(), t = totals();
+    b.hidden = !ls.length || !document.getElementById('co-done').hidden;
+    document.body.classList.toggle('cobar-on', !b.hidden && !b.classList.contains('off'));
+    if (b.hidden) return;
+    const n = ls.reduce((s, x) => s + x.qty, 0);
+    b.querySelector('#co-bar-t').innerHTML = `<small>${n} món · xem chi tiết</small><b>${vnd(t.tot)}</b>`;
+    b.querySelector('#co-bar-sum').innerHTML = ls.map((x) => `<p><span>${esc(x.n)} ×${x.qty}</span><span>${vnd(x.p * x.qty)}</span></p>`).join('') + `<p class="sub"><span>Tạm tính</span><span>${vnd(t.sub)}</span></p>${t.disc ? `<p><span>Giảm combo 5%</span><span>−${vnd(t.disc)}</span></p>` : ''}<p><span>Phí ship</span><span>${t.ship ? vnd(t.ship) : 'Miễn phí'}</span></p><p class="tot"><span>Tổng</span><span>${vnd(t.tot)}</span></p>`;
+    const go = b.querySelector('#co-bar-go'), s = document.getElementById('co-submit');
+    go.textContent = s && s.disabled && !document.getElementById('co-bank').hidden ? 'Tải ảnh CK' : 'Đặt hàng';
+  }
+
   function done(d, payload) {
     track('purchase', { transaction_id: d.code, currency: 'VND', value: d.total, shipping: d.ship, payment_type: payload.pay === 'ck' ? 'chuyen_khoan' : 'cod', items: lines().map((x) => ({ item_id: x.slug, item_name: x.n, price: x.p, quantity: x.qty })) });
     cart = {}; save();
-    $('#co-main').hidden = true; const v = $('#co-done'); v.hidden = false;
+    $('#co-main').hidden = true; const v = $('#co-done'); v.hidden = false; cobar();
     $('#co-code').textContent = d.code; $('#co-mail').textContent = payload.contact;
     const ck = payload.pay === 'ck';
     $('#co-pay').hidden = true;
