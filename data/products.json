@@ -1467,9 +1467,10 @@
   "tags": [
    "moi"
   ],
-  "label": "MỚI",
+  "label": "Hết hàng",
   "bdsm": false,
-  "k": "toy"
+  "k": "toy",
+  "oos": true
  },
  {
   "slug": "strap-on",
