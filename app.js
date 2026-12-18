@@ -590,3 +590,36 @@ document.addEventListener('click', (e) => {
   const f = e.target.closest('.pfb figure'); if (!f) return;
   const s = document.querySelector('.pfbs'); if (s) s.scrollIntoView({ behavior: 'smooth', block: 'start' });
 });
+
+/* Cẩm nang: hộp "Toydi gợi ý" chèn giữa bài + thanh mua nhanh trên điện thoại */
+(() => {
+  const prose = document.querySelector('article.art .prose');
+  const sec = [...document.querySelectorAll('section.sec')].find((s) => /Món được/.test((s.querySelector('h2') || {}).textContent || ''));
+  if (!prose || !sec) return;
+  const cards = [...sec.querySelectorAll('.grid > a.card')];
+  if (!cards.length) return;
+  sec.id = sec.id || 'mon-trong-bai';
+  const mini = (c) => {
+    const img = c.querySelector('img'), add = c.querySelector('[data-add]');
+    const name = (c.querySelector('h3') || {}).textContent || '', price = (c.querySelector('.price') || {}).textContent || '';
+    const btn = add && !add.classList.contains('oos') ? add.outerHTML.replace('+ Thêm vào giỏ', '+ Thêm') : '<span class="dm oos">Hết hàng</span>';
+    return `<div class="pbuy-i"><a href="${c.getAttribute('href')}"><img src="${img ? img.getAttribute('src') : ''}" alt="" width="120" height="120" loading="lazy"></a><div><a class="pbuy-n" href="${c.getAttribute('href')}">${name}</a><span class="pbuy-p">${price}</span>${btn}</div></div>`;
+  };
+  const top = cards.filter((c) => !c.querySelector('.oos')).slice(0, 3);
+  if (!top.length) return;
+  const box = document.createElement('aside');
+  box.className = 'pbuy';
+  box.innerHTML = `<p class="pbuy-h">Món Toydi gợi ý trong bài</p><div class="pbuy-g">${top.map(mini).join('')}</div>` +
+    (cards.length > top.length ? `<a class="pbuy-more" href="#${sec.id}">Xem cả ${cards.length} món trong bài ↓</a>` : '');
+  const h2s = prose.querySelectorAll(':scope > h2');
+  const at = h2s[1] || h2s[0];
+  if (at) prose.insertBefore(box, at); else prose.appendChild(box);
+  // thanh mua nhanh (điện thoại): hiện khi đã cuộn qua hộp gợi ý, ẩn khi tới mục sản phẩm
+  const bar = document.createElement('a');
+  bar.className = 'pbar'; bar.href = '#' + sec.id; bar.hidden = true;
+  bar.innerHTML = `<span>🛍 ${cards.length} món trong bài</span><b>Xem &amp; đặt</b>`;
+  document.body.appendChild(bar);
+  let boxPassed = false, secIn = false;
+  new IntersectionObserver(([e]) => { boxPassed = !e.isIntersecting && e.boundingClientRect.top < 0; bar.hidden = !(boxPassed && !secIn); }).observe(box);
+  new IntersectionObserver(([e]) => { secIn = e.isIntersecting || e.boundingClientRect.top < 0; bar.hidden = !(boxPassed && !secIn); }).observe(sec);
+})();
