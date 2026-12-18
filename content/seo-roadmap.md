@@ -8,6 +8,8 @@ Nguồn: Search Console 28 ngày (21/11–18/12): 494 click, 4.970 lượt hiể
 - 18/12 đã trỏ lại: tim-hieu-ve-troi-nghe-thuat-cua-nhat-ban (303 lượt) → shibari-la-gi; sex-xong-roi… (21) → aftercare; cach-luyen-tap-co-kegel… → bai-tap-kegel.
 
 ## Bài mới (ưu tiên từ trên xuống)
+**18/12: đã đăng cả 14 bài, đã trỏ các URL cũ về bài mới, đã làm phần "Sửa bài/trang cũ".** Kiểm tra lại Search Console khoảng 28/12.
+
 | # | Bài | Bằng chứng | Trỏ URL cũ về |
 |---|---|---|---|
 | 1 | Squirt là gì? Có phải nước tiểu không, cách để nàng "ra nước" | URL cũ 121 lượt; squirt, squirt là gì, làm sao để squirt; lovestore + chuyentinh có | ban-biet-gi-ve-trai-nghiem-squirt-o-nu-gioi |
