@@ -623,3 +623,25 @@ document.addEventListener('click', (e) => {
   new IntersectionObserver(([e]) => { boxPassed = !e.isIntersecting && e.boundingClientRect.top < 0; bar.hidden = !(boxPassed && !secIn); }).observe(box);
   new IntersectionObserver(([e]) => { secIn = e.isIntersecting || e.boundingClientRect.top < 0; bar.hidden = !(boxPassed && !secIn); }).observe(sec);
 })();
+
+/* Cẩm nang: thu gọn mục dài – giữ đoạn đầu mỗi mục, phần còn lại bấm "Đọc tiếp" */
+(() => {
+  const prose = document.querySelector('article.art .prose');
+  if (!prose) return;
+  const kids = [...prose.children];
+  const heads = kids.filter((k) => k.tagName === 'H2');
+  heads.forEach((h, idx) => {
+    if (idx < 1 || /Câu hỏi|Nguồn|Tham khảo/i.test(h.textContent)) return;   // mục đầu luôn mở
+    const block = []; let n = h.nextElementSibling;
+    while (n && n.tagName !== 'H2') { block.push(n); n = n.nextElementSibling; }
+    const body = block.filter((b) => !b.matches('aside.pbuy'));
+    if (body.length < 2) return;                                   // mục chỉ 1 đoạn thì để nguyên
+    const rest = body.slice(1), wrap = document.createElement('div');
+    wrap.className = 'rmore'; wrap.hidden = true;
+    rest[0].before(wrap); rest.forEach((r) => wrap.appendChild(r));
+    const btn = document.createElement('button');
+    btn.type = 'button'; btn.className = 'rmore-btn'; btn.textContent = 'Đọc tiếp ▾';
+    btn.addEventListener('click', () => { wrap.hidden = false; btn.remove(); });
+    wrap.before(btn);
+  });
+})();
