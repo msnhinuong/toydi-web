@@ -35,3 +35,14 @@ Nguồn: Search Console 28 ngày (21/11–18/12): 494 click, 4.970 lượt hiể
 
 ## Đã xong (11/12)
 Bài 1–8 roadmap cũ (shibari, butt plug, Tenga, máu M/S, tai thỏ, BDSM người mới, chuỗi hạt, mua sextoy ĐN/HN/HCM), bao cao su rách/tuột, gel gốc nước/silicone.
+
+## Đợt tiếp theo (đề xuất 20/12)
+Search Console 11–20/12: Google hiển thị giảm ~50% từ 15/12 (core update 2–18/12 + gộp URL index.html). Chưa sửa cấu trúc thêm trong 2–3 tuần.
+| # | Bài | Bằng chứng |
+|---|---|---|
+| 1 | Dương vật giả (dildo) là gì, chọn size & chất liệu | máy dildo 9, toy giả 9, dildo vietnam; chưa có bài riêng |
+| 2 | So sánh bao cao su PlayAh (Her Feel, True Fit, Last Long, Extra Dots…) | playah true fit, last long playah là gì, her feel đà nẵng |
+| 3 | Review Galaku: các dòng và app | galaku 24 lượt, vị trí 8 |
+| 4 | Quà Valentine 14/2 cho người yêu (nam/nữ) | mùa vụ, viết trước 3–4 tuần |
+| 5 | Sextoy cho phụ nữ tuổi mãn kinh / sau sinh | đối thủ có, chưa có bài |
+| 6 | Bộ dụng cụ BDSM cho người mới: set nào đủ | bộ dụng cụ bạo dâm vị trí 16 (tối ưu do-choi-bdsm-tai-toydi hoặc bài mới) |
