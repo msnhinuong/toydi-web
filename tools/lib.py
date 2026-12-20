@@ -140,7 +140,7 @@ def prices_json(P):
 
 
 # ---------- <head> ----------
-GA = '''<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-0J67N6PT96");(function(){var d=0,ev=["scroll","pointerdown","keydown","touchstart"];function go(){if(d)return;d=1;ev.forEach(function(e){removeEventListener(e,go)});var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id=G-0J67N6PT96";document.head.appendChild(s)}ev.forEach(function(e){addEventListener(e,go,{passive:true,once:true})});addEventListener("load",function(){setTimeout(go,3500)})})()</script>'''
+GA = '''<script>if(/\/index\.html$/.test(location.pathname))history.replaceState(null,"",location.pathname.replace(/index\.html$/,"")+location.search+location.hash);window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","G-0J67N6PT96");(function(){var d=0,ev=["scroll","pointerdown","keydown","touchstart"];function go(){if(d)return;d=1;ev.forEach(function(e){removeEventListener(e,go)});var s=document.createElement("script");s.async=1;s.src="https://www.googletagmanager.com/gtag/js?id=G-0J67N6PT96";document.head.appendChild(s)}ev.forEach(function(e){addEventListener(e,go,{passive:true,once:true})});addEventListener("load",function(){setTimeout(go,3500)})})()</script>'''
 
 
 def head(R, title, desc, url, og_type='website', og_image=None, extra=''):
