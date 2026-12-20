@@ -38,9 +38,9 @@
     var slide='<div class="hslide scene xm-slide" style="--ar:2.402" role="group" aria-roledescription="slide" aria-label="Quà Noel"><div class="xm-spark"></div><div class="wrap">'+
       '<div class="xm-col">'+set.map(function(x,i){return prod('c'+(i+1),x[0],x[1],x[2])}).join('')+'</div>'+
       '<div class="copy"><span class="sx hsx">Giáng sinh 2026</span><span class="tag">MÙA QUÀ 18+</span><h2 class="ht">Quà Noel <em>cho người ấy</em></h2>'+
-      '<p class="sub">Món quà riêng tư nhất mùa này: gói hộp kín, không tên sản phẩm, giao tận tay trước đêm 24.</p>'+
+      '<p class="sub">Món quà riêng tư nhất mùa này: gói hộp kín, không tên sản phẩm, '+(now<Date.parse('2026-12-21T00:00:00+07:00')?'giao tận tay trước đêm 24.':'giao kín đáo, bảo mật 100%.')+'</p>'+
       '<div class="ctas"><a class="pill solid xm-solid" href="'+R+'cam-nang/qua-noel-cho-nguoi-yeu-nu/">Quà cho nàng</a><a class="pill" href="'+R+'cam-nang/qua-noel-cho-nguoi-yeu-nam/">Quà cho chàng</a><a class="pill" href="'+R+'cam-nang/qua-noel-gia-re-y-nghia/">Dưới 400K</a></div>'+
-      '<p class="htrust">Đặt trước 20/12 để kịp nhận trước Giáng sinh · COD, kiểm tra rồi trả</p></div></div></div>';
+      '<p class="htrust">'+(now<Date.parse('2026-12-21T00:00:00+07:00')?'Đặt trước 20/12 để kịp nhận trước Giáng sinh':'Cần gấp? Hỏa tốc trong ngày ở Hà Nội, TP.HCM &amp; Đà Nẵng')+' · COD, kiểm tra rồi trả</p></div></div></div>';
     first.insertAdjacentHTML('beforebegin',slide);
     // đặt slide Noel làm slide đang hiện, đánh số lại
     var sl=hs.querySelectorAll('.hslide');sl.forEach(function(s,i){s.classList.toggle('on',i===0);if(i)s.setAttribute('aria-hidden','true');else s.removeAttribute('aria-hidden');s.setAttribute('aria-label',(i+1)+' / '+sl.length)});
