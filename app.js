@@ -645,3 +645,60 @@ document.addEventListener('click', (e) => {
     wrap.before(btn);
   });
 })();
+
+/* ---------- Pop-up Chúc mừng Giáng sinh 2026: 23/12 – hết 26/12 (giờ VN), mỗi khách 1 lần ---------- */
+(() => {
+  const S = Date.parse('2026-12-23T00:00:00+07:00'), E = Date.parse('2026-12-27T00:00:00+07:00'), K = 'td_xmas26';
+  const n = Date.now(), force = /[?&]xmas=1/.test(location.search);
+  if (!force && (n < S || n >= E)) return;
+  if (/\/(dat-hang|gio-hang)\//.test(location.pathname)) return;
+  try { if (!force && localStorage.getItem(K)) return; } catch (e) {}
+  const L = [['trung-zung-lilo-dieu-khien', 'Trứng rung Lilo điều khiển', '385.000đ'], ['buttplug-trai-tim', 'Butt plug trái tim', '115.000đ'], ['coc-trail', 'Cốc thủ dâm Trail', '310.000đ']];
+  const holly = '<svg viewBox="0 0 120 80" aria-hidden="true"><path d="M8 52c14-4 22-16 24-30 6 8 16 10 26 6-4 10-2 20 6 26-12 2-20 10-22 22-6-10-18-14-34-24z" fill="#2F5D4A"/><path d="M60 40c16 2 28-6 34-20 4 10 14 14 24 12-6 8-6 20 2 28-12-2-22 4-28 14-4-12-16-18-32-34z" fill="#3E7A60"/><circle cx="56" cy="44" r="7" fill="#B8323F"/><circle cx="66" cy="52" r="6" fill="#C9404D"/><circle cx="50" cy="55" r="5.5" fill="#A62A37"/><circle cx="54" cy="42" r="2" fill="#fff" opacity=".6"/></svg>';
+  const orn = (c, x, h) => `<span class="xp-orn" style="left:${x}%;--h:${h}px"><i style="background:${c}"></i></span>`;
+  const flake = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M12 5l-2-2M12 5l2-2M12 19l-2 2M12 19l2 2" stroke="currentColor" stroke-width="1.4" fill="none" stroke-linecap="round"/></svg>';
+  const css = document.createElement('style');
+  css.textContent = `.xp{position:fixed;inset:0;z-index:210;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(13,10,20,.66);backdrop-filter:blur(4px);opacity:0;transition:opacity .3s}.xp.on{opacity:1}
+.xp-c{position:relative;width:min(400px,100%);max-height:calc(100vh - 32px);overflow:auto;background:#F1E6E3;color:#101F33;border-radius:20px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.5);transform:translateY(14px);transition:transform .35s}.xp.on .xp-c{transform:none}
+.xp-x{position:absolute;top:10px;right:10px;z-index:3;width:34px;height:34px;border-radius:50%;background:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2);color:#101F33;font-size:20px;line-height:1;border:0;cursor:pointer}
+.xp-hd{position:relative;padding:34px 22px 16px;overflow:hidden;background:radial-gradient(120% 90% at 50% 0,#fff8f2 0,#F1E6E3 70%)}
+.xp-hd::after{content:"";position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#C9A15A 1px,transparent 1.6px),radial-gradient(rgba(201,86,126,.5) 1px,transparent 1.5px);background-size:38px 38px,61px 61px;background-position:0 0,18px 26px;opacity:.35}
+.xp-holly{position:absolute;width:96px;top:-8px;left:-14px;transform:rotate(-12deg)}.xp-holly.r{left:auto;right:-14px;transform:scaleX(-1) rotate(-12deg)}
+.xp-orn{position:absolute;top:0;width:2px;height:var(--h);background:#C9A15A;animation:xpSw 3.2s ease-in-out infinite alternate;transform-origin:top}.xp-orn i{position:absolute;left:-7px;bottom:-14px;width:16px;height:16px;border-radius:50%;box-shadow:inset -3px -3px 0 rgba(0,0,0,.15),inset 2px 2px 0 rgba(255,255,255,.35)}.xp-orn i::before{content:"";position:absolute;left:5px;top:-4px;width:6px;height:4px;background:#C9A15A;border-radius:1px}
+.xp-orn:nth-child(odd){animation-delay:-1.4s}@keyframes xpSw{from{transform:rotate(-6deg)}to{transform:rotate(6deg)}}
+.xp-f{position:absolute;color:#C9A15A;width:14px;opacity:.7;animation:xpTw 2.6s ease-in-out infinite}.xp-f svg{width:100%}@keyframes xpTw{50%{opacity:.25;transform:scale(.8)}}
+.xp-k{position:relative;font:600 11px 'Be Vietnam Pro',sans-serif;letter-spacing:.3em;color:#702B49;margin-top:14px}
+.xp-h{position:relative;font-family:'Cormorant Garamond',serif;font-weight:600;font-size:42px;line-height:1.02;margin:8px 0 10px}.xp-h em{display:block;color:#C9567E}
+.xp-p{position:relative;font-size:14px;line-height:1.55;color:#4A4650;margin:0;text-wrap:balance}
+.xp-g{display:grid;grid-template-columns:1.25fr 1fr;gap:6px;padding:0 14px}.xp-g .s{display:grid;gap:6px}
+.xp-i{position:relative;display:block;border-radius:12px;overflow:hidden;background:#fff;color:#fff;text-align:left}.xp-i img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:1}.xp-g>.xp-i img{aspect-ratio:auto}
+.xp-i span{position:absolute;left:0;right:0;bottom:0;padding:18px 8px 6px;background:linear-gradient(transparent,rgba(10,8,16,.78));font:600 11.5px/1.25 'Be Vietnam Pro',sans-serif}.xp-i span b{display:block;font-size:12.5px;color:#F2C9D3}
+.xp-ft{padding:16px 22px 20px}.xp-b{display:block;border-radius:999px;padding:14px;background:#101F33;color:#F1E6E3;font:600 13px 'Be Vietnam Pro',sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.xp-sm{font-size:12px;color:#4A4650;margin-top:10px}
+@media (prefers-reduced-motion:reduce){.xp-orn,.xp-f{animation:none}}`;
+  document.head.appendChild(css);
+  const el = document.createElement('div'); el.className = 'xp'; el.setAttribute('role', 'dialog'); el.setAttribute('aria-modal', 'true'); el.setAttribute('aria-label', 'Chúc mừng Giáng sinh 2026'); el.hidden = true;
+  const card = (x) => `<a class="xp-i" href="/san-pham/${x[0]}/" data-xp="${x[0]}"><img src="/img/products/${x[0]}.webp" alt="${x[1]}" loading="lazy"><span>${x[1]}<b>${x[2]}</b></span></a>`;
+  el.innerHTML = `<div class="xp-c"><button class="xp-x" aria-label="Đóng">×</button>
+<div class="xp-hd"><div class="xp-holly">${holly}</div><div class="xp-holly r">${holly}</div>
+${orn('#B8323F', 22, 26)}${orn('#C9A15A', 34, 14)}${orn('#2F5D4A', 66, 18)}${orn('#C9567E', 78, 30)}
+<span class="xp-f" style="left:10%;top:62%">${flake}</span><span class="xp-f" style="right:9%;top:58%;animation-delay:-1.2s">${flake}</span><span class="xp-f" style="left:47%;top:8px;width:11px;animation-delay:-.6s">${flake}</span>
+<div class="xp-k">MERRY CHRISTMAS 2026</div><div class="xp-h">Chúc mừng<em>Giáng sinh</em></div>
+<p class="xp-p">Cảm ơn bạn đã đồng hành cùng Toydi năm nay. Chúc bạn một Giáng sinh ấm áp, an lành và thật nhiều niềm vui.</p></div>
+<div class="xp-g">${card(L[0])}<div class="s">${card(L[1])}${card(L[2])}</div></div>
+<div class="xp-ft"><a class="xp-b" href="/san-pham/" data-xp="all">Xem gợi ý quà</a><div class="xp-sm">Giao kín đáo · Bảo mật 100% · Hỏa tốc HN, HCM, ĐN</div></div></div>`;
+  const done = () => { try { localStorage.setItem(K, '1'); } catch (e) {} };
+  const close = () => { el.classList.remove('on'); done(); setTimeout(() => el.remove(), 300); document.removeEventListener('keydown', esc); };
+  const esc = (e) => { if (e.key === 'Escape') close(); };
+  el.addEventListener('click', (e) => {
+    if (e.target === el || e.target.closest('.xp-x')) return close();
+    const a = e.target.closest('[data-xp]'); if (a) { done(); try { window.gtag && gtag('event', 'xmas_popup_click', { item: a.dataset.xp }); } catch (x) {} }
+  });
+  const show = () => {
+    if (document.querySelector('.posmodal:not([hidden]), .pm12:not([hidden])')) return setTimeout(show, 4000);
+    document.body.appendChild(el); el.hidden = false; requestAnimationFrame(() => el.classList.add('on'));
+    document.addEventListener('keydown', esc); try { window.gtag && gtag('event', 'xmas_popup_view'); } catch (x) {}
+  };
+  const go = () => setTimeout(show, force ? 300 : 2500);
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+})();
