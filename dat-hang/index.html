@@ -31,13 +31,14 @@
   </details>
   <div class="co-f"><span class="co-lg" id="co-lgp">Thanh toán</span><div class="co-chips" role="radiogroup" aria-labelledby="co-lgp"><label><input type="radio" name="pay" value="cod" checked>Khi nhận hàng (COD)</label><label><input type="radio" name="pay" value="ck">Chuyển khoản</label></div></div>
   <div class="co-bank" id="co-bank" hidden>
-   <p class="co-bstep"><b>Bước 1.</b> Chuyển khoản trước, quét mã hoặc chép thông tin bên dưới</p>
+   <div class="co-dep" id="co-dep" hidden><b>Đơn từ 550.000đ cần cọc 50.000đ</b><span>Giúp Toydi giữ hàng cho bạn và hạn chế đơn ảo. Phần còn lại <b id="co-dep-rest"></b> trả khi nhận hàng (COD).</span></div>
+   <p class="co-bstep" id="co-bstep1"><b>Bước 1.</b> Chuyển khoản trước, quét mã hoặc chép thông tin bên dưới</p>
    <div class="co-bgrid"><div class="co-qr" id="co-bqr" role="img" aria-label="Mã VietQR chuyển khoản"></div>
    <dl><div><dt>Ngân hàng</dt><dd>TPBank</dd></div><div><dt>Chủ TK</dt><dd translate="no">HO THU THUY</dd></div><div><dt>Số TK</dt><dd>0320 2182 901 <button type="button" class="co-copy" data-copy="03202182901">Chép</button></dd></div><div><dt>Số tiền</dt><dd id="co-bamt"></dd></div><div><dt>Nội dung</dt><dd><span id="co-bmemo"></span> <button type="button" class="co-copy" id="co-bmemo-copy" data-copy="">Chép</button></dd></div></dl></div>
    <p class="co-bstep"><b>Bước 2.</b> Tải ảnh chụp màn hình giao dịch <i class="req" aria-hidden="true">*</i></p>
    <label class="co-rc" id="co-rc"><input type="file" id="co-receipt" accept="image/*"><span class="co-rc-in" id="co-rc-in">＋ Chọn ảnh chuyển khoản</span><img id="co-rc-img" alt="Ảnh chuyển khoản đã chọn" hidden></label>
    <span class="co-er" id="co-rc-er" aria-live="polite"></span>
-   <small>Chỉ khi có ảnh chuyển khoản, nút xác nhận đơn mới bấm được. Toydi đối chiếu rồi gửi hàng, không thu thêm khi&nbsp;nhận.</small>
+   <small id="co-bnote">Chỉ khi có ảnh chuyển khoản, nút xác nhận đơn mới bấm được. Toydi đối chiếu rồi gửi hàng, không thu thêm khi&nbsp;nhận.</small>
   </div>
   <input class="co-hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
   <div class="co-sum" id="co-sum"></div>

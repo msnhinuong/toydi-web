@@ -131,16 +131,23 @@
   const REF = (() => { try { const o = sessionStorage.getItem('td_ref'); if (o) return o; } catch (e) {} const a = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789'; let r = 'TOYDI'; for (let i = 0; i < 6; i++) r += a[Math.floor(Math.random() * a.length)]; try { sessionStorage.setItem('td_ref', r); } catch (e) {} return r; })();
   let receipt = null;
   const isCK = () => f.pay.value === 'ck';
+  // COD từ 550k: cọc 50k trước (chống đơn ảo / bom hàng)
+  const DEP_MIN = 550000, DEP = 50000;
+  const isDep = () => !isCK() && totals().tot >= DEP_MIN;
   const bank = () => {
-    const ck = isCK(); $('#co-bank').hidden = !ck;
-    const sb = $('#co-submit'); const t = totals();
-    if (ck) {
-      $('#co-bamt').textContent = vnd(t.tot); $('#co-bmemo').textContent = REF; $('#co-bmemo-copy').dataset.copy = REF;
-      if (bank.amt !== t.tot) { bank.amt = t.tot; try { const q = window.qrcode(0, 'M'); q.addData(vietqr(t.tot, REF)); q.make(); $('#co-bqr').innerHTML = q.createSvgTag({ cellSize: 4, margin: 2, scalable: true }); } catch (e) { $('#co-bqr').hidden = true; } }
+    const ck = isCK(), dep = isDep(); $('#co-bank').hidden = !(ck || dep);
+    $('#co-bank').classList.toggle('dep', dep); $('#co-dep').hidden = !dep;
+    const sb = $('#co-submit'); const t = totals(); const amt = dep ? DEP : t.tot;
+    if (ck || dep) {
+      $('#co-bamt').textContent = vnd(amt); $('#co-bmemo').textContent = REF; $('#co-bmemo-copy').dataset.copy = REF;
+      $('#co-bstep1').innerHTML = dep ? '<b>Bước 1.</b> Chuyển cọc <b>50.000đ</b>, quét mã hoặc chép thông tin bên dưới' : '<b>Bước 1.</b> Chuyển khoản trước, quét mã hoặc chép thông tin bên dưới';
+      $('#co-bnote').innerHTML = dep ? `Chỉ khi có ảnh chuyển cọc, nút đặt hàng mới bấm được. Khi nhận hàng bạn trả nốt <b>${vnd(t.tot - DEP)}</b>.` : 'Chỉ khi có ảnh chuyển khoản, nút xác nhận đơn mới bấm được. Toydi đối chiếu rồi gửi hàng, không thu thêm khi&nbsp;nhận.';
+      if (dep) $('#co-dep-rest').textContent = vnd(t.tot - DEP);
+      if (!window.qrcode) { if (!bank.wait) { bank.wait = 1; addEventListener('load', () => { bank.amt = null; bank(); }); } } else if (bank.amt !== amt) { bank.amt = amt; $('#co-bqr').hidden = false; try { const q = window.qrcode(0, 'M'); q.addData(vietqr(amt, REF)); q.make(); $('#co-bqr').innerHTML = q.createSvgTag({ cellSize: 4, margin: 2, scalable: true }); } catch (e) { $('#co-bqr').hidden = true; } }
     }
-    const lock = ck && !receipt;
+    const lock = (ck || dep) && !receipt;
     sb.disabled = lock; sb.classList.toggle('locked', lock);
-    if (t.sub) sb.textContent = lock ? 'Tải ảnh chuyển khoản để xác nhận đơn' : `Xác nhận đặt hàng · ${vnd(t.tot)}`;
+    if (t.sub) sb.textContent = lock ? (dep ? 'Tải ảnh chuyển cọc để đặt hàng' : 'Tải ảnh chuyển khoản để xác nhận đơn') : `Xác nhận đặt hàng · ${vnd(t.tot)}`;
     if (document.getElementById('co-bar')) cobar();
   };
   // nén ảnh về JPEG ≤1280px để gửi nhẹ
@@ -218,7 +225,7 @@
     if (isCK() && !receipt) { track('checkout_invalid', { fields: 'receipt' }); $('#co-rc-er').textContent = 'Bạn tải ảnh chụp giao dịch chuyển khoản lên trước nhé.'; $('#co-rc').scrollIntoView({ block: 'center', behavior: 'smooth' }); return; }
     const b = $('#co-submit'); b.disabled = true; b.textContent = 'Đang gửi đơn…';
     $('#co-fail').hidden = true;
-    const payload = { phone: f.phone.value.trim(), contact: f.contact.value.trim(), ig: f.ig.value.trim(), addr: f.addr.value.trim(), name: f.name.value.trim(), note: f.note.value.trim(), pay: f.pay.value, website: f.website.value, ref: isCK() ? REF : '', receipt: isCK() ? receipt : '', items: lines().map((x) => ({ slug: x.slug, qty: x.qty })) };
+    const payload = { phone: f.phone.value.trim(), contact: f.contact.value.trim(), ig: f.ig.value.trim(), addr: f.addr.value.trim(), name: f.name.value.trim(), note: (isDep() ? `[ĐÃ CỌC ${vnd(DEP)} · ND ${REF} · thu COD ${vnd(totals().tot - DEP)}] ` : '') + f.note.value.trim(), pay: f.pay.value, website: f.website.value, ref: (isCK() || isDep()) ? REF : '', receipt: (isCK() || isDep()) ? receipt : '', deposit: isDep() ? DEP : 0, items: lines().map((x) => ({ slug: x.slug, qty: x.qty })) };
     try {
       const res = await fetch(API, { method: 'POST', body: JSON.stringify(payload), redirect: 'follow' });
       const d = await res.json();
@@ -266,17 +273,18 @@
     b.querySelector('#co-bar-t').innerHTML = `<small>${n} món · xem chi tiết</small><b>${vnd(t.tot)}</b>`;
     b.querySelector('#co-bar-sum').innerHTML = ls.map((x) => `<p><span>${esc(x.n)} ×${x.qty}</span><span>${vnd(x.p * x.qty)}</span></p>`).join('') + `<p class="sub"><span>Tạm tính</span><span>${vnd(t.sub)}</span></p>${t.disc ? `<p><span>Giảm combo 5%</span><span>−${vnd(t.disc)}</span></p>` : ''}<p><span>Phí ship</span><span>${t.ship ? vnd(t.ship) : 'Miễn phí'}</span></p><p class="tot"><span>Tổng</span><span>${vnd(t.tot)}</span></p>`;
     const go = b.querySelector('#co-bar-go'), s = document.getElementById('co-submit');
-    go.textContent = s && s.disabled && !document.getElementById('co-bank').hidden ? 'Tải ảnh CK' : 'Đặt hàng';
+    go.textContent = s && s.disabled && !document.getElementById('co-bank').hidden ? (document.getElementById('co-bank').classList.contains('dep') ? 'Tải ảnh cọc' : 'Tải ảnh CK') : 'Đặt hàng';
   }
 
   function done(d, payload) {
-    track('purchase', { transaction_id: d.code, currency: 'VND', value: d.total, shipping: d.ship, payment_type: payload.pay === 'ck' ? 'chuyen_khoan' : 'cod', items: lines().map((x) => ({ item_id: x.slug, item_name: x.n, price: x.p, quantity: x.qty })) });
+    track('purchase', { transaction_id: d.code, currency: 'VND', value: d.total, shipping: d.ship, payment_type: payload.pay === 'ck' ? 'chuyen_khoan' : (d.total >= DEP_MIN ? 'cod_coc' : 'cod'), items: lines().map((x) => ({ item_id: x.slug, item_name: x.n, price: x.p, quantity: x.qty })) });
     cart = {}; save();
     $('#co-main').hidden = true; const v = $('#co-done'); v.hidden = false; cobar();
     $('#co-code').textContent = d.code; $('#co-mail').textContent = payload.contact;
     const ck = payload.pay === 'ck';
     $('#co-pay').hidden = true;
-    $('#co-st3').innerHTML = ck ? '<b>3.</b> Toydi đã nhận ảnh chuyển khoản, đối chiếu xong là gửi hàng, không thu thêm khi&nbsp;nhận.' : '<b>3.</b> Nhận hàng, kiểm tra rồi mới thanh&nbsp;toán.';
+    const dep = !ck && d.total >= DEP_MIN;
+    $('#co-st3').innerHTML = ck ? '<b>3.</b> Toydi đã nhận ảnh chuyển khoản, đối chiếu xong là gửi hàng, không thu thêm khi&nbsp;nhận.' : dep ? `<b>3.</b> Toydi đã nhận ảnh cọc ${vnd(DEP)}. Khi nhận hàng, bạn kiểm tra rồi trả nốt <b>${vnd(d.total - DEP)}</b>.` : '<b>3.</b> Nhận hàng, kiểm tra rồi mới thanh&nbsp;toán.';
     try { sessionStorage.removeItem('td_ref'); } catch (e) {}
     scrollTo({ top: 0, behavior: 'smooth' }); v.focus();
   }
