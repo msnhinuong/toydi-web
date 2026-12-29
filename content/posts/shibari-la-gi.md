@@ -1,7 +1,7 @@
 ---
 slug: shibari-la-gi
-title: "Shibari là gì? Nghệ thuật trói Nhật Bản cho người mới bắt đầu"
-seo: "Shibari là gì? Nghệ thuật trói Nhật Bản (kinbaku) cho người mới"
+title: "Shibari, kinbaku là gì? Nghệ thuật trói Nhật Bản cho người mới bắt đầu"
+seo: "Shibari là gì, kinbaku là gì? Nghệ thuật trói dây Nhật Bản cho người mới"
 excerpt: "Shibari là gì, khác kinbaku ra sao, cần chuẩn bị gì và trói thế nào cho an toàn. Hướng dẫn cho cặp đôi mới tò mò về nghệ thuật trói Nhật Bản."
 card: "Nghệ thuật trói Nhật Bản: đẹp mắt, nhiều cảm xúc, nhưng phải biết an toàn trước."
 cat: BDSM
@@ -27,6 +27,10 @@ sources:
 **Shibari** là nghệ thuật trói bằng dây có nguồn gốc từ Nhật Bản. Chữ "shibari" nghĩa đơn giản là "trói", còn **kinbaku** là cách gọi nhấn vào cảm giác và sự gắn kết giữa người trói và người được trói. Dây được quấn theo các nút và hình hoa văn đẹp mắt trên cơ thể, nên nhiều người xem nó vừa là một kiểu chơi BDSM, vừa là một môn nghệ thuật.
 
 Bài này giải thích shibari là gì, vì sao nhiều cặp đôi thích, và quan trọng nhất là những nguyên tắc an toàn trước khi chạm vào sợi dây đầu tiên.
+
+## Kinbaku là gì, khác shibari thế nào?
+
+**Kinbaku** (緊縛) nghĩa là "trói chặt". Ở Nhật, kinbaku thường dùng để nói về việc trói có yếu tố gợi tình và cảm xúc giữa hai người, còn **shibari** (縛り) nghĩa gốc chỉ là "trói", về sau được người phương Tây dùng cho cả nghệ thuật này. Trên mạng Việt, hai từ được dùng gần như thay nhau, đôi khi gọi là "trói kiểu Nhật" hay "trói dây Nhật Bản". Dù gọi tên nào thì nguyên tắc an toàn bên dưới vẫn như nhau.
 
 ## Shibari khác trói thông thường ở đâu?
 

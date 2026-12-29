@@ -1,7 +1,7 @@
 ---
 slug: trung-tenga-la-gi
-title: "Trứng Tenga là gì? Dùng được mấy lần, cách dùng cho chàng"
-seo: "Trứng Tenga là gì? Dùng được mấy lần và cách dùng đúng"
+title: "Tenga là gì? Trứng Tenga dùng được mấy lần, các dòng Tenga và cách dùng"
+seo: "Tenga là gì? Trứng Tenga dùng được mấy lần, các dòng Tenga phổ biến"
 excerpt: "Trứng Tenga là gì, dùng một lần hay nhiều lần, dùng với gel gì và vì sao hợp làm quà. Giải đáp nhanh cho chàng lần đầu thử trứng thủ dâm."
 card: "Quả trứng co giãn siêu tốt, nhỏ gọn, hợp lần đầu thử của chàng."
 cat: Cho chàng
@@ -23,6 +23,19 @@ sources:
     url: https://t3.com/reviews/tenga-egg-lovers-edition
 ---
 **Trứng Tenga** là đồ chơi thủ dâm cho nam của thương hiệu Tenga (Nhật Bản), có hình quả trứng nhỏ cỡ lòng bàn tay. Bên trong vỏ nhựa là một ống silicone đàn hồi cực tốt, mặt trong có gân gai theo nhiều kiểu khác nhau. Khi dùng, chàng kéo giãn trứng bọc lên dương vật rồi chuyển động như thủ dâm bằng tay, nhưng cảm giác ôm chặt và kích thích hơn nhiều.
+
+## Tenga là hãng gì? Các dòng Tenga phổ biến
+
+**Tenga** là thương hiệu đồ chơi cho nam của Nhật, ra đời năm 2005, nổi tiếng nhờ thiết kế gọn gàng, kín đáo, nhìn không giống sextoy. Các dòng hay gặp:
+
+| Dòng | Đặc điểm | Dùng mấy lần |
+|---|---|---|
+| Tenga Egg (trứng) | Quả trứng silicone/TPE co giãn, mỗi màu một kiểu gân | Thiết kế dùng một lần |
+| Tenga Cup | Cốc có lớp đệm khí, nhiều độ chặt khác nhau | Một lần |
+| Tenga Flip, Spinner | Vỏ cứng, lõi tái sử dụng, có loại xoay | Nhiều lần |
+| Tenga Puffy, Bobble | Lõi mềm, gân nổi, rửa được | Nhiều lần |
+
+Tại Toydi hiện có [Trứng Tenga](sp:trung-tenga), dòng phổ biến nhất để thử lần đầu. Muốn món dùng lâu dài, chàng có thể xem các [cốc thủ dâm tái sử dụng](post:coc-thu-dam-cho-nguoi-moi).
 
 ## Trứng Tenga dùng được mấy lần?
 

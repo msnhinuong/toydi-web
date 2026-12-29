@@ -1,7 +1,7 @@
 ---
 slug: butt-plug-la-gi
-title: "Butt plug là gì? Cách chọn size và dùng an toàn cho người mới"
-seo: "Butt plug là gì? Cách chọn size, cách dùng an toàn cho người mới"
+title: "Butt plug là gì? Các loại, cách chọn size và cách dùng an toàn cho người mới"
+seo: "Butt plug là gì? Các loại butt plug, chọn size và cách dùng an toàn"
 excerpt: "Butt plug là gì, có những loại nào, chọn size bao nhiêu cho lần đầu, dùng gel gì và cách vệ sinh. Hướng dẫn cửa sau an toàn từ Toydi."
 card: "Món cửa sau phổ biến nhất: chọn size nhỏ, đế loe, nhiều gel."
 cat: Cửa sau
@@ -16,6 +16,10 @@ faq:
     a: Không bắt buộc. Đi vệ sinh và tắm rửa trước là đủ cho đa số người. Nếu muốn thụt rửa, chỉ dùng nước ấm và làm nhẹ nhàng.
   - q: Butt plug size bao nhiêu là vừa cho người mới?
     a: Đường kính khoảng 1,8 đến 2,2 cm là điểm bắt đầu an toàn, ví dụ Butt plug trái tim (1,8 cm) hoặc nấc nhỏ của Butt plug 5 nấc. Thấy thoải mái sau vài lần dùng mới tăng lên size lớn hơn.
+  - q: Butt plug có đau không?
+    a: "Không nên đau. Nếu dùng size nhỏ, nhiều gel, đưa vào thật chậm và thở đều thì thường chỉ thấy căng, đầy. Đau nhói là dấu hiệu cần dừng lại."
+  - q: Butt plug và chuỗi hạt hậu môn khác gì nhau?
+    a: "Butt plug được thiết kế để đeo yên một chỗ, tạo cảm giác đầy. Chuỗi hạt có nhiều hạt nối nhau, cảm giác nằm ở lúc đưa vào và kéo ra từng hạt."
   - q: Dùng gel gốc nước hay silicone?
     a: Plug silicone dùng gel gốc nước. Plug kim loại hoặc thủy tinh dùng được cả hai loại. Gel cho cửa sau nên đặc một chút để bám lâu.
 sources:
@@ -40,7 +44,7 @@ Khác với âm đạo có cổ tử cung chặn ở cuối, trực tràng khôn
 | Plug silicone/TPE dẻo | Mềm, ôm theo cơ thể | Người mới |
 | Bộ nhiều size | Từ nhỏ tới lớn để tập dần | Người muốn "luyện" từ từ |
 | Plug rung | Thêm rung để tăng cảm giác | Người đã quen cửa sau |
-| Plug đuôi | Gắn đuôi thỏ, đuôi cáo trang trí | Cặp đôi thích nhập vai |
+| Plug đuôi | Gắn đuôi thỏ, đuôi cáo trang trí | Cặp đôi thích nhập vai ([xem bài plug đuôi cáo, đuôi thỏ](post:butt-plug-duoi-cao-duoi-tho)) |
 
 ## Chọn size nào cho lần đầu?
 

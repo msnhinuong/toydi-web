@@ -46,3 +46,9 @@ Search Console 11–20/12: Google hiển thị giảm ~50% từ 15/12 (core upda
 | 4 | Quà Valentine 14/2 cho người yêu (nam/nữ) | mùa vụ, viết trước 3–4 tuần |
 | 5 | Sextoy cho phụ nữ tuổi mãn kinh / sau sinh | đối thủ có, chưa có bài |
 | 6 | Bộ dụng cụ BDSM cho người mới: set nào đủ | bộ dụng cụ bạo dâm vị trí 16 (tối ưu do-choi-bdsm-tai-toydi hoặc bài mới) |
+
+## Đợt 29/12 (Search Console 28 ngày)
+Viết mới: chay-rung-la-gi (chày rung mini 15 · 9,6), may-dildo-la-gi (máy dildo 16 · 5,5), butt-plug-duoi-cao-duoi-tho (plug đuôi cáo 9 · 6,9), vong-co-bdsm-collar (vòng cổ bdsm 47 · 7,2), coc-thu-dam-tu-dong-co-rung (cốc rung, cốc thủ dâm 68 · 10).
+Tối ưu: mau-m-mau-s-la-gi (cụm "máu m là gì" ~100 · 10–11), butt-plug-la-gi (100 · 10), coc-thu-dam-cho-nguoi-moi (bảng các loại), shibari-la-gi (+kinbaku 30 · 5–6), trung-tenga-la-gi (+các dòng Tenga, tenga 58 · 8,8).
+Ảnh bìa 5 bài mới đang dùng ảnh sản phẩm tạm, thay bằng ảnh stock khi có trình duyệt.
+Kế tiếp: Quà 8/3 cho nàng (đăng đầu tháng 2); bài Tết về nhà cất giấu / mang sextoy đi xa (trước 6/2/2027, tránh trùng 2 bài cũ). Kiểm tra lại thứ hạng khoảng 12/1.
