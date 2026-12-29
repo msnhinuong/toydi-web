@@ -1470,10 +1470,9 @@
   "tags": [
    "moi"
   ],
-  "label": "Hết hàng",
+  "label": "MỚI",
   "bdsm": false,
-  "k": "toy",
-  "oos": true
+  "k": "toy"
  },
  {
   "slug": "strap-on",
