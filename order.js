@@ -225,7 +225,7 @@
     if (isCK() && !receipt) { track('checkout_invalid', { fields: 'receipt' }); $('#co-rc-er').textContent = 'Bạn tải ảnh chụp giao dịch chuyển khoản lên trước nhé.'; $('#co-rc').scrollIntoView({ block: 'center', behavior: 'smooth' }); return; }
     const b = $('#co-submit'); b.disabled = true; b.textContent = 'Đang gửi đơn…';
     $('#co-fail').hidden = true;
-    const payload = { phone: f.phone.value.trim(), contact: f.contact.value.trim(), ig: f.ig.value.trim(), addr: f.addr.value.trim(), name: f.name.value.trim(), note: (isDep() ? `[ĐÃ CỌC ${vnd(DEP)} · ND ${REF} · thu COD ${vnd(totals().tot - DEP)}] ` : '') + f.note.value.trim(), pay: f.pay.value, website: f.website.value, ref: (isCK() || isDep()) ? REF : '', receipt: (isCK() || isDep()) ? receipt : '', deposit: isDep() ? DEP : 0, items: lines().map((x) => ({ slug: x.slug, qty: x.qty })) };
+    const payload = { phone: f.phone.value.trim(), contact: f.contact.value.trim(), ig: f.ig.value.trim(), addr: f.addr.value.trim(), name: f.name.value.trim(), note: f.note.value.trim(), pay: f.pay.value, website: f.website.value, ref: (isCK() || isDep()) ? REF : '', receipt: (isCK() || isDep()) ? receipt : '', deposit: isDep() ? DEP : 0, items: lines().map((x) => ({ slug: x.slug, qty: x.qty })) };
     try {
       const res = await fetch(API, { method: 'POST', body: JSON.stringify(payload), redirect: 'follow' });
       const d = await res.json();
