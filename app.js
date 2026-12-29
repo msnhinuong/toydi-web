@@ -45,15 +45,17 @@
 @media (prefers-reduced-motion:reduce){.ny-fw{animation:none}}
 `;document.head.appendChild(css);
   var bar=document.querySelector('.bar');if(bar){bar.classList.add('ny-bar');bar.innerHTML='Chúc mừng năm mới 2027<span class="hide-m"> · Giao kín đáo, bảo mật 100% · Hỏa tốc trong ngày ở Hà Nội, TP.HCM &amp; Đà Nẵng</span> · <b>Đặt hàng ngay trên web</b>'}
-  var SET=[['mizzee-lo-xo','Mizzee lò xo','BÁN CHẠY'],['trung-luoi-rung-galaku','Galaku','CHO NÀNG'],['coc-trail','Cốc Trail','CHO CHÀNG']];
+  // 3 món xoay vòng mỗi ngày (banner + pop-up)
+  var NYP={"may-rung-silver-fox": ["Silver Fox", "Máy rung Silver Fox", "325.000đ", "CHO NÀNG"], "gay-zung-bullet": ["Gậy rung Bullet", "Gậy rung Bullet", "265.000đ", "CHO NÀNG"], "gay-zung-tai-tho": ["Gậy rung tai thỏ", "Gậy rung tai thỏ", "415.000đ", "CHO NÀNG"], "tai-tho-heat": ["Tai thỏ Heat", "Gậy rung tai thỏ Heat", "485.000đ", "CHO NÀNG"], "quan-lot-zung-mini": ["Quần lót rung mini", "Quần lót rung mini", "415.000đ", "CẶP ĐÔI"], "dildo-trong-suot": ["Dildo trong suốt", "Dildo trong suốt", "175.000đ", "BÁN CHẠY"], "buttplug-trai-tim": ["Butt plug trái tim", "Butt plug trái tim", "115.000đ", "CỬA SAU"], "nhan-ciu": ["Vòng đeo dương vật", "Vòng đeo dương vật", "90.000đ", "CẶP ĐÔI"], "trung-tenga": ["Trứng Tenga", "Trứng thủ dâm Tenga", "130.000đ", "CHO CHÀNG"], "coc-moon": ["Cốc Moon", "Cốc thủ dâm Moon", "225.000đ", "CHO CHÀNG"]};var NYD=[["2026-12-29", ["may-rung-silver-fox", "buttplug-trai-tim", "coc-moon"]], ["2026-12-30", ["gay-zung-bullet", "dildo-trong-suot", "trung-tenga"]], ["2026-12-31", ["gay-zung-tai-tho", "quan-lot-zung-mini", "nhan-ciu"]], ["2027-01-01", ["tai-tho-heat", "dildo-trong-suot", "coc-moon"]], ["2027-01-02", ["quan-lot-zung-mini", "buttplug-trai-tim", "trung-tenga"]], ["2027-01-03", ["may-rung-silver-fox", "dildo-trong-suot", "nhan-ciu"]], ["2027-01-04", ["gay-zung-bullet", "buttplug-trai-tim", "coc-moon"]], ["2027-01-05", ["tai-tho-heat", "quan-lot-zung-mini", "trung-tenga"]]];var NYS=NYD[0][1];NYD.forEach(function(d){if(n>=Date.parse(d[0]+"T00:00:00+07:00"))NYS=d[1]});
+  var SET=NYS.map(function(s){return [s,NYP[s][0],NYP[s][3]]});
   var hs=document.querySelector('.hero.hs');
   if(hs){var first=hs.querySelector('.hslide');
     var prod=function(cls,s,n,t){return '<a class="'+cls+'" href="'+R+'san-pham/'+s+'/"><img src="'+R+'img/products/md/'+s+'.webp" alt="'+n+'"><i>'+t+'</i><b>'+n+'</b></a>'};
     first.insertAdjacentHTML('beforebegin','<div class="hslide scene ny-slide" style="--ar:2.402"><div class="ny-spark"></div>'+FW.replace('ny-fw','ny-fw a')+FW.replace('ny-fw','ny-fw b')+FW.replace('ny-fw','ny-fw c')+'<div class="ny-big">2027</div><div class="wrap">'+
       '<div class="ny-col">'+SET.map(function(x,i){return prod('c'+(i+1),x[0],x[1],x[2])}).join('')+'</div>'+
       '<div class="copy"><span class="sx hsx">Happy New Year</span><span class="tag">CHÀO 2027</span><h2 class="ht">Năm mới, <em>trải nghiệm mới</em></h2>'+
-      '<p class="sub">Mở màn 2027 bằng món đồ chơi được chọn nhiều nhất năm qua. Gói hộp kín, không tên sản phẩm.</p>'+
-      '<div class="ctas"><a class="pill solid ny-solid" href="'+R+'san-pham/">Bán chạy 2026</a><a class="pill" href="'+R+'san-pham/#nu">Cho nàng</a><a class="pill" href="'+R+'san-pham/#nam">Cho chàng</a></div>'+
+      '<p class="sub">Mở màn 2027 với những món được chọn nhiều nhất năm qua, mỗi ngày một gợi ý mới. Gói hộp kín, không tên sản phẩm.</p>'+
+      '<div class="ctas"><a class="pill solid ny-solid" href="'+R+'san-pham/">Xem món hot</a><a class="pill" href="'+R+'san-pham/#nu">Cho nàng</a><a class="pill" href="'+R+'san-pham/#nam">Cho chàng</a></div>'+
       '<p class="htrust">Hỏa tốc trong ngày ở Hà Nội, TP.HCM &amp; Đà Nẵng · COD, kiểm tra rồi trả</p></div></div></div>');
     var sl=hs.querySelectorAll('.hslide');sl.forEach(function(s,i){s.classList.toggle('on',i===0);if(i)s.setAttribute('aria-hidden','true');else s.removeAttribute('aria-hidden');s.setAttribute('aria-label',(i+1)+' / '+sl.length)});
     var dots=hs.querySelector('.hdots');
@@ -62,11 +64,11 @@
   var K='td_ny27';var seen=false;try{seen=!!localStorage.getItem(K)}catch(e){}
   if(force||(!seen&&!/\/(dat-hang|gio-hang)\//.test(location.pathname))){
     var conf=Array.from({length:22},function(_,i){var c=['#F4D58D','#E98FAE','#fff','#8FB4FF'][i%4];var side=i%2?(2+(i*7)%10):(88+(i*5)%10);return '<i style="left:'+side+'%;top:'+(4+(i*29)%88)+'%;background:'+c+';transform:rotate('+(i*47%180)+'deg)"></i>'}).join('');
-    var L=[['mizzee-lo-xo','Máy rung Mizzee lò xo','500.000đ'],['trung-luoi-rung-galaku','Trứng & lưỡi rung Galaku','335.000đ'],['coc-trail','Cốc thủ dâm Trail','310.000đ']];
+    var L=NYS.map(function(s){return [s,NYP[s][1],NYP[s][2]]});
     var card=function(x){return '<a class="nyp-i" href="'+R+'san-pham/'+x[0]+'/"><img src="'+R+'img/products/'+x[0]+'.webp" alt="'+x[1]+'"><span>'+x[1]+'<b>'+x[2]+'</b></span></a>'};
     var showP=function(){if(document.querySelector('.nyp'))return;document.body.insertAdjacentHTML('beforeend','<div class="nyp" role="dialog" aria-modal="true" aria-label="Chúc mừng năm mới 2027"><div class="nyp-c"><button class="nyp-x" aria-label="Đóng">×</button><div class="nyp-hd"><div class="nyp-conf">'+conf+'</div>'+FW.replace('ny-fw','ny-fw a')+FW.replace('ny-fw','ny-fw b')+
       '<div class="nyp-k">HAPPY NEW YEAR</div><div class="nyp-y">2027</div><div class="nyp-h">Chúc mừng <em>năm mới</em></div><p class="nyp-p">Cảm ơn bạn đã đồng hành cùng Toydi suốt 2026. Chúc bạn một năm mới khỏe mạnh, hạnh phúc và thật nhiều khoảnh khắc riêng tư đáng nhớ.</p></div>'+
-      '<div class="nyp-g">'+card(L[0])+'<div class="s">'+card(L[1])+card(L[2])+'</div></div><div class="nyp-ft"><a class="nyp-b" href="'+R+'san-pham/">Xem món bán chạy 2026</a><div class="nyp-sm">Giao kín đáo · Bảo mật 100% · Hỏa tốc HN, HCM, ĐN</div></div></div></div>');
+      '<div class="nyp-g">'+card(L[0])+'<div class="s">'+card(L[1])+card(L[2])+'</div></div><div class="nyp-ft"><a class="nyp-b" href="'+R+'san-pham/">Xem thêm món hot</a><div class="nyp-sm">Giao kín đáo · Bảo mật 100% · Hỏa tốc HN, HCM, ĐN</div></div></div></div>');
       var el=document.querySelector('.nyp');requestAnimationFrame(function(){el.classList.add('on')});
       var done=function(){try{localStorage.setItem(K,'1')}catch(e){}};
       var esc=function(e){if(e.key==='Escape')close()};
