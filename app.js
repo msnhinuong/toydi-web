@@ -1,3 +1,85 @@
+/* ---------- Năm mới 2027: 00:00 29/12/2026 – 23:59 5/1/2027 (giờ VN), tự tắt. Banner trang chủ + thanh trên + pop-up 1 lần ---------- */
+(function(){
+  var S=Date.parse('2026-12-29T00:00:00+07:00'),E=Date.parse('2027-01-06T00:00:00+07:00'),n=Date.now(),force=/[?&]ny=1/.test(location.search);
+  if(!force&&(n<S||n>=E))return;
+  var R=window.ROOT||'';
+  var FW='<svg class="ny-fw" viewBox="0 0 200 200" aria-hidden="true"><g fill="none" stroke-linecap="round">'+
+    Array.from({length:16},function(_,i){var a=i*Math.PI/8,r1=18,r2=78+(i%3)*10;return '<path d="M'+(100+Math.cos(a)*r1).toFixed(1)+' '+(100+Math.sin(a)*r1).toFixed(1)+'L'+(100+Math.cos(a)*r2).toFixed(1)+' '+(100+Math.sin(a)*r2).toFixed(1)+'" stroke-width="'+(i%2?2:3)+'"/>'}).join('')+
+    Array.from({length:16},function(_,i){var a=i*Math.PI/8+.2,r=92+(i%2)*8;return '<circle cx="'+(100+Math.cos(a)*r).toFixed(1)+'" cy="'+(100+Math.sin(a)*r).toFixed(1)+'" r="3"/>'}).join('')+'</g></svg>';
+  var css=document.createElement('style');css.textContent=`
+.bar.ny-bar{background:linear-gradient(90deg,#0B1530,#1B2A55 50%,#0B1530)!important;color:#F4D58D!important}.bar.ny-bar b{color:#fff}
+.hslide.ny-slide{background:radial-gradient(120% 100% at 75% 30%,#24356B 0,#121C3D 45%,#0A1128 80%)!important;overflow:hidden}
+.ny-slide .wrap{position:relative;display:flex;align-items:center}
+.ny-slide .copy{position:relative;z-index:2;max-width:560px}
+.ny-slide .ht em{color:#F4D58D}.ny-slide .tag{border-color:#F4D58D;color:#F4D58D}.ny-slide .sx{color:#F2C9D3}
+.ny-big{position:absolute;right:3%;bottom:9%;font:600 clamp(120px,22vw,330px)/.8 'Cormorant Garamond',serif;color:transparent;-webkit-text-stroke:1.5px rgba(244,213,141,.35);letter-spacing:-.02em;z-index:0;pointer-events:none}
+.ny-fw{position:absolute;pointer-events:none;z-index:0;animation:nyPop 3.6s ease-out infinite}
+.ny-fw.a{width:180px;left:46%;top:4%;stroke:#F4D58D;fill:#F4D58D}.ny-fw.b{width:120px;right:4%;top:10%;stroke:#E98FAE;fill:#E98FAE;animation-delay:-1.2s}.ny-fw.c{width:90px;left:58%;bottom:10%;stroke:#fff;fill:#fff;animation-delay:-2.3s;opacity:.7}
+@keyframes nyPop{0%{transform:scale(.3);opacity:0}15%{opacity:1}60%{transform:scale(1);opacity:.9}100%{transform:scale(1.08);opacity:0}}
+.ny-spark{position:absolute;inset:0;pointer-events:none;background-image:radial-gradient(#F4D58D 1px,transparent 1.6px),radial-gradient(rgba(255,255,255,.5) 1px,transparent 1.5px);background-size:52px 52px,83px 83px;background-position:0 0,26px 31px;opacity:.45}
+.ny-col{position:absolute;right:calc(7vw + clamp(96px,10vw,150px));top:50%;transform:translateY(-46%);width:min(40%,560px);height:80%;z-index:1}
+.ny-col a{position:absolute;display:block;background:#FBF6EE;padding:10px 10px 34px;border-radius:6px;box-shadow:0 22px 40px -14px rgba(0,0,0,.7)}
+.ny-col img{display:block;width:100%;aspect-ratio:1;object-fit:cover;border-radius:3px}
+.ny-col a b{position:absolute;left:0;right:0;bottom:7px;text-align:center;font:600 13px/1.2 var(--sans,inherit);color:#121C3D}
+.ny-col a i{position:absolute;top:-14px;left:14px;font-style:normal;background:linear-gradient(135deg,#E7C46A,#B8913A);color:#121C3D;font-size:11px;letter-spacing:.12em;padding:5px 10px;border-radius:99px;font-weight:700}
+.ny-col .c1{width:44%;left:2%;top:8%;transform:rotate(-7deg)}.ny-col .c2{width:46%;left:34%;top:0;transform:rotate(4deg);z-index:2}.ny-col .c3{width:40%;right:0;top:38%;transform:rotate(-3deg);z-index:3}
+.ny-slide .pill.ny-solid{background:linear-gradient(135deg,#E7C46A,#B8913A)!important;border-color:#E7C46A!important;color:#121C3D!important;box-shadow:none!important}
+@media (max-width:760px){.ny-slide .wrap{display:block}.ny-col{position:absolute;left:16px;right:16px;top:20px;transform:none;width:auto;height:calc(100vw - 60px)}.ny-col .c1{width:40%;left:4%;top:12%}.ny-col .c2{width:44%;left:30%;top:2%}.ny-col .c3{width:38%;right:3%;top:30%}.ny-big{font-size:118px;left:0;right:0;text-align:center;bottom:auto;top:calc(100vw - 108px);-webkit-text-stroke:1.5px rgba(244,213,141,.55)}.ny-fw.c{left:2%;top:calc(100vw - 150px);bottom:auto}}
+/* pop-up */
+.nyp{position:fixed;inset:0;z-index:210;display:flex;align-items:center;justify-content:center;padding:16px;background:rgba(6,10,24,.72);backdrop-filter:blur(4px);opacity:0;transition:opacity .3s}.nyp.on{opacity:1}
+.nyp-c{position:relative;width:min(400px,100%);max-height:calc(100vh - 32px);overflow:auto;background:#121C3D;color:#F7F1E6;border-radius:20px;text-align:center;box-shadow:0 24px 60px rgba(0,0,0,.55);border:1px solid rgba(244,213,141,.35)}
+.nyp-x{position:absolute;top:10px;right:10px;z-index:3;width:34px;height:34px;border-radius:50%;background:#F7F1E6;color:#121C3D;font-size:20px;border:0}
+.nyp-hd{position:relative;padding:30px 22px 16px;overflow:hidden;background:radial-gradient(120% 90% at 50% 0,#2A3D78 0,#121C3D 70%)}
+.nyp-hd .ny-fw.a{width:120px;left:-20px;top:-16px}.nyp-hd .ny-fw.b{width:100px;right:-14px;top:6px;left:auto}
+.nyp-conf{position:absolute;inset:0;pointer-events:none}.nyp-conf i{position:absolute;width:6px;height:12px;border-radius:2px;opacity:.85}
+.nyp-k{position:relative;font:600 11px 'Be Vietnam Pro',sans-serif;letter-spacing:.3em;color:#F4D58D;margin-top:10px}
+.nyp-y{position:relative;font:600 64px/1 'Cormorant Garamond',serif;background:linear-gradient(180deg,#FFF1C4,#E7C46A 55%,#B8913A);-webkit-background-clip:text;color:transparent;margin:4px 0 2px}
+.nyp-h{position:relative;font:600 30px/1.1 'Cormorant Garamond',serif;margin:0 0 8px}.nyp-h em{color:#F2A7C0}
+.nyp-p{position:relative;font-size:14px;line-height:1.55;color:#D9D3E6;margin:0;text-wrap:balance}
+.nyp-g{display:grid;grid-template-columns:1.25fr 1fr;gap:6px;padding:0 14px}.nyp-g .s{display:grid;gap:6px}
+.nyp-i{position:relative;display:block;border-radius:12px;overflow:hidden;background:#fff;color:#fff;text-align:left}.nyp-i img{display:block;width:100%;height:100%;object-fit:cover;aspect-ratio:1}.nyp-g>.nyp-i img{aspect-ratio:auto}
+.nyp-i span{position:absolute;left:0;right:0;bottom:0;padding:18px 8px 6px;background:linear-gradient(transparent,rgba(6,10,24,.82));font:600 11.5px/1.25 'Be Vietnam Pro',sans-serif}.nyp-i span b{display:block;font-size:12.5px;color:#F4D58D}
+.nyp-ft{padding:16px 22px 20px}.nyp-b{display:block;border-radius:999px;padding:14px;background:linear-gradient(135deg,#E7C46A,#B8913A);color:#121C3D;font:700 13px 'Be Vietnam Pro',sans-serif;letter-spacing:.12em;text-transform:uppercase;text-decoration:none}
+.nyp-sm{font-size:12px;color:#B9B3C9;margin-top:10px}
+@media (max-height:700px){.nyp-hd{padding:22px 18px 12px}.nyp-y{font-size:50px}.nyp-h{font-size:26px}.nyp-p{font-size:13px}.nyp-ft{padding:12px 18px 14px}}
+@media (prefers-reduced-motion:reduce){.ny-fw{animation:none}}
+`;document.head.appendChild(css);
+  var bar=document.querySelector('.bar');if(bar){bar.classList.add('ny-bar');bar.innerHTML='Chúc mừng năm mới 2027<span class="hide-m"> · Giao kín đáo, bảo mật 100% · Hỏa tốc trong ngày ở Hà Nội, TP.HCM &amp; Đà Nẵng</span> · <b>Đặt hàng ngay trên web</b>'}
+  var SET=[['mizzee-lo-xo','Mizzee lò xo','BÁN CHẠY'],['trung-luoi-rung-galaku','Galaku','CHO NÀNG'],['coc-trail','Cốc Trail','CHO CHÀNG']];
+  var hs=document.querySelector('.hero.hs');
+  if(hs){var first=hs.querySelector('.hslide');
+    var prod=function(cls,s,n,t){return '<a class="'+cls+'" href="'+R+'san-pham/'+s+'/"><img src="'+R+'img/products/md/'+s+'.webp" alt="'+n+'"><i>'+t+'</i><b>'+n+'</b></a>'};
+    first.insertAdjacentHTML('beforebegin','<div class="hslide scene ny-slide" style="--ar:2.402"><div class="ny-spark"></div>'+FW.replace('ny-fw','ny-fw a')+FW.replace('ny-fw','ny-fw b')+FW.replace('ny-fw','ny-fw c')+'<div class="ny-big">2027</div><div class="wrap">'+
+      '<div class="ny-col">'+SET.map(function(x,i){return prod('c'+(i+1),x[0],x[1],x[2])}).join('')+'</div>'+
+      '<div class="copy"><span class="sx hsx">Happy New Year</span><span class="tag">CHÀO 2027</span><h2 class="ht">Năm mới, <em>trải nghiệm mới</em></h2>'+
+      '<p class="sub">Mở màn 2027 bằng món đồ chơi được chọn nhiều nhất năm qua. Gói hộp kín, không tên sản phẩm.</p>'+
+      '<div class="ctas"><a class="pill solid ny-solid" href="'+R+'san-pham/">Bán chạy 2026</a><a class="pill" href="'+R+'san-pham/#nu">Cho nàng</a><a class="pill" href="'+R+'san-pham/#nam">Cho chàng</a></div>'+
+      '<p class="htrust">Hỏa tốc trong ngày ở Hà Nội, TP.HCM &amp; Đà Nẵng · COD, kiểm tra rồi trả</p></div></div></div>');
+    var sl=hs.querySelectorAll('.hslide');sl.forEach(function(s,i){s.classList.toggle('on',i===0);if(i)s.setAttribute('aria-hidden','true');else s.removeAttribute('aria-hidden');s.setAttribute('aria-label',(i+1)+' / '+sl.length)});
+    var dots=hs.querySelector('.hdots');
+    if(dots){var d0=dots.querySelector('.hdot');if(d0){d0.insertAdjacentHTML('beforebegin','<button class="hdot" aria-label="Năm mới 2027" data-i="0"><span></span></button>');dots.querySelectorAll('.hdot').forEach(function(d,i){d.dataset.i=i;d.classList.toggle('on',i===0)})}}
+  }
+  var K='td_ny27';var seen=false;try{seen=!!localStorage.getItem(K)}catch(e){}
+  if(force||(!seen&&!/\/(dat-hang|gio-hang)\//.test(location.pathname))){
+    var conf=Array.from({length:22},function(_,i){var c=['#F4D58D','#E98FAE','#fff','#8FB4FF'][i%4];var side=i%2?(2+(i*7)%10):(88+(i*5)%10);return '<i style="left:'+side+'%;top:'+(4+(i*29)%88)+'%;background:'+c+';transform:rotate('+(i*47%180)+'deg)"></i>'}).join('');
+    var L=[['mizzee-lo-xo','Máy rung Mizzee lò xo','500.000đ'],['trung-luoi-rung-galaku','Trứng & lưỡi rung Galaku','335.000đ'],['coc-trail','Cốc thủ dâm Trail','310.000đ']];
+    var card=function(x){return '<a class="nyp-i" href="'+R+'san-pham/'+x[0]+'/"><img src="'+R+'img/products/'+x[0]+'.webp" alt="'+x[1]+'"><span>'+x[1]+'<b>'+x[2]+'</b></span></a>'};
+    var showP=function(){if(document.querySelector('.nyp'))return;document.body.insertAdjacentHTML('beforeend','<div class="nyp" role="dialog" aria-modal="true" aria-label="Chúc mừng năm mới 2027"><div class="nyp-c"><button class="nyp-x" aria-label="Đóng">×</button><div class="nyp-hd"><div class="nyp-conf">'+conf+'</div>'+FW.replace('ny-fw','ny-fw a')+FW.replace('ny-fw','ny-fw b')+
+      '<div class="nyp-k">HAPPY NEW YEAR</div><div class="nyp-y">2027</div><div class="nyp-h">Chúc mừng <em>năm mới</em></div><p class="nyp-p">Cảm ơn bạn đã đồng hành cùng Toydi suốt 2026. Chúc bạn một năm mới khỏe mạnh, hạnh phúc và thật nhiều khoảnh khắc riêng tư đáng nhớ.</p></div>'+
+      '<div class="nyp-g">'+card(L[0])+'<div class="s">'+card(L[1])+card(L[2])+'</div></div><div class="nyp-ft"><a class="nyp-b" href="'+R+'san-pham/">Xem món bán chạy 2026</a><div class="nyp-sm">Giao kín đáo · Bảo mật 100% · Hỏa tốc HN, HCM, ĐN</div></div></div></div>');
+      var el=document.querySelector('.nyp');requestAnimationFrame(function(){el.classList.add('on')});
+      var done=function(){try{localStorage.setItem(K,'1')}catch(e){}};
+      var esc=function(e){if(e.key==='Escape')close()};
+      var close=function(){el.classList.remove('on');done();setTimeout(function(){el.remove()},300);document.removeEventListener('keydown',esc)};
+      document.addEventListener('keydown',esc);
+      el.addEventListener('click',function(e){if(e.target===el||e.target.closest('.nyp-x'))return close();var a=e.target.closest('a');if(a){done();try{window.gtag&&gtag('event','ny_popup_click',{link:a.getAttribute('href')})}catch(x){}}});
+      try{window.gtag&&gtag('event','ny_popup_view')}catch(x){}
+    };
+    var go=function(){setTimeout(showP,force?300:2500)};
+    if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',go);else go();
+  }
+})();
+
 /* ---------- Noel: 00:00 16/12 – 23:59 26/12 (giờ VN), tự tắt ---------- */
 (function(){
   var S=Date.parse('2026-12-16T00:00:00+07:00'),E=Date.parse('2026-12-27T00:00:00+07:00'),n=Date.now();
