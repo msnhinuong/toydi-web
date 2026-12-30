@@ -1,5 +1,66 @@
 [
  {
+  "slug": "lan-dau-quan-he",
+  "title": "Lần đầu quan hệ cần lưu ý gì? Chuẩn bị, có đau, có chảy máu không và chăm sóc sau đó",
+  "seo": "Lần đầu quan hệ cần lưu ý gì? Có đau, có chảy máu không và cách chuẩn bị",
+  "excerpt": "Hướng dẫn lần đầu quan hệ cho người trưởng thành: khi nào là sẵn sàng, chuẩn bị bao cao su và gel, lần đầu có đau, có chảy máu không, sự thật về màng trinh, tư thế dễ và cần làm gì sau khi quan hệ.",
+  "card": "Không có chuẩn mực nào cho lần đầu. Chỉ cần sẵn sàng, an toàn, đi chậm và nói chuyện với nhau.",
+  "cat": "Nhập môn",
+  "date": "2026-12-30",
+  "modified": "2026-12-30",
+  "products": [
+   "sagami-0-02",
+   "playah-true-fit",
+   "gel-vanessa"
+  ],
+  "faq": [
+   [
+    "Lần đầu quan hệ có đau không?",
+    "Có thể hơi đau hoặc rát, nhưng không phải ai cũng đau. Đau thường do hồi hộp, cơ căng cứng và chưa đủ ướt. Dạo đầu lâu, dùng gel bôi trơn và đi thật chậm giúp giảm đau rất nhiều. Đau nhói hoặc đau kéo dài thì nên dừng lại."
+   ],
+   [
+    "Lần đầu quan hệ có chảy máu không?",
+    "Có người chảy một ít máu, có người không hề chảy, cả hai đều bình thường. Màng trinh là lớp mô mỏng, co giãn, có lỗ sẵn, nó có thể giãn hoặc rách nhẹ khi quan hệ, hoặc đã giãn từ trước do vận động, dùng tampon."
+   ],
+   [
+    "Không chảy máu có phải không còn trinh không?",
+    "Không. Chảy máu hay không không chứng minh được gì về chuyện đã quan hệ hay chưa. Nhiều người lần đầu hoàn toàn không ra máu."
+   ],
+   [
+    "Lần đầu quan hệ có thai không?",
+    "Có. Chỉ cần một lần quan hệ không bảo vệ là có thể mang thai, kể cả lần đầu, kể cả xuất tinh ngoài. Dùng bao cao su ngay từ đầu, hoặc kết hợp thêm một biện pháp tránh thai khác."
+   ],
+   [
+    "Chảy máu sau quan hệ bao lâu thì cần đi khám?",
+    "Một ít máu hồng nhạt trong lần đầu là bình thường và hết nhanh. Nếu chảy máu nhiều, kéo dài hơn một ngày, đau bụng dưới dữ dội, sốt hoặc khí hư bất thường thì nên đi khám phụ khoa."
+   ]
+  ],
+  "sources": [
+   [
+    "Brook: Having sex for the first time",
+    "https://www.brook.org.uk/your-life/having-sex-for-the-first-time/"
+   ],
+   [
+    "NSW Health Play Safe: Sex for the first time",
+    "https://playsafe.health.nsw.gov.au/sex-for-the-first-time/"
+   ],
+   [
+    "Medical News Today: Does sex hurt the first time?",
+    "https://www.medicalnewstoday.com/articles/326122.php"
+   ],
+   [
+    "KidsHealth (Nemours): Will I bleed the first time I have sex?",
+    "https://kidshealth.org/en/teens/bleeding-ft.html"
+   ],
+   [
+    "ReachOut Australia: Having sex for the first time",
+    "https://au.reachout.com/am-i-ready-for-sex"
+   ]
+  ],
+  "lede": "Hướng dẫn lần đầu quan hệ cho người trưởng thành: khi nào là sẵn sàng, chuẩn bị bao cao su và gel, lần đầu có đau, có chảy máu không, sự thật về màng trinh, tư thế dễ và cần làm gì sau khi quan hệ.",
+  "visual": false
+ },
+ {
   "slug": "coc-thu-dam-tu-dong-co-rung",
   "title": "Cốc thủ dâm tự động, cốc rung: khác gì cốc thường, có đáng mua không?",
   "seo": "Cốc thủ dâm tự động, cốc rung là gì? So sánh với cốc thường và cách chọn",
