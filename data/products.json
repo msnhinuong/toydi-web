@@ -16,6 +16,23 @@
   "k": "toy"
  },
  {
+  "slug": "dildo-cau-vong",
+  "name": "Dildo cầu vồng",
+  "price": 325000,
+  "img": "img/products/sm/dildo-cau-vong.webp",
+  "short": "Silicone lỏng, vân xoắn lượn sóng, đế hút, dùng được cả cửa sau",
+  "cats": [
+   "nang",
+   "cuasau"
+  ],
+  "tags": [
+   "moi"
+  ],
+  "label": "MỚI",
+  "bdsm": false,
+  "k": "toy"
+ },
+ {
   "slug": "quan-lot-zung-mini",
   "name": "Quần lót rung mini",
   "price": 415000,
@@ -213,6 +230,22 @@
   ],
   "tags": [],
   "label": "",
+  "bdsm": false,
+  "k": "toy"
+ },
+ {
+  "slug": "coc-minicup",
+  "name": "Cốc Minicup",
+  "price": 205000,
+  "img": "img/products/sm/coc-minicup.webp",
+  "short": "Trứng mini vừa lòng bàn tay, lõi TPE mềm mịn, 2 màu cam và xanh",
+  "cats": [
+   "chang"
+  ],
+  "tags": [
+   "moi"
+  ],
+  "label": "MỚI",
   "bdsm": false,
   "k": "toy"
  },
