@@ -77,3 +77,5 @@ Máy rung không còn là chuyện hiếm: khảo sát năm 2009 của Đại h�
 - Đặt trước khoảng một tuần để kịp giao toàn quốc.
 - Hà Nội, TP.HCM, Đà Nẵng có giao hỏa tốc trong ngày, nhắn Toydi qua Instagram.
 - Hộp carton trơn, vận đơn không ghi tên sản phẩm. Xem [Toydi đóng gói kín thế nào](post:toydi-dong-goi-kin-the-nao).
+
+Tiếp theo là 8/3: [Quà 8/3 cho nàng: món quà 18+ tinh tế theo ngân sách và tính cách](post:qua-8-3-cho-nang).

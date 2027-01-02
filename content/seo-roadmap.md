@@ -59,3 +59,7 @@ Kế tiếp: Quà 8/3 cho nàng (đăng đầu tháng 2); bài Tết về nhà c
 - Link nội bộ cho 5 bài mồ côi + 12 bài ít link; bài Noel link sang Valentine.
 - Bổ sung nội dung 6 bài mỏng: toydi-dong-goi-kin-the-nao, bao-cao-su-sieu-mong, qua-tang-nguoi-yeu, diem-p-la-gi, cach-ve-sinh-bao-quan (khối chữ), mua-sextoy-o-dau-uy-tin (khối chữ).
 - Còn lại: 6 tiêu đề 67–69 ký tự, 2 mô tả 166 ký tự (chấp nhận được).
+
+## Đợt 02/01/2027: 10 bài mới (Search Console 7–31/12: 1.020 click, 9.830 hiển thị, vị trí TB 8,1)
+tet-ve-que-cat-giau-sextoy, qua-8-3-cho-nang, gel-boi-tron-loai-nao-tot (vanessa gel 8, vanessa&co 6), kich-thuoc-duong-vat-trung-binh, thu-dam-o-nam, edging-la-gi, massage-goi-cam-cho-nguoi-yeu, quan-he-khi-mang-thai, giam-ham-muon-o-nu, bo-do-choi-bdsm-cho-nguoi-moi (bộ dụng cụ bạo dâm 6, roi da 18).
+Ảnh bìa tạm bằng ảnh sản phẩm. Mỗi bài có 2–7 link vào từ bài cũ. Kiểm tra lại ~20/1.

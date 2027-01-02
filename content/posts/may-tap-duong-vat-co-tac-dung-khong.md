@@ -69,3 +69,5 @@ Nếu bạn không có bệnh lý mà chỉ muốn cương lâu hơn khi quan h�
 - **Vòng đeo dương vật**: hoạt động giống phần vòng giữ của máy, giữ máu ở lại lâu hơn. [Vòng đeo dương vật silicone](sp:nhan-ciu) của Toydi có 3 nhẫn mềm, 90.000đ. Đọc kỹ [vòng đeo dương vật là gì](post:vong-deo-duong-vat-la-gi) trước khi dùng.
 - **Tập Kegel**: cơ sàn chậu khỏe giúp kiểm soát tốt hơn. Xem [bài tập Kegel](post:bai-tap-kegel).
 - **Luyện kiểm soát khi tự sướng**: dùng [cốc thủ dâm Trail](sp:coc-trail) hay [trứng Tenga](sp:trung-tenga) để tập kỹ thuật start-stop. Xem [xuất tinh sớm](post:xuat-tinh-som).
+
+Trước khi lo mình nhỏ, xem [Kích thước dương vật trung bình bao nhiêu cm? Số liệu nghiên cứu và sự thật](post:kich-thuoc-duong-vat-trung-binh).

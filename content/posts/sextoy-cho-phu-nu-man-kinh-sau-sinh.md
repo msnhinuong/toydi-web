@@ -74,3 +74,5 @@ Cơ thể thay đổi thì nhịp yêu cũng cần đổi. Nói rõ chỗ nào �
 - Buồn bã kéo dài, mất hứng thú với mọi thứ sau sinh: đó có thể là trầm cảm sau sinh, cần gặp bác sĩ.
 
 Bác sĩ có nhiều cách hỗ trợ khác ngoài gel, như thuốc bôi tại chỗ, tùy tình trạng từng người.
+
+Trong thai kỳ, xem [Quan hệ khi mang thai có an toàn không? Tư thế, lưu ý và khi nào cần tránh](post:quan-he-khi-mang-thai). Ham muốn giảm sau sinh hoặc mãn kinh: [Giảm ham muốn ở nữ: nguyên nhân thường gặp và cách cải thiện](post:giam-ham-muon-o-nu).

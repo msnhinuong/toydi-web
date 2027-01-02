@@ -69,3 +69,5 @@ Roi dùng trong **impact play**, tức là chơi bằng các cú tét. Cảm gi�
 3. **Aftercare:** cởi còng, xoa chỗ đỏ, ôm nhau, hỏi cảm xúc. Xem [aftercare là gì](post:aftercare-sau-cuoc-yeu).
 
 Muốn xem tất cả đồ BDSM đang có, ghé [đồ chơi BDSM tại Toydi](post:do-choi-bdsm-tai-toydi).
+
+Mua cả bộ hay mua lẻ: [Bộ đồ chơi BDSM cho người mới: set nào là đủ và nên mua lẻ món gì](post:bo-do-choi-bdsm-cho-nguoi-moi).
