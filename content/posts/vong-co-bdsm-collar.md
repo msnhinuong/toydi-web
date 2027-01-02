@@ -1,8 +1,8 @@
 ---
 slug: vong-co-bdsm-collar
 title: "Vòng cổ BDSM (collar) là gì? Ý nghĩa, các loại và cách đeo an toàn"
-seo: "Vòng cổ BDSM là gì? Ý nghĩa của collar, các loại và cách đeo an toàn"
-excerpt: "Vòng cổ BDSM (collar) là phụ kiện đeo cổ tượng trưng cho sự trao quyền giữa dom và sub. Bài viết giải thích ý nghĩa vòng cổ trong BDSM, các loại vòng cổ, cách chọn size và nguyên tắc đeo an toàn."
+seo: "Vòng cổ BDSM (collar) là gì? Ý nghĩa và cách đeo an toàn"
+excerpt: "Vòng cổ BDSM (collar) tượng trưng cho sự trao quyền giữa dom và sub. Ý nghĩa, các loại vòng cổ, cách chọn size và nguyên tắc đeo an toàn."
 card: "Không chỉ là phụ kiện: vòng cổ là biểu tượng của sự tin tưởng giữa hai người. Đeo đúng để an toàn."
 cat: BDSM
 date: 2026-12-29

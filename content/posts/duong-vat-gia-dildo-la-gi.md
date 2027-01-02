@@ -1,7 +1,7 @@
 ---
 slug: duong-vat-gia-dildo-la-gi
 title: "Dương vật giả (dildo) là gì? Cách chọn size, chất liệu cho người mới"
-seo: "Dương vật giả (dildo) là gì? Chọn size, chất liệu và cách dùng an toàn"
+seo: "Dương vật giả (dildo) là gì? Chọn size và chất liệu"
 excerpt: "Dương vật giả (dildo) là gì, khác máy rung thế nào, chọn size và chất liệu ra sao cho người mới, cách dùng, vệ sinh và những lưu ý an toàn khi dùng cho cửa sau."
 card: "Không rung, không pin, nhưng là món kinh điển: chọn dildo đúng size, đúng chất liệu."
 cat: Cho nàng
@@ -80,3 +80,5 @@ Muốn có thêm rung? Thử [chày rung Love Magic](sp:chay-zung-love-magic) đ
 - Dùng chung hoặc chuyển giữa cửa sau và cửa trước: trùm bao cao su mới.
 
 Chi tiết theo từng chất liệu ở [vệ sinh sextoy đúng cách](post:ve-sinh-sextoy-dung-cach).
+
+Muốn so sánh từng loại (có rung, rung thụt, có dây đeo), xem [Dương vật giả là gì? Loại có rung, có dây đeo và cách chọn cho người mới](post:duong-vat-gia-la-gi). Loại có motor tự thụt được giải thích trong bài [Máy dildo (dương vật giả tự thụt) là gì? Có nên mua, dùng thế nào cho an toàn](post:may-dildo-la-gi).

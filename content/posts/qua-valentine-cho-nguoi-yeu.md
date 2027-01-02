@@ -1,8 +1,8 @@
 ---
 slug: qua-valentine-cho-nguoi-yeu
 title: "Quà Valentine 14/2 cho người yêu: 12 món 18+ riêng tư cho nàng và chàng"
-seo: "Quà Valentine cho người yêu 2027: quà 18+ cho bạn gái, bạn trai, cặp đôi"
-excerpt: "Gợi ý quà Valentine 14/2 riêng tư cho người yêu: quà cho nàng, cho chàng, cho cả hai và cặp yêu xa, chia theo ngân sách. Hộp kín, giao hỏa tốc, kèm lời khuyên tặng sao cho khéo."
+seo: "Quà Valentine cho người yêu 2027: 12 món quà 18+"
+excerpt: "Gợi ý quà Valentine 14/2 riêng tư cho người yêu: quà cho nàng, cho chàng, cho cặp yêu xa, chia theo ngân sách. Hộp kín, kèm mẹo tặng sao cho khéo."
 card: "Hoa và socola thì ai cũng tặng. Năm nay thử một món chỉ hai người biết."
 cat: Quà tặng
 date: 2026-12-20

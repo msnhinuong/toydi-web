@@ -1,8 +1,8 @@
 ---
 slug: chay-rung-la-gi
 title: "Chày rung (wand massage) là gì? Chày rung mini có mạnh không, dùng thế nào"
-seo: "Chày rung là gì? Chày rung mini có mạnh không và cách dùng cho người mới"
-excerpt: "Chày rung (wand, AV massage) là máy rung đầu tròn to, rung sâu và mạnh nhất trong các loại máy rung. Bài viết giải thích chày rung là gì, bản to và bản mini khác nhau thế nào, cách dùng an toàn cho người mới."
+seo: "Chày rung là gì? Chày rung mini có mạnh không?"
+excerpt: "Chày rung (wand, AV massage) là máy rung đầu tròn, rung sâu và mạnh nhất. Bản to và bản mini khác nhau ra sao, cách dùng an toàn cho người mới."
 card: "Đầu tròn, rung sâu, mạnh nhất trong họ máy rung. Bản mini nhỏ gọn mà vẫn đủ lực."
 cat: Cho nàng
 date: 2026-12-29

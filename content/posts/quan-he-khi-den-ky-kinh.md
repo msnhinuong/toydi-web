@@ -1,7 +1,7 @@
 ---
 slug: quan-he-khi-den-ky-kinh
 title: "Quan hệ khi đến kỳ kinh: có sao không, có thai được không?"
-seo: "Quan hệ khi đến tháng có sao không? Có thai không và cần lưu ý gì"
+seo: "Quan hệ khi đến tháng có sao không? Có thai không?"
 excerpt: "Quan hệ khi đang có kinh có an toàn không, có thai được không, có dễ lây bệnh hơn không? Giải đáp theo Cleveland Clinic, kèm mẹo cho đỡ ngại, đỡ dơ."
 card: "Đến tháng vẫn muốn “yêu”? Những điều cần biết để an toàn và thoải mái."
 cat: Sức khỏe

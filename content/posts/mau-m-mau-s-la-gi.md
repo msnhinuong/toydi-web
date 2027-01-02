@@ -1,8 +1,8 @@
 ---
 slug: mau-m-mau-s-la-gi
 title: "Máu M là gì, máu S là gì? Nghĩa, dấu hiệu nhận biết và có bình thường không"
-seo: "Máu M là gì? Máu S là gì? Nghĩa và dấu hiệu nhận biết người máu M"
-excerpt: "Máu M là gì, máu S là gì, người máu M là người thế nào? Giải nghĩa từ lóng, dấu hiệu nhận biết, khác dom/sub ra sao, có bình thường không và bắt đầu thế nào cho an toàn."
+seo: "Máu M là gì? Máu S là gì? Dấu hiệu người máu M"
+excerpt: "Máu M là gì, máu S là gì, người máu M là người thế nào? Giải nghĩa từ lóng, dấu hiệu nhận biết, khác dom/sub ra sao và bắt đầu thế nào cho an toàn."
 card: "Thích bị “hành” hay thích “hành” người ấy? Giải mã máu M, máu S."
 cat: BDSM
 date: 2026-12-11

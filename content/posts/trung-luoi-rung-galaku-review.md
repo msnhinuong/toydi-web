@@ -1,7 +1,7 @@
 ---
 slug: trung-luoi-rung-galaku-review
 title: "Review trứng và lưỡi rung Galaku: 2 trong 1 cho điểm C và điểm G"
-seo: "Review Galaku: trứng và lưỡi rung 2 trong 1, cách dùng, ai nên mua"
+seo: "Review Galaku: trứng và lưỡi rung 2 trong 1"
 excerpt: "Review trứng và lưỡi rung Galaku tại Toydi: lưỡi rung cho điểm C, trứng rung cho điểm G, 5 chế độ, cách dùng một mình hoặc cùng người ấy, ưu nhược điểm và vệ sinh."
 card: "Một bộ, hai cảm giác: lưỡi cho điểm C, trứng cho điểm G."
 cat: Cho nàng

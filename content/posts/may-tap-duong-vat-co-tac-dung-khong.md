@@ -1,7 +1,7 @@
 ---
 slug: may-tap-duong-vat-co-tac-dung-khong
 title: "Máy tập dương vật (penis pump) có làm to thật không? Hiểu đúng trước khi mua"
-seo: "Máy tập dương vật có tác dụng không? Penis pump làm to thật hay chỉ tạm thời"
+seo: "Máy tập dương vật có tác dụng không? Sự thật về pump"
 excerpt: "Máy tập dương vật (penis pump) hoạt động thế nào, có làm to vĩnh viễn không, dùng cho ai và rủi ro gì. Tổng hợp từ Mayo Clinic, WebMD và nghiên cứu y khoa."
 card: "Quảng cáo nói “to vĩnh viễn”, bác sĩ nói gì về máy tập dương vật?"
 cat: Cho chàng

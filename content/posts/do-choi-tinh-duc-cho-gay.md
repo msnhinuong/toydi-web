@@ -1,7 +1,7 @@
 ---
 slug: do-choi-tinh-duc-cho-gay
 title: "Đồ chơi tình dục cho gay: chọn món cho cửa sau, điểm P và cặp đôi"
-seo: "Đồ chơi tình dục cho gay: butt plug, máy rung, vòng đeo cho nam đồng tính"
+seo: "Đồ chơi tình dục cho gay: butt plug, máy rung, vòng"
 excerpt: "Gợi ý đồ chơi tình dục cho gay và nam yêu nam: butt plug, chuỗi hạt, máy rung điểm P, vòng đeo dương vật, cốc thủ dâm. Kèm cách dùng an toàn và vệ sinh."
 card: "Cửa sau, điểm P, vòng đeo, cốc: gợi ý đồ chơi cho các chàng yêu chàng."
 cat: Cho chàng

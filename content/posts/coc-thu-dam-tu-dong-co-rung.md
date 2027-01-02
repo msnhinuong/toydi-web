@@ -1,8 +1,8 @@
 ---
 slug: coc-thu-dam-tu-dong-co-rung
 title: "Cốc thủ dâm tự động, cốc rung: khác gì cốc thường, có đáng mua không?"
-seo: "Cốc thủ dâm tự động, cốc rung là gì? So sánh với cốc thường và cách chọn"
-excerpt: "Cốc thủ dâm tự động có motor rung, mút, liếm hoặc làm ấm, giúp chàng rảnh tay. Bài viết so sánh cốc rung với cốc thường, các tính năng nên có, cách dùng, vệ sinh và có đáng mua không."
+seo: "Cốc thủ dâm tự động là gì? So sánh với cốc thường"
+excerpt: "Cốc thủ dâm tự động có rung, mút hoặc làm ấm, giúp chàng rảnh tay. So sánh với cốc thường, tính năng nên có, cách dùng, vệ sinh, có đáng mua không."
 card: "Cốc có motor: rung, mút, làm ấm, rảnh tay. Đắt hơn cốc thường, nhưng đáng với người đã quen."
 cat: Cho chàng
 date: 2026-12-29

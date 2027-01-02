@@ -1,7 +1,7 @@
 ---
 slug: shibari-la-gi
 title: "Shibari, kinbaku là gì? Nghệ thuật trói Nhật Bản cho người mới bắt đầu"
-seo: "Shibari là gì, kinbaku là gì? Nghệ thuật trói dây Nhật Bản cho người mới"
+seo: "Shibari là gì, kinbaku là gì? Trói dây Nhật cho người mới"
 excerpt: "Shibari là gì, khác kinbaku ra sao, cần chuẩn bị gì và trói thế nào cho an toàn. Hướng dẫn cho cặp đôi mới tò mò về nghệ thuật trói Nhật Bản."
 card: "Nghệ thuật trói Nhật Bản: đẹp mắt, nhiều cảm xúc, nhưng phải biết an toàn trước."
 cat: BDSM

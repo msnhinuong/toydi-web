@@ -1,7 +1,7 @@
 ---
 slug: kich-thich-num-vu-va-kep-ti
 title: "Kích thích núm vú và kẹp ti: cách chơi an toàn cho người mới"
-seo: "Kích thích núm vú đúng cách và cách dùng kẹp ti an toàn cho người mới"
+seo: "Kích thích núm vú và cách dùng kẹp ti an toàn"
 excerpt: "Kích thích núm vú giúp tăng hưng phấn ở khoảng 82% nữ và 52% nam theo nghiên cứu. Cách chạm, cách dùng máy rung, kẹp ti cho người mới và thời gian đeo an toàn."
 card: "Vùng nhạy cảm hay bị bỏ quên: núm vú, cho cả nàng lẫn chàng."
 cat: Cơ thể

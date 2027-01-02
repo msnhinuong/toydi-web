@@ -1,7 +1,7 @@
 ---
 slug: sextoy-cho-nguoi-chua-quan-he
 title: "Sextoy cho người chưa quan hệ: chọn món dùng bên ngoài, an toàn"
-seo: "Sextoy cho người chưa quan hệ: món nào an toàn, có ảnh hưởng màng trinh?"
+seo: "Sextoy cho người chưa quan hệ: có ảnh hưởng màng trinh?"
 excerpt: "Chưa quan hệ có dùng sextoy được không, có ảnh hưởng màng trinh không? Gợi ý món dùng bên ngoài, nhỏ gọn, êm cho bạn nữ lần đầu khám phá cơ thể."
 card: "Chưa “yêu” lần nào vẫn có thể khám phá cơ thể mình: bắt đầu từ bên ngoài."
 cat: Cho nàng
@@ -68,3 +68,5 @@ Không chắc nên chọn gì? Đọc [cách chọn sextoy cho người mới](p
 ## Còn chuyện giấu đồ chơi?
 
 Ở chung với gia đình thì chọn món ngụy trang như son rung, cọ rung, và đọc thêm [cách cất giấu sextoy](post:cach-cat-giau-sextoy). Toydi đóng hộp carton trơn, vận đơn không ghi tên sản phẩm, xem [Toydi đóng gói kín thế nào](post:toydi-dong-goi-kin-the-nao).
+
+Khi đã sẵn sàng cho lần đầu, đọc [Lần đầu quan hệ cần lưu ý gì? Chuẩn bị, có đau, có chảy máu không và chăm sóc sau đó](post:lan-dau-quan-he).

@@ -1,7 +1,7 @@
 ---
 slug: vong-co-roi-cong-bdsm-cho-nguoi-moi
 title: "Vòng cổ, roi da, còng tay: đồ chơi BDSM cho người mới bắt đầu"
-seo: "Vòng cổ BDSM, roi da, còng tay: chọn và dùng an toàn cho người mới"
+seo: "Đồ BDSM cho người mới: roi da, còng tay, vòng cổ"
 excerpt: "Vòng cổ BDSM, roi da, còng tay dùng để làm gì, chọn món nào trước và dùng sao cho an toàn. Hướng dẫn mua đồ BDSM đầu tiên cho cặp đôi."
 card: "Ba món BDSM nhập môn: vòng cổ, roi, còng. Chọn sao, chơi sao?"
 cat: BDSM

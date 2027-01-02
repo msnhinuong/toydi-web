@@ -1,7 +1,7 @@
 ---
 slug: ky-nang-quan-he-bang-mieng-cho-chang
 title: "Quan hệ bằng miệng cho chàng: mẹo để cả hai đều thoải mái"
-seo: "Tips blowjob cho người mới: quan hệ bằng miệng cho chàng an toàn, dễ chịu"
+seo: "Tips blowjob: quan hệ bằng miệng cho chàng an toàn"
 excerpt: "Mẹo quan hệ bằng miệng cho chàng dành cho người mới: hỏi trước, vệ sinh, dùng tay phối hợp, tránh răng, xử lý phản xạ nôn và dùng bao cao su có hương."
 card: "Không cần “diễn” như phim: vài mẹo nhỏ để cả hai cùng dễ chịu."
 cat: Cặp đôi

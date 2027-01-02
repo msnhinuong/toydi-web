@@ -1,7 +1,7 @@
 ---
 slug: kich-thich-bang-tay-cho-nang
 title: "Kích thích bằng tay cho nàng: cách chạm đúng điểm C và điểm G"
-seo: "Cách kích thích bằng tay cho nàng (fingering) đúng cách, không đau"
+seo: "Kích thích bằng tay cho nàng (fingering) đúng cách"
 excerpt: "Hướng dẫn kích thích bằng tay cho nàng: chuẩn bị móng tay, dùng gel, chạm điểm C trước, tìm điểm G bằng động tác “lại đây”, đọc phản ứng và những lỗi hay gặp."
 card: "Đôi tay là “đồ chơi” đầu tiên: chạm đúng chỗ, đúng nhịp, đúng lúc."
 cat: Cho nàng
@@ -71,3 +71,5 @@ Một số nàng có thể squirt khi vùng điểm G được kích thích lâu
 ## Khi tay mỏi
 
 Kích thích lâu sẽ mỏi tay, và đó là lúc đồ chơi giúp sức. [Gậy rung Bullet](sp:gay-zung-bullet) nhỏ cho điểm C, [Gậy rung Magic Master](sp:magic-master) đầu cong cho điểm G. Đọc thêm [dùng máy rung khi quan hệ](post:dung-may-rung-khi-quan-he).
+
+Đừng bỏ quên vùng ngực: xem [Kích thích núm vú và kẹp ti: cách chơi an toàn cho người mới](post:kich-thich-num-vu-va-kep-ti).

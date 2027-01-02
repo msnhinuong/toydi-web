@@ -1,7 +1,7 @@
 ---
 slug: mua-sextoy-da-nang-ha-noi-tphcm
 title: "Mua sextoy ở Đà Nẵng, Hà Nội, TP.HCM: giao hỏa tốc trong ngày, hộp kín"
-seo: "Mua sextoy ở Đà Nẵng, Hà Nội, TP.HCM uy tín, giao hỏa tốc trong ngày"
+seo: "Mua sextoy ở Đà Nẵng, Hà Nội, TP.HCM uy tín, kín đáo"
 excerpt: "Mua sextoy ở Đà Nẵng, Hà Nội, TP.HCM sao cho kín đáo và nhanh? Toydi giao hỏa tốc trong ngày, hộp kín không tên sản phẩm, COD kiểm tra rồi trả."
 card: "Ở Đà Nẵng, Hà Nội, TP.HCM? Đặt hôm nay, nhận trong ngày, hộp kín."
 cat: Về Toydi

@@ -1,8 +1,8 @@
 ---
 slug: butt-plug-duoi-cao-duoi-tho
 title: "Butt plug đuôi cáo, đuôi thỏ: pet play là gì và cách chơi an toàn cho người mới"
-seo: "Butt plug đuôi cáo, đuôi thỏ là gì? Pet play cho người mới và cách dùng an toàn"
-excerpt: "Butt plug đuôi cáo, đuôi thỏ là nút hậu môn gắn đuôi lông để hóa trang, thường dùng trong pet play (nhập vai thú cưng). Bài viết giải thích pet play là gì, chọn đuôi nào, cách đeo và tháo an toàn."
+seo: "Butt plug đuôi cáo, đuôi thỏ: pet play cho người mới"
+excerpt: "Butt plug đuôi cáo, đuôi thỏ là nút hậu môn gắn đuôi lông, dùng trong pet play. Pet play là gì, chọn đuôi nào, cách đeo và tháo an toàn."
 card: "Một chiếc đuôi bông xinh xắn cho màn nhập vai. Đẹp là một chuyện, đeo an toàn mới là chính."
 cat: Cửa sau
 date: 2026-12-29

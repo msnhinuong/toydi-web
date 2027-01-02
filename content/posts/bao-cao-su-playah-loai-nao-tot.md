@@ -1,8 +1,8 @@
 ---
 slug: bao-cao-su-playah-loai-nao-tot
 title: "Bao cao su PlayAh loại nào tốt? So sánh 6 dòng PlayAh tại Toydi"
-seo: "Bao cao su PlayAh loại nào tốt: Her Feel, True Fit, Last Long, Extra Dots"
-excerpt: "So sánh 6 dòng bao cao su PlayAh: Super Invisible, Her Feel, Rainbow Gel mỏng 0,03 mm, True Fit size nhỏ, Last Long kéo dài và Extra Dots gai chấm. Chọn theo nhu cầu."
+seo: "Bao cao su PlayAh loại nào tốt? So sánh 6 dòng"
+excerpt: "So sánh 6 dòng bao cao su PlayAh: Super Invisible, Her Feel, Rainbow Gel, True Fit size nhỏ, Last Long kéo dài, Extra Dots gai. Chọn theo nhu cầu."
 card: "Siêu mỏng, size nhỏ, kéo dài hay có gai: chọn đúng dòng PlayAh."
 cat: Bao cao su
 date: 2026-12-20

@@ -1,7 +1,7 @@
 ---
 slug: trung-tenga-la-gi
 title: "Tenga là gì? Trứng Tenga dùng được mấy lần, các dòng Tenga và cách dùng"
-seo: "Tenga là gì? Trứng Tenga dùng được mấy lần, các dòng Tenga phổ biến"
+seo: "Tenga là gì? Trứng Tenga dùng được mấy lần?"
 excerpt: "Trứng Tenga là gì, dùng một lần hay nhiều lần, dùng với gel gì và vì sao hợp làm quà. Giải đáp nhanh cho chàng lần đầu thử trứng thủ dâm."
 card: "Quả trứng co giãn siêu tốt, nhỏ gọn, hợp lần đầu thử của chàng."
 cat: Cho chàng

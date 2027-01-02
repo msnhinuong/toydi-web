@@ -2,12 +2,12 @@
  {
   "slug": "lan-dau-quan-he",
   "title": "Lần đầu quan hệ cần lưu ý gì? Chuẩn bị, có đau, có chảy máu không và chăm sóc sau đó",
-  "seo": "Lần đầu quan hệ cần lưu ý gì? Có đau, có chảy máu không và cách chuẩn bị",
-  "excerpt": "Hướng dẫn lần đầu quan hệ cho người trưởng thành: khi nào là sẵn sàng, chuẩn bị bao cao su và gel, lần đầu có đau, có chảy máu không, sự thật về màng trinh, tư thế dễ và cần làm gì sau khi quan hệ.",
+  "seo": "Lần đầu quan hệ cần lưu ý gì? Có đau, chảy máu không",
+  "excerpt": "Lần đầu quan hệ: khi nào là sẵn sàng, chuẩn bị bao cao su và gel, có đau, có chảy máu không, sự thật về màng trinh, tư thế dễ và cần làm gì sau đó.",
   "card": "Không có chuẩn mực nào cho lần đầu. Chỉ cần sẵn sàng, an toàn, đi chậm và nói chuyện với nhau.",
   "cat": "Nhập môn",
   "date": "2026-12-30",
-  "modified": "2026-12-30",
+  "modified": "2027-01-02",
   "products": [
    "sagami-0-02",
    "playah-true-fit",
@@ -57,18 +57,18 @@
     "https://au.reachout.com/am-i-ready-for-sex"
    ]
   ],
-  "lede": "Hướng dẫn lần đầu quan hệ cho người trưởng thành: khi nào là sẵn sàng, chuẩn bị bao cao su và gel, lần đầu có đau, có chảy máu không, sự thật về màng trinh, tư thế dễ và cần làm gì sau khi quan hệ.",
+  "lede": "Lần đầu quan hệ: khi nào là sẵn sàng, chuẩn bị bao cao su và gel, có đau, có chảy máu không, sự thật về màng trinh, tư thế dễ và cần làm gì sau đó.",
   "visual": false
  },
  {
   "slug": "duong-vat-cong-tu-the-phu-hop",
   "title": "Dương vật cong lên, cong xuống: tư thế quan hệ phù hợp cho từng dáng",
-  "seo": "Dương vật cong lên, cong xuống: tư thế nào phù hợp? Hướng dẫn cho cặp đôi",
-  "excerpt": "Ciu cong lên hay cong xuống đều rất phổ biến và có thể là lợi thế nếu chọn đúng tư thế. Bài viết gợi ý tư thế phù hợp cho dương vật cong lên, cong xuống, mẹo chỉnh góc và khi nào độ cong là dấu hiệu cần đi khám.",
+  "seo": "Dương vật cong lên, cong xuống: tư thế nào hợp?",
+  "excerpt": "Ciu cong lên hay cong xuống đều phổ biến và có thể là lợi thế. Tư thế phù hợp cho từng kiểu cong, mẹo chỉnh góc và khi nào cần đi khám.",
   "card": "Cong lên hay cong xuống không phải khuyết điểm. Chọn đúng tư thế, độ cong còn giúp chạm điểm G dễ hơn.",
   "cat": "Cặp đôi",
   "date": "2026-12-30",
-  "modified": "2026-12-30",
+  "modified": "2027-01-02",
   "products": [
    "gel-vanessa",
    "nhan-ciu",
@@ -114,68 +114,18 @@
     "https://medlineplus.gov/ency/article/001278.htm"
    ]
   ],
-  "lede": "Ciu cong lên hay cong xuống đều rất phổ biến và có thể là lợi thế nếu chọn đúng tư thế. Bài viết gợi ý tư thế phù hợp cho dương vật cong lên, cong xuống, mẹo chỉnh góc và khi nào độ cong là dấu hiệu cần đi khám.",
-  "visual": false
- },
- {
-  "slug": "coc-thu-dam-tu-dong-co-rung",
-  "title": "Cốc thủ dâm tự động, cốc rung: khác gì cốc thường, có đáng mua không?",
-  "seo": "Cốc thủ dâm tự động, cốc rung là gì? So sánh với cốc thường và cách chọn",
-  "excerpt": "Cốc thủ dâm tự động có motor rung, mút, liếm hoặc làm ấm, giúp chàng rảnh tay. Bài viết so sánh cốc rung với cốc thường, các tính năng nên có, cách dùng, vệ sinh và có đáng mua không.",
-  "card": "Cốc có motor: rung, mút, làm ấm, rảnh tay. Đắt hơn cốc thường, nhưng đáng với người đã quen.",
-  "cat": "Cho chàng",
-  "date": "2026-12-29",
-  "modified": "2026-12-29",
-  "products": [
-   "coc-otouch",
-   "coc-god-of-war",
-   "coc-mlzee",
-   "coc-grenade"
-  ],
-  "faq": [
-   [
-    "Cốc thủ dâm tự động là gì?",
-    "Là cốc thủ dâm có vỏ cứng chứa motor và pin, tạo rung, mút, liếm, thụt hoặc làm ấm. Chàng chỉ cần giữ cốc hoặc đặt cố định, không cần dùng tay đưa lên xuống như cốc thường."
-   ],
-   [
-    "Cốc rung có tốt hơn cốc thường không?",
-    "Cốc rung cho cảm giác mạnh và đa dạng hơn, rảnh tay hơn, nhưng đắt hơn, nặng hơn, ồn hơn và vệ sinh lâu hơn. Người mới nên thử cốc thường hoặc trứng Tenga trước."
-   ],
-   [
-    "Cốc thủ dâm tự động có rửa nước được không?",
-    "Phần lõi TPE thường tháo ra rửa được. Phần thân có motor thì chỉ rửa nếu nhà sản xuất ghi chống nước, nếu không chỉ lau bằng khăn ẩm."
-   ],
-   [
-    "Dùng cốc rung có hại không?",
-    "Không, nếu dùng với gel gốc nước, không để quá chặt, nghỉ khi thấy tê hay đau và vệ sinh sạch sau mỗi lần dùng."
-   ]
-  ],
-  "sources": [
-   [
-    "Scarleteen: How to play with toys: strokers",
-    "https://www.scarleteen.com/read/sex-sexuality/how-play-toys-strokers"
-   ],
-   [
-    "Go Ask Alice! (Columbia University): How can I safely use male sex toys?",
-    "https://goaskalice.columbia.edu/answered-questions/how-can-i-safely-use-male-sex-toys"
-   ],
-   [
-    "VICE: How to clean male sex toys",
-    "https://vice.com/en/article/how-to-clean-male-sex-toys"
-   ]
-  ],
-  "lede": "Cốc thủ dâm tự động có motor rung, mút, liếm hoặc làm ấm, giúp chàng rảnh tay. Bài viết so sánh cốc rung với cốc thường, các tính năng nên có, cách dùng, vệ sinh và có đáng mua không.",
+  "lede": "Ciu cong lên hay cong xuống đều phổ biến và có thể là lợi thế. Tư thế phù hợp cho từng kiểu cong, mẹo chỉnh góc và khi nào cần đi khám.",
   "visual": false
  },
  {
   "slug": "vong-co-bdsm-collar",
   "title": "Vòng cổ BDSM (collar) là gì? Ý nghĩa, các loại và cách đeo an toàn",
-  "seo": "Vòng cổ BDSM là gì? Ý nghĩa của collar, các loại và cách đeo an toàn",
-  "excerpt": "Vòng cổ BDSM (collar) là phụ kiện đeo cổ tượng trưng cho sự trao quyền giữa dom và sub. Bài viết giải thích ý nghĩa vòng cổ trong BDSM, các loại vòng cổ, cách chọn size và nguyên tắc đeo an toàn.",
+  "seo": "Vòng cổ BDSM (collar) là gì? Ý nghĩa và cách đeo an toàn",
+  "excerpt": "Vòng cổ BDSM (collar) tượng trưng cho sự trao quyền giữa dom và sub. Ý nghĩa, các loại vòng cổ, cách chọn size và nguyên tắc đeo an toàn.",
   "card": "Không chỉ là phụ kiện: vòng cổ là biểu tượng của sự tin tưởng giữa hai người. Đeo đúng để an toàn.",
   "cat": "BDSM",
   "date": "2026-12-29",
-  "modified": "2026-12-29",
+  "modified": "2027-01-02",
   "products": [
    "set-vong-co-va-tay",
    "set-bdsm-10-mon",
@@ -214,18 +164,166 @@
     "https://sexinfoonline.com/?p=1023"
    ]
   ],
-  "lede": "Vòng cổ BDSM (collar) là phụ kiện đeo cổ tượng trưng cho sự trao quyền giữa dom và sub. Bài viết giải thích ý nghĩa vòng cổ trong BDSM, các loại vòng cổ, cách chọn size và nguyên tắc đeo an toàn.",
+  "lede": "Vòng cổ BDSM (collar) tượng trưng cho sự trao quyền giữa dom và sub. Ý nghĩa, các loại vòng cổ, cách chọn size và nguyên tắc đeo an toàn.",
+  "visual": false
+ },
+ {
+  "slug": "may-dildo-la-gi",
+  "title": "Máy dildo (dương vật giả tự thụt) là gì? Có nên mua, dùng thế nào cho an toàn",
+  "seo": "Máy dildo là gì? Dương vật giả tự thụt có nên mua?",
+  "excerpt": "Máy dildo là dương vật giả có motor tự thụt, nhiều loại còn rung và làm ấm. Khác dildo thường, máy rung thụt ra sao, cách chọn size, dùng và vệ sinh.",
+  "card": "Dương vật giả tự chuyển động: rảnh tay, cảm giác gần thật. Cần biết chọn size và dùng đúng.",
+  "cat": "Cho nàng",
+  "date": "2026-12-29",
+  "modified": "2027-01-02",
+  "products": [
+   "dildo-rung-thut-remote",
+   "dildo-trong-suot",
+   "gel-vanessa"
+  ],
+  "faq": [
+   [
+    "Máy dildo là gì?",
+    "Máy dildo là dương vật giả có gắn motor để tự thụt ra vào. Loại cỡ nhỏ cầm tay hoặc gắn đế hút, loại lớn là cả cỗ máy có giá đỡ (sex machine). Nhiều mẫu còn rung và làm ấm."
+   ],
+   [
+    "Máy dildo có an toàn không?",
+    "An toàn nếu chọn chất liệu silicone y tế, bắt đầu ở tốc độ chậm nhất, dùng nhiều gel và dừng ngay khi đau. Không dùng dildo không có đế loe cho đường hậu môn."
+   ],
+   [
+    "Người mới nên chọn size máy dildo nào?",
+    "Người mới nên chọn phần đưa vào dài khoảng 12 đến 16 cm, đường kính dưới 3,5 cm, có điều khiển tốc độ. Size quá lớn hoặc máy quá mạnh dễ gây đau và mất hứng."
+   ],
+   [
+    "Máy dildo khác máy rung thụt thế nào?",
+    "Hai tên gọi khá giống nhau. Máy rung thụt thường là máy rung có đầu thụt nhẹ, dáng thanh. Máy dildo mô phỏng hình dương vật thật hơn, có đế hút để gắn tường hoặc sàn, chơi rảnh tay."
+   ]
+  ],
+  "sources": [
+   [
+    "Healthline: How to use a dildo",
+    "https://www.healthline.com/health/healthy-sex/how-to-use-a-dildo"
+   ],
+   [
+    "Bustle: How to use a dildo for the first time",
+    "https://www.bustle.com/wellness/how-use-dildo-first-time-sex-educator"
+   ],
+   [
+    "Men's Health UK: Sex machine safety tips",
+    "https://www.menshealth.co.uk/uk/sex/safe-sex/g42365540/best-sex-machines/"
+   ]
+  ],
+  "lede": "Máy dildo là dương vật giả có motor tự thụt, nhiều loại còn rung và làm ấm. Khác dildo thường, máy rung thụt ra sao, cách chọn size, dùng và vệ sinh.",
+  "visual": false
+ },
+ {
+  "slug": "coc-thu-dam-tu-dong-co-rung",
+  "title": "Cốc thủ dâm tự động, cốc rung: khác gì cốc thường, có đáng mua không?",
+  "seo": "Cốc thủ dâm tự động là gì? So sánh với cốc thường",
+  "excerpt": "Cốc thủ dâm tự động có rung, mút hoặc làm ấm, giúp chàng rảnh tay. So sánh với cốc thường, tính năng nên có, cách dùng, vệ sinh, có đáng mua không.",
+  "card": "Cốc có motor: rung, mút, làm ấm, rảnh tay. Đắt hơn cốc thường, nhưng đáng với người đã quen.",
+  "cat": "Cho chàng",
+  "date": "2026-12-29",
+  "modified": "2027-01-02",
+  "products": [
+   "coc-otouch",
+   "coc-god-of-war",
+   "coc-mlzee",
+   "coc-grenade"
+  ],
+  "faq": [
+   [
+    "Cốc thủ dâm tự động là gì?",
+    "Là cốc thủ dâm có vỏ cứng chứa motor và pin, tạo rung, mút, liếm, thụt hoặc làm ấm. Chàng chỉ cần giữ cốc hoặc đặt cố định, không cần dùng tay đưa lên xuống như cốc thường."
+   ],
+   [
+    "Cốc rung có tốt hơn cốc thường không?",
+    "Cốc rung cho cảm giác mạnh và đa dạng hơn, rảnh tay hơn, nhưng đắt hơn, nặng hơn, ồn hơn và vệ sinh lâu hơn. Người mới nên thử cốc thường hoặc trứng Tenga trước."
+   ],
+   [
+    "Cốc thủ dâm tự động có rửa nước được không?",
+    "Phần lõi TPE thường tháo ra rửa được. Phần thân có motor thì chỉ rửa nếu nhà sản xuất ghi chống nước, nếu không chỉ lau bằng khăn ẩm."
+   ],
+   [
+    "Dùng cốc rung có hại không?",
+    "Không, nếu dùng với gel gốc nước, không để quá chặt, nghỉ khi thấy tê hay đau và vệ sinh sạch sau mỗi lần dùng."
+   ]
+  ],
+  "sources": [
+   [
+    "Scarleteen: How to play with toys: strokers",
+    "https://www.scarleteen.com/read/sex-sexuality/how-play-toys-strokers"
+   ],
+   [
+    "Go Ask Alice! (Columbia University): How can I safely use male sex toys?",
+    "https://goaskalice.columbia.edu/answered-questions/how-can-i-safely-use-male-sex-toys"
+   ],
+   [
+    "VICE: How to clean male sex toys",
+    "https://vice.com/en/article/how-to-clean-male-sex-toys"
+   ]
+  ],
+  "lede": "Cốc thủ dâm tự động có rung, mút hoặc làm ấm, giúp chàng rảnh tay. So sánh với cốc thường, tính năng nên có, cách dùng, vệ sinh, có đáng mua không.",
+  "visual": false
+ },
+ {
+  "slug": "chay-rung-la-gi",
+  "title": "Chày rung (wand massage) là gì? Chày rung mini có mạnh không, dùng thế nào",
+  "seo": "Chày rung là gì? Chày rung mini có mạnh không?",
+  "excerpt": "Chày rung (wand, AV massage) là máy rung đầu tròn, rung sâu và mạnh nhất. Bản to và bản mini khác nhau ra sao, cách dùng an toàn cho người mới.",
+  "card": "Đầu tròn, rung sâu, mạnh nhất trong họ máy rung. Bản mini nhỏ gọn mà vẫn đủ lực.",
+  "cat": "Cho nàng",
+  "date": "2026-12-29",
+  "modified": "2027-01-02",
+  "products": [
+   "ice-cream-mini",
+   "chay-zung-love-magic",
+   "gel-vanessa"
+  ],
+  "faq": [
+   [
+    "Chày rung là gì?",
+    "Chày rung (wand, AV massager) là máy rung có thân dài để cầm và một đầu tròn to bằng silicone. Đầu tròn rung sâu, lan rộng, chủ yếu dùng bên ngoài để kích thích điểm C hoặc massage cơ thể."
+   ],
+   [
+    "Chày rung mini có mạnh không?",
+    "Chày rung mini yếu hơn bản cỡ lớn một chút nhưng vẫn mạnh hơn trứng rung hay bút rung, vì đầu tròn truyền rung rộng và sâu. Nhiều người mới thấy bản mini đã đủ, thậm chí phải bắt đầu ở nấc thấp nhất."
+   ],
+   [
+    "Chày rung có đưa vào trong được không?",
+    "Không nên. Chày rung được thiết kế để dùng bên ngoài: điểm C, môi lớn, đầu ti, vùng tầng sinh môn hoặc massage lưng vai. Muốn kích thích bên trong thì chọn máy rung có thân thuôn dài hoặc máy rung tai thỏ."
+   ],
+   [
+    "Dùng chày rung nhiều có bị chai, mất cảm giác không?",
+    "Không có bằng chứng chày rung làm hỏng dây thần kinh. Một số người thấy hơi tê ngay sau khi dùng nấc mạnh lâu, cảm giác này hết sau vài giờ. Muốn tránh thì đổi nấc nhẹ, đổi vị trí, nghỉ giữa chừng."
+   ]
+  ],
+  "sources": [
+   [
+    "Scarleteen: How to play with toys: wand vibrators",
+    "https://www.scarleteen.com/read/culture/how-play-toys-wand-vibrators"
+   ],
+   [
+    "Healthline: How to use a vibrator",
+    "https://www.healthline.com/health/healthy-sex/how-to-use-a-vibrator"
+   ],
+   [
+    "Bustle: Your guide to wand massagers",
+    "https://www.bustle.com/wellness/how-to-use-wand-massager-sex-experts"
+   ]
+  ],
+  "lede": "Chày rung (wand, AV massage) là máy rung đầu tròn, rung sâu và mạnh nhất. Bản to và bản mini khác nhau ra sao, cách dùng an toàn cho người mới.",
   "visual": false
  },
  {
   "slug": "butt-plug-duoi-cao-duoi-tho",
   "title": "Butt plug đuôi cáo, đuôi thỏ: pet play là gì và cách chơi an toàn cho người mới",
-  "seo": "Butt plug đuôi cáo, đuôi thỏ là gì? Pet play cho người mới và cách dùng an toàn",
-  "excerpt": "Butt plug đuôi cáo, đuôi thỏ là nút hậu môn gắn đuôi lông để hóa trang, thường dùng trong pet play (nhập vai thú cưng). Bài viết giải thích pet play là gì, chọn đuôi nào, cách đeo và tháo an toàn.",
+  "seo": "Butt plug đuôi cáo, đuôi thỏ: pet play cho người mới",
+  "excerpt": "Butt plug đuôi cáo, đuôi thỏ là nút hậu môn gắn đuôi lông, dùng trong pet play. Pet play là gì, chọn đuôi nào, cách đeo và tháo an toàn.",
   "card": "Một chiếc đuôi bông xinh xắn cho màn nhập vai. Đẹp là một chuyện, đeo an toàn mới là chính.",
   "cat": "Cửa sau",
   "date": "2026-12-29",
-  "modified": "2026-12-29",
+  "modified": "2027-01-02",
   "products": [
    "buttplug-duoi-cao",
    "buttplug-duoi-tho",
@@ -264,116 +362,18 @@
     "https://www.scarleteen.com/read/sex-sexuality/how-play-toys-butt-plugs"
    ]
   ],
-  "lede": "Butt plug đuôi cáo, đuôi thỏ là nút hậu môn gắn đuôi lông để hóa trang, thường dùng trong pet play (nhập vai thú cưng). Bài viết giải thích pet play là gì, chọn đuôi nào, cách đeo và tháo an toàn.",
-  "visual": false
- },
- {
-  "slug": "may-dildo-la-gi",
-  "title": "Máy dildo (dương vật giả tự thụt) là gì? Có nên mua, dùng thế nào cho an toàn",
-  "seo": "Máy dildo là gì? Dương vật giả tự thụt có nên mua và cách dùng an toàn",
-  "excerpt": "Máy dildo là dương vật giả có motor tự thụt ra vào, nhiều loại còn rung và làm ấm. Bài viết giải thích máy dildo là gì, khác dildo thường và máy rung thụt ra sao, chọn size, cách dùng và vệ sinh an toàn.",
-  "card": "Dương vật giả tự chuyển động: rảnh tay, cảm giác gần thật. Cần biết chọn size và dùng đúng.",
-  "cat": "Cho nàng",
-  "date": "2026-12-29",
-  "modified": "2026-12-29",
-  "products": [
-   "dildo-rung-thut-remote",
-   "dildo-trong-suot",
-   "gel-vanessa"
-  ],
-  "faq": [
-   [
-    "Máy dildo là gì?",
-    "Máy dildo là dương vật giả có gắn motor để tự thụt ra vào. Loại cỡ nhỏ cầm tay hoặc gắn đế hút, loại lớn là cả cỗ máy có giá đỡ (sex machine). Nhiều mẫu còn rung và làm ấm."
-   ],
-   [
-    "Máy dildo có an toàn không?",
-    "An toàn nếu chọn chất liệu silicone y tế, bắt đầu ở tốc độ chậm nhất, dùng nhiều gel và dừng ngay khi đau. Không dùng dildo không có đế loe cho đường hậu môn."
-   ],
-   [
-    "Người mới nên chọn size máy dildo nào?",
-    "Người mới nên chọn phần đưa vào dài khoảng 12 đến 16 cm, đường kính dưới 3,5 cm, có điều khiển tốc độ. Size quá lớn hoặc máy quá mạnh dễ gây đau và mất hứng."
-   ],
-   [
-    "Máy dildo khác máy rung thụt thế nào?",
-    "Hai tên gọi khá giống nhau. Máy rung thụt thường là máy rung có đầu thụt nhẹ, dáng thanh. Máy dildo mô phỏng hình dương vật thật hơn, có đế hút để gắn tường hoặc sàn, chơi rảnh tay."
-   ]
-  ],
-  "sources": [
-   [
-    "Healthline: How to use a dildo",
-    "https://www.healthline.com/health/healthy-sex/how-to-use-a-dildo"
-   ],
-   [
-    "Bustle: How to use a dildo for the first time",
-    "https://www.bustle.com/wellness/how-use-dildo-first-time-sex-educator"
-   ],
-   [
-    "Men's Health UK: Sex machine safety tips",
-    "https://www.menshealth.co.uk/uk/sex/safe-sex/g42365540/best-sex-machines/"
-   ]
-  ],
-  "lede": "Máy dildo là dương vật giả có motor tự thụt ra vào, nhiều loại còn rung và làm ấm. Bài viết giải thích máy dildo là gì, khác dildo thường và máy rung thụt ra sao, chọn size, cách dùng và vệ sinh an toàn.",
-  "visual": false
- },
- {
-  "slug": "chay-rung-la-gi",
-  "title": "Chày rung (wand massage) là gì? Chày rung mini có mạnh không, dùng thế nào",
-  "seo": "Chày rung là gì? Chày rung mini có mạnh không và cách dùng cho người mới",
-  "excerpt": "Chày rung (wand, AV massage) là máy rung đầu tròn to, rung sâu và mạnh nhất trong các loại máy rung. Bài viết giải thích chày rung là gì, bản to và bản mini khác nhau thế nào, cách dùng an toàn cho người mới.",
-  "card": "Đầu tròn, rung sâu, mạnh nhất trong họ máy rung. Bản mini nhỏ gọn mà vẫn đủ lực.",
-  "cat": "Cho nàng",
-  "date": "2026-12-29",
-  "modified": "2026-12-29",
-  "products": [
-   "ice-cream-mini",
-   "chay-zung-love-magic",
-   "gel-vanessa"
-  ],
-  "faq": [
-   [
-    "Chày rung là gì?",
-    "Chày rung (wand, AV massager) là máy rung có thân dài để cầm và một đầu tròn to bằng silicone. Đầu tròn rung sâu, lan rộng, chủ yếu dùng bên ngoài để kích thích điểm C hoặc massage cơ thể."
-   ],
-   [
-    "Chày rung mini có mạnh không?",
-    "Chày rung mini yếu hơn bản cỡ lớn một chút nhưng vẫn mạnh hơn trứng rung hay bút rung, vì đầu tròn truyền rung rộng và sâu. Nhiều người mới thấy bản mini đã đủ, thậm chí phải bắt đầu ở nấc thấp nhất."
-   ],
-   [
-    "Chày rung có đưa vào trong được không?",
-    "Không nên. Chày rung được thiết kế để dùng bên ngoài: điểm C, môi lớn, đầu ti, vùng tầng sinh môn hoặc massage lưng vai. Muốn kích thích bên trong thì chọn máy rung có thân thuôn dài hoặc máy rung tai thỏ."
-   ],
-   [
-    "Dùng chày rung nhiều có bị chai, mất cảm giác không?",
-    "Không có bằng chứng chày rung làm hỏng dây thần kinh. Một số người thấy hơi tê ngay sau khi dùng nấc mạnh lâu, cảm giác này hết sau vài giờ. Muốn tránh thì đổi nấc nhẹ, đổi vị trí, nghỉ giữa chừng."
-   ]
-  ],
-  "sources": [
-   [
-    "Scarleteen: How to play with toys: wand vibrators",
-    "https://www.scarleteen.com/read/culture/how-play-toys-wand-vibrators"
-   ],
-   [
-    "Healthline: How to use a vibrator",
-    "https://www.healthline.com/health/healthy-sex/how-to-use-a-vibrator"
-   ],
-   [
-    "Bustle: Your guide to wand massagers",
-    "https://www.bustle.com/wellness/how-to-use-wand-massager-sex-experts"
-   ]
-  ],
-  "lede": "Chày rung (wand, AV massage) là máy rung đầu tròn to, rung sâu và mạnh nhất trong các loại máy rung. Bài viết giải thích chày rung là gì, bản to và bản mini khác nhau thế nào, cách dùng an toàn cho người mới.",
+  "lede": "Butt plug đuôi cáo, đuôi thỏ là nút hậu môn gắn đuôi lông, dùng trong pet play. Pet play là gì, chọn đuôi nào, cách đeo và tháo an toàn.",
   "visual": false
  },
  {
   "slug": "rimming-la-gi",
   "title": "Rimming (rimjob) là gì? Hướng dẫn cho người mới: vệ sinh, an toàn và cách làm",
-  "seo": "Rimming (rimjob) là gì? Cách vệ sinh, an toàn và mẹo cho người mới",
-  "excerpt": "Rimming hay rimjob là kích thích vùng hậu môn bằng miệng. Bài viết giải thích vì sao nhiều người thích, rủi ro lây bệnh, cách vệ sinh, dùng tấm chắn miệng và mẹo cho người mới.",
+  "seo": "Rimming (rimjob) là gì? Vệ sinh và an toàn cho người mới",
+  "excerpt": "Rimming (rimjob) là kích thích vùng hậu môn bằng miệng. Vì sao nhiều người thích, rủi ro lây bệnh, cách vệ sinh, tấm chắn miệng và mẹo cho người mới.",
   "card": "Vùng “cửa sau” có rất nhiều đầu dây thần kinh. Muốn thử rimming thì vệ sinh và an toàn phải đi trước.",
   "cat": "Cửa sau",
   "date": "2026-12-21",
-  "modified": "2026-12-21",
+  "modified": "2027-01-02",
   "products": [
    "ong-thut-ve-sinh",
    "gel-vanessa",
@@ -412,66 +412,64 @@
     "https://www.cdc.gov/sti/about/about-sti-risk-and-oral-sex.html"
    ]
   ],
-  "lede": "Rimming hay rimjob là kích thích vùng hậu môn bằng miệng. Bài viết giải thích vì sao nhiều người thích, rủi ro lây bệnh, cách vệ sinh, dùng tấm chắn miệng và mẹo cho người mới.",
+  "lede": "Rimming (rimjob) là kích thích vùng hậu môn bằng miệng. Vì sao nhiều người thích, rủi ro lây bệnh, cách vệ sinh, tấm chắn miệng và mẹo cho người mới.",
   "visual": false
  },
  {
-  "slug": "qua-valentine-cho-nguoi-yeu",
-  "title": "Quà Valentine 14/2 cho người yêu: 12 món 18+ riêng tư cho nàng và chàng",
-  "seo": "Quà Valentine cho người yêu 2027: quà 18+ cho bạn gái, bạn trai, cặp đôi",
-  "excerpt": "Gợi ý quà Valentine 14/2 riêng tư cho người yêu: quà cho nàng, cho chàng, cho cả hai và cặp yêu xa, chia theo ngân sách. Hộp kín, giao hỏa tốc, kèm lời khuyên tặng sao cho khéo.",
-  "card": "Hoa và socola thì ai cũng tặng. Năm nay thử một món chỉ hai người biết.",
-  "cat": "Quà tặng",
+  "slug": "trung-luoi-rung-galaku-review",
+  "title": "Review trứng và lưỡi rung Galaku: 2 trong 1 cho điểm C và điểm G",
+  "seo": "Review Galaku: trứng và lưỡi rung 2 trong 1",
+  "excerpt": "Review trứng và lưỡi rung Galaku tại Toydi: lưỡi rung cho điểm C, trứng rung cho điểm G, 5 chế độ, cách dùng một mình hoặc cùng người ấy, ưu nhược điểm và vệ sinh.",
+  "card": "Một bộ, hai cảm giác: lưỡi cho điểm C, trứng cho điểm G.",
+  "cat": "Cho nàng",
   "date": "2026-12-20",
-  "modified": "2026-12-30",
+  "modified": "2027-01-02",
   "products": [
-   "thien-nga-swan",
-   "quan-lot-zung-mini",
-   "gay-zung-tai-tho",
-   "coc-trail",
-   "nhan-ciu",
-   "set-vong-doi"
+   "trung-luoi-rung-galaku",
+   "gel-vanessa",
+   "trung-zung-lilo-dieu-khien",
+   "little-fish"
   ],
   "faq": [
    [
-    "Tặng quà 18+ dịp Valentine có kỳ không?",
-    "Không, nếu hai bạn đã thân mật và người ấy cởi mở. Chọn món nhẹ nhàng, dễ thương cho lần đầu và tặng riêng tư, đừng mở trước mặt người khác."
+    "Galaku có mấy chế độ rung?",
+    "Bộ trứng và lưỡi rung Galaku tại Toydi có 5 chế độ rung."
    ],
    [
-    "Nên đặt quà Valentine trước bao lâu?",
-    "Đặt trước khoảng một tuần để kịp giao toàn quốc. Ở Hà Nội, TP.HCM và Đà Nẵng có thể giao hỏa tốc trong ngày."
+    "Trong hộp Galaku có gì?",
+    "1 trứng rung, 1 lưỡi rung, 1 bộ nguồn sạc kiêm điều khiển."
    ],
    [
-    "Hộp quà có ghi tên sản phẩm không?",
-    "Không. Toydi đóng hộp carton trơn, vận đơn ghi tên chung chung, không có tên sản phẩm."
+    "Galaku có hợp người mới không?",
+    "Hợp. Ít chế độ nên dễ làm quen, và bạn có thể chỉ dùng lưỡi rung bên ngoài trước khi thử trứng bên trong."
    ],
    [
-    "Quà nào hợp cho cặp yêu xa?",
-    "Món điều khiển qua app như máy rung Swan: người ở xa vẫn điều khiển được qua mạng."
+    "Giá Galaku tại Toydi bao nhiêu?",
+    "335.000đ. Mua kèm gel Vanessa & Co được giảm 5% tự động."
    ]
   ],
   "sources": [
    [
-    "Herbenick và cộng sự, J Sex Med 2009 (Kinsey Institute PDF)",
-    "https://kinseyinstitute.org/pdf/Herbenick%20et%20al%20JSM%202009%20Women%20Vibe%20Final%20in%20Print.pdf"
+    "Herbenick và cộng sự (2017), Journal of Sex & Marital Therapy (EurekAlert)",
+    "https://www.eurekalert.org/news-releases/840893"
    ],
    [
-    "ScienceDaily: Indiana University vibrator studies (2009)",
-    "https://www.sciencedaily.com/releases/2009/06/090629100643.htm"
+    "SMSNA: How can one use sex toys safely?",
+    "https://www.smsna.org/patients/did-you-know/how-can-one-use-sex-toys-safely"
    ]
   ],
-  "lede": "Gợi ý quà Valentine 14/2 riêng tư cho người yêu: quà cho nàng, cho chàng, cho cả hai và cặp yêu xa, chia theo ngân sách. Hộp kín, giao hỏa tốc, kèm lời khuyên tặng sao cho khéo.",
+  "lede": "Review trứng và lưỡi rung Galaku tại Toydi: lưỡi rung cho điểm C, trứng rung cho điểm G, 5 chế độ, cách dùng một mình hoặc cùng người ấy, ưu nhược điểm và vệ sinh.",
   "visual": false
  },
  {
   "slug": "sextoy-cho-phu-nu-man-kinh-sau-sinh",
   "title": "Sextoy cho phụ nữ sau sinh và tuổi mãn kinh: chọn món êm, dùng thế nào",
-  "seo": "Sextoy cho phụ nữ sau sinh, tuổi mãn kinh: khô rát, đau khi quan hệ và cách chọn",
+  "seo": "Sextoy cho phụ nữ sau sinh, mãn kinh: khô rát, đau",
   "excerpt": "Sau sinh và tuổi mãn kinh, nhiều chị em bị khô, rát, giảm ham muốn. Bao lâu sau sinh nên quan hệ lại, gel nào hợp, sextoy nào êm và khi nào cần đi khám.",
   "card": "Khô, rát, khó lên đỉnh sau sinh hay khi mãn kinh: không phải hết thời, chỉ cần đổi cách.",
   "cat": "Sức khỏe",
   "date": "2026-12-20",
-  "modified": "2026-12-20",
+  "modified": "2027-01-02",
   "products": [
    "gel-vanessa",
    "wettrust",
@@ -515,108 +513,62 @@
   "visual": false
  },
  {
-  "slug": "trung-luoi-rung-galaku-review",
-  "title": "Review trứng và lưỡi rung Galaku: 2 trong 1 cho điểm C và điểm G",
-  "seo": "Review Galaku: trứng và lưỡi rung 2 trong 1, cách dùng, ai nên mua",
-  "excerpt": "Review trứng và lưỡi rung Galaku tại Toydi: lưỡi rung cho điểm C, trứng rung cho điểm G, 5 chế độ, cách dùng một mình hoặc cùng người ấy, ưu nhược điểm và vệ sinh.",
-  "card": "Một bộ, hai cảm giác: lưỡi cho điểm C, trứng cho điểm G.",
-  "cat": "Cho nàng",
+  "slug": "qua-valentine-cho-nguoi-yeu",
+  "title": "Quà Valentine 14/2 cho người yêu: 12 món 18+ riêng tư cho nàng và chàng",
+  "seo": "Quà Valentine cho người yêu 2027: 12 món quà 18+",
+  "excerpt": "Gợi ý quà Valentine 14/2 riêng tư cho người yêu: quà cho nàng, cho chàng, cho cặp yêu xa, chia theo ngân sách. Hộp kín, kèm mẹo tặng sao cho khéo.",
+  "card": "Hoa và socola thì ai cũng tặng. Năm nay thử một món chỉ hai người biết.",
+  "cat": "Quà tặng",
   "date": "2026-12-20",
-  "modified": "2026-12-20",
+  "modified": "2027-01-02",
   "products": [
-   "trung-luoi-rung-galaku",
-   "gel-vanessa",
-   "trung-zung-lilo-dieu-khien",
-   "little-fish"
+   "thien-nga-swan",
+   "quan-lot-zung-mini",
+   "gay-zung-tai-tho",
+   "coc-trail",
+   "nhan-ciu",
+   "set-vong-doi"
   ],
   "faq": [
    [
-    "Galaku có mấy chế độ rung?",
-    "Bộ trứng và lưỡi rung Galaku tại Toydi có 5 chế độ rung."
+    "Tặng quà 18+ dịp Valentine có kỳ không?",
+    "Không, nếu hai bạn đã thân mật và người ấy cởi mở. Chọn món nhẹ nhàng, dễ thương cho lần đầu và tặng riêng tư, đừng mở trước mặt người khác."
    ],
    [
-    "Trong hộp Galaku có gì?",
-    "1 trứng rung, 1 lưỡi rung, 1 bộ nguồn sạc kiêm điều khiển."
+    "Nên đặt quà Valentine trước bao lâu?",
+    "Đặt trước khoảng một tuần để kịp giao toàn quốc. Ở Hà Nội, TP.HCM và Đà Nẵng có thể giao hỏa tốc trong ngày."
    ],
    [
-    "Galaku có hợp người mới không?",
-    "Hợp. Ít chế độ nên dễ làm quen, và bạn có thể chỉ dùng lưỡi rung bên ngoài trước khi thử trứng bên trong."
+    "Hộp quà có ghi tên sản phẩm không?",
+    "Không. Toydi đóng hộp carton trơn, vận đơn ghi tên chung chung, không có tên sản phẩm."
    ],
    [
-    "Giá Galaku tại Toydi bao nhiêu?",
-    "335.000đ. Mua kèm gel Vanessa & Co được giảm 5% tự động."
+    "Quà nào hợp cho cặp yêu xa?",
+    "Món điều khiển qua app như máy rung Swan: người ở xa vẫn điều khiển được qua mạng."
    ]
   ],
   "sources": [
    [
-    "Herbenick và cộng sự (2017), Journal of Sex & Marital Therapy (EurekAlert)",
-    "https://www.eurekalert.org/news-releases/840893"
+    "Herbenick và cộng sự, J Sex Med 2009 (Kinsey Institute PDF)",
+    "https://kinseyinstitute.org/pdf/Herbenick%20et%20al%20JSM%202009%20Women%20Vibe%20Final%20in%20Print.pdf"
    ],
    [
-    "SMSNA: How can one use sex toys safely?",
-    "https://www.smsna.org/patients/did-you-know/how-can-one-use-sex-toys-safely"
+    "ScienceDaily: Indiana University vibrator studies (2009)",
+    "https://www.sciencedaily.com/releases/2009/06/090629100643.htm"
    ]
   ],
-  "lede": "Review trứng và lưỡi rung Galaku tại Toydi: lưỡi rung cho điểm C, trứng rung cho điểm G, 5 chế độ, cách dùng một mình hoặc cùng người ấy, ưu nhược điểm và vệ sinh.",
-  "visual": false
- },
- {
-  "slug": "bao-cao-su-playah-loai-nao-tot",
-  "title": "Bao cao su PlayAh loại nào tốt? So sánh 6 dòng PlayAh tại Toydi",
-  "seo": "Bao cao su PlayAh loại nào tốt: Her Feel, True Fit, Last Long, Extra Dots",
-  "excerpt": "So sánh 6 dòng bao cao su PlayAh: Super Invisible, Her Feel, Rainbow Gel mỏng 0,03 mm, True Fit size nhỏ, Last Long kéo dài và Extra Dots gai chấm. Chọn theo nhu cầu.",
-  "card": "Siêu mỏng, size nhỏ, kéo dài hay có gai: chọn đúng dòng PlayAh.",
-  "cat": "Bao cao su",
-  "date": "2026-12-20",
-  "modified": "2026-12-20",
-  "products": [
-   "playah-super-invisible",
-   "playah-her-feel",
-   "playah-true-fit",
-   "playah-last-long",
-   "playah-extra-dots",
-   "playah-rainbow-gel"
-  ],
-  "faq": [
-   [
-    "PlayAh Last Long là gì?",
-    "Là dòng bao cao su mỏng 0,03 mm có gel chứa Benzocaine, một chất gây tê nhẹ giúp giảm độ nhạy để kéo dài thời gian. Hộp 10 chiếc giá 228.000đ."
-   ],
-   [
-    "PlayAh True Fit dành cho ai?",
-    "Cho người thấy bao thường bị rộng, hay tuột. True Fit có chiều rộng khoảng 4,9 cm, nhỏ hơn bao cỡ thường."
-   ],
-   [
-    "Dòng PlayAh nào mỏng nhất?",
-    "Super Invisible, Her Feel và Rainbow Gel đều mỏng 0,03 mm."
-   ],
-   [
-    "Benzocaine có ảnh hưởng tới nàng không?",
-    "Gel nằm ở mặt trong bao, tiếp xúc với dương vật. Nếu một trong hai thấy tê rát hay kích ứng, ngưng dùng dòng này."
-   ]
-  ],
-  "sources": [
-   [
-    "CDC: Contraception",
-    "https://www.cdc.gov/contraception/about/index.html"
-   ],
-   [
-    "Mayo Clinic: Premature ejaculation – diagnosis and treatment",
-    "https://www.mayoclinic.org/diseases-conditions/premature-ejaculation/diagnosis-treatment/drc-20354905"
-   ]
-  ],
-  "lede": "So sánh 6 dòng bao cao su PlayAh: Super Invisible, Her Feel, Rainbow Gel mỏng 0,03 mm, True Fit size nhỏ, Last Long kéo dài và Extra Dots gai chấm. Chọn theo nhu cầu.",
+  "lede": "Gợi ý quà Valentine 14/2 riêng tư cho người yêu: quà cho nàng, cho chàng, cho cặp yêu xa, chia theo ngân sách. Hộp kín, kèm mẹo tặng sao cho khéo.",
   "visual": false
  },
  {
   "slug": "duong-vat-gia-dildo-la-gi",
   "title": "Dương vật giả (dildo) là gì? Cách chọn size, chất liệu cho người mới",
-  "seo": "Dương vật giả (dildo) là gì? Chọn size, chất liệu và cách dùng an toàn",
+  "seo": "Dương vật giả (dildo) là gì? Chọn size và chất liệu",
   "excerpt": "Dương vật giả (dildo) là gì, khác máy rung thế nào, chọn size và chất liệu ra sao cho người mới, cách dùng, vệ sinh và những lưu ý an toàn khi dùng cho cửa sau.",
   "card": "Không rung, không pin, nhưng là món kinh điển: chọn dildo đúng size, đúng chất liệu.",
   "cat": "Cho nàng",
   "date": "2026-12-20",
-  "modified": "2026-12-20",
+  "modified": "2027-01-02",
   "products": [
    "dildo-trong-suot",
    "strap-on",
@@ -659,14 +611,62 @@
   "visual": false
  },
  {
+  "slug": "bao-cao-su-playah-loai-nao-tot",
+  "title": "Bao cao su PlayAh loại nào tốt? So sánh 6 dòng PlayAh tại Toydi",
+  "seo": "Bao cao su PlayAh loại nào tốt? So sánh 6 dòng",
+  "excerpt": "So sánh 6 dòng bao cao su PlayAh: Super Invisible, Her Feel, Rainbow Gel, True Fit size nhỏ, Last Long kéo dài, Extra Dots gai. Chọn theo nhu cầu.",
+  "card": "Siêu mỏng, size nhỏ, kéo dài hay có gai: chọn đúng dòng PlayAh.",
+  "cat": "Bao cao su",
+  "date": "2026-12-20",
+  "modified": "2027-01-02",
+  "products": [
+   "playah-super-invisible",
+   "playah-her-feel",
+   "playah-true-fit",
+   "playah-last-long",
+   "playah-extra-dots",
+   "playah-rainbow-gel"
+  ],
+  "faq": [
+   [
+    "PlayAh Last Long là gì?",
+    "Là dòng bao cao su mỏng 0,03 mm có gel chứa Benzocaine, một chất gây tê nhẹ giúp giảm độ nhạy để kéo dài thời gian. Hộp 10 chiếc giá 228.000đ."
+   ],
+   [
+    "PlayAh True Fit dành cho ai?",
+    "Cho người thấy bao thường bị rộng, hay tuột. True Fit có chiều rộng khoảng 4,9 cm, nhỏ hơn bao cỡ thường."
+   ],
+   [
+    "Dòng PlayAh nào mỏng nhất?",
+    "Super Invisible, Her Feel và Rainbow Gel đều mỏng 0,03 mm."
+   ],
+   [
+    "Benzocaine có ảnh hưởng tới nàng không?",
+    "Gel nằm ở mặt trong bao, tiếp xúc với dương vật. Nếu một trong hai thấy tê rát hay kích ứng, ngưng dùng dòng này."
+   ]
+  ],
+  "sources": [
+   [
+    "CDC: Contraception",
+    "https://www.cdc.gov/contraception/about/index.html"
+   ],
+   [
+    "Mayo Clinic: Premature ejaculation – diagnosis and treatment",
+    "https://www.mayoclinic.org/diseases-conditions/premature-ejaculation/diagnosis-treatment/drc-20354905"
+   ]
+  ],
+  "lede": "So sánh 6 dòng bao cao su PlayAh: Super Invisible, Her Feel, Rainbow Gel, True Fit size nhỏ, Last Long kéo dài, Extra Dots gai. Chọn theo nhu cầu.",
+  "visual": false
+ },
+ {
   "slug": "tu-the-giup-nang-len-dinh",
   "title": "7 tư thế giúp nàng dễ lên đỉnh, kèm món rung hợp từng tư thế",
-  "seo": "Tư thế giúp nàng lên đỉnh: 7 tư thế dễ đạt cực khoái cho cặp đôi",
+  "seo": "Tư thế giúp nàng lên đỉnh: 7 tư thế dễ đạt cực khoái",
   "excerpt": "7 tư thế giúp nàng dễ lên đỉnh: nàng ở trên, kỹ thuật CAT, thìa úp, gối kê hông, mép giường… Vì sao tư thế chạm được điểm C quan trọng và nên kết hợp món rung nào.",
   "card": "Bí quyết không nằm ở “độ dai” mà ở việc điểm C có được chạm hay không.",
   "cat": "Cặp đôi",
   "date": "2026-12-18",
-  "modified": "2026-12-20",
+  "modified": "2027-01-02",
   "products": [
    "gay-zung-bullet",
    "quan-lot-zung-mini",
@@ -706,6 +706,438 @@
    ]
   ],
   "lede": "7 tư thế giúp nàng dễ lên đỉnh: nàng ở trên, kỹ thuật CAT, thìa úp, gối kê hông, mép giường… Vì sao tư thế chạm được điểm C quan trọng và nên kết hợp món rung nào.",
+  "visual": false
+ },
+ {
+  "slug": "sextoy-cho-nguoi-chua-quan-he",
+  "title": "Sextoy cho người chưa quan hệ: chọn món dùng bên ngoài, an toàn",
+  "seo": "Sextoy cho người chưa quan hệ: có ảnh hưởng màng trinh?",
+  "excerpt": "Chưa quan hệ có dùng sextoy được không, có ảnh hưởng màng trinh không? Gợi ý món dùng bên ngoài, nhỏ gọn, êm cho bạn nữ lần đầu khám phá cơ thể.",
+  "card": "Chưa “yêu” lần nào vẫn có thể khám phá cơ thể mình: bắt đầu từ bên ngoài.",
+  "cat": "Cho nàng",
+  "date": "2026-12-18",
+  "modified": "2027-01-02",
+  "products": [
+   "son-zung",
+   "little-fish",
+   "gay-zung-bullet",
+   "co-zung",
+   "soc-hong",
+   "gel-vanessa"
+  ],
+  "faq": [
+   [
+    "Chưa quan hệ dùng sextoy có sao không?",
+    "Không sao. Khám phá cơ thể mình là chuyện bình thường. Với người chưa quan hệ, nên bắt đầu với món dùng bên ngoài, chạm vào điểm C, không đưa vào trong."
+   ],
+   [
+    "Dùng máy rung bên ngoài có làm rách màng trinh không?",
+    "Không. Món dùng bên ngoài chỉ chạm vùng âm vật và môi bé, không đi vào cửa mình nên không tác động đến màng trinh."
+   ],
+   [
+    "Màng trinh có phải \"bằng chứng\" còn trinh không?",
+    "Không. Theo Cleveland Clinic và Đại học Ohio State, màng trinh là mô mềm, co giãn, có thể giãn và mỏng dần do vận động hay dùng tampon. Không có cách y khoa nào kiểm tra được ai đó còn trinh hay không."
+   ],
+   [
+    "Nên chọn món nào đầu tiên?",
+    "Một món nhỏ, êm, ít chế độ, dễ giấu như son rung, máy rung Little Fish hay gậy Bullet. Giá khoảng 265.000–320.000đ."
+   ]
+  ],
+  "sources": [
+   [
+    "Hymen (Cleveland Clinic)",
+    "https://my.clevelandclinic.org/health/body/22718-hymen"
+   ],
+   [
+    "Myths and facts about the hymen (Ohio State University Wexner Medical Center)",
+    "https://health.osu.edu/health/ob-gyn/myths-and-facts-about-hymen"
+   ],
+   [
+    "Debunking common myths about tampons (Cleveland Clinic)",
+    "https://health.clevelandclinic.org/common-misconceptions-about-tampons"
+   ]
+  ],
+  "lede": "Chưa quan hệ có dùng sextoy được không, có ảnh hưởng màng trinh không? Gợi ý món dùng bên ngoài, nhỏ gọn, êm cho bạn nữ lần đầu khám phá cơ thể.",
+  "visual": false
+ },
+ {
+  "slug": "quan-he-khi-den-ky-kinh",
+  "title": "Quan hệ khi đến kỳ kinh: có sao không, có thai được không?",
+  "seo": "Quan hệ khi đến tháng có sao không? Có thai không?",
+  "excerpt": "Quan hệ khi đang có kinh có an toàn không, có thai được không, có dễ lây bệnh hơn không? Giải đáp theo Cleveland Clinic, kèm mẹo cho đỡ ngại, đỡ dơ.",
+  "card": "Đến tháng vẫn muốn “yêu”? Những điều cần biết để an toàn và thoải mái.",
+  "cat": "Sức khỏe",
+  "date": "2026-12-18",
+  "modified": "2027-01-02",
+  "products": [
+   "sagami-0-02",
+   "sagami-super-thin",
+   "gay-zung-bullet"
+  ],
+  "faq": [
+   [
+    "Quan hệ khi đến kỳ kinh có thai không?",
+    "Có thể, dù khả năng thấp. Theo Cleveland Clinic, tinh trùng sống được tới 5 ngày trong cơ thể nữ, nên nếu rụng trứng sớm, nhất là khi chu kỳ ngắn hoặc kỳ kinh dài, vẫn có thể có thai."
+   ],
+   [
+    "Quan hệ lúc có kinh có dễ lây bệnh hơn không?",
+    "Có. Máu kinh có thể làm một số bệnh như HIV, viêm gan B dễ lây hơn. Hãy dùng bao cao su nếu chưa chắc tình trạng sức khỏe của nhau."
+   ],
+   [
+    "Quan hệ khi có kinh có giảm đau bụng kinh không?",
+    "Một số người thấy dễ chịu hơn nhờ cực khoái giúp cơ tử cung thư giãn và cơ thể tiết endorphin, nhưng mỗi người mỗi khác. Nếu đau nhiều, đừng cố."
+   ],
+   [
+    "Có nên quan hệ trong những ngày ra nhiều nhất?",
+    "Tùy cảm giác của hai bạn. Nhiều cặp chọn những ngày cuối, khi lượng máu ít hơn, để đỡ ngại."
+   ]
+  ],
+  "sources": [
+   [
+    "Can you get pregnant on your period? (Cleveland Clinic)",
+    "https://health.clevelandclinic.org/can-you-get-pregnant-on-your-period/"
+   ],
+   [
+    "Sex during your period (KidsHealth, Nemours)",
+    "https://kidshealth.org/en/teens/sex-period.html"
+   ],
+   [
+    "NHS: Sexually transmitted infections",
+    "https://www.nhs.uk/conditions/sexually-transmitted-infections-stis/"
+   ]
+  ],
+  "lede": "Quan hệ khi đang có kinh có an toàn không, có thai được không, có dễ lây bệnh hơn không? Giải đáp theo Cleveland Clinic, kèm mẹo cho đỡ ngại, đỡ dơ.",
+  "visual": false
+ },
+ {
+  "slug": "may-tap-duong-vat-co-tac-dung-khong",
+  "title": "Máy tập dương vật (penis pump) có làm to thật không? Hiểu đúng trước khi mua",
+  "seo": "Máy tập dương vật có tác dụng không? Sự thật về pump",
+  "excerpt": "Máy tập dương vật (penis pump) hoạt động thế nào, có làm to vĩnh viễn không, dùng cho ai và rủi ro gì. Tổng hợp từ Mayo Clinic, WebMD và nghiên cứu y khoa.",
+  "card": "Quảng cáo nói “to vĩnh viễn”, bác sĩ nói gì về máy tập dương vật?",
+  "cat": "Cho chàng",
+  "date": "2026-12-18",
+  "modified": "2027-01-02",
+  "products": [
+   "nhan-ciu",
+   "coc-trail",
+   "trung-tenga"
+  ],
+  "faq": [
+   [
+    "Máy tập dương vật có làm to vĩnh viễn không?",
+    "Không. Theo WebMD, hiệu quả chỉ kéo dài khoảng 10–15 phút, lâu hơn nếu đeo vòng giữ ở gốc. Một nghiên cứu năm 2006 trên BJU International cho 37 người dùng 6 tháng cũng không ghi nhận dương vật dài thêm có ý nghĩa."
+   ],
+   [
+    "Penis pump dùng cho ai?",
+    "Trong y khoa, máy hút chân không được dùng cho người rối loạn cương dương, nhất là khi thuốc không hiệu quả hoặc không dùng được, hay sau phẫu thuật tuyến tiền liệt."
+   ],
+   [
+    "Đeo vòng giữ sau khi bơm được bao lâu?",
+    "Không quá 30 phút. Giữ máu lâu hơn có thể gây tổn thương."
+   ],
+   [
+    "Toydi có bán máy tập dương vật không?",
+    "Hiện Toydi không bán. Nếu muốn giữ cương lâu hơn khi quan hệ, vòng đeo dương vật silicone là lựa chọn đơn giản, giá mềm."
+   ]
+  ],
+  "sources": [
+   [
+    "Penis pump (Mayo Clinic)",
+    "https://www.mayoclinic.org/tests-procedures/penis-pump/about/pac-20385225"
+   ],
+   [
+    "What Does a Penis Pump Do? (WebMD)",
+    "https://webmd.com/sex/what-is-a-penis-pump"
+   ],
+   [
+    "How to use a penis pump (Healthline)",
+    "https://www.healthline.com/health/mens-health/how-to-use-a-penis-pump"
+   ],
+   [
+    "Aghamir và cộng sự (2006), A vacuum device for penile elongation: fact or fiction? (BJU International)",
+    "https://pubmed.ncbi.nlm.nih.gov/16536772/"
+   ]
+  ],
+  "lede": "Máy tập dương vật (penis pump) hoạt động thế nào, có làm to vĩnh viễn không, dùng cho ai và rủi ro gì. Tổng hợp từ Mayo Clinic, WebMD và nghiên cứu y khoa.",
+  "visual": false
+ },
+ {
+  "slug": "ky-nang-quan-he-bang-mieng-cho-chang",
+  "title": "Quan hệ bằng miệng cho chàng: mẹo để cả hai đều thoải mái",
+  "seo": "Tips blowjob: quan hệ bằng miệng cho chàng an toàn",
+  "excerpt": "Mẹo quan hệ bằng miệng cho chàng dành cho người mới: hỏi trước, vệ sinh, dùng tay phối hợp, tránh răng, xử lý phản xạ nôn và dùng bao cao su có hương.",
+  "card": "Không cần “diễn” như phim: vài mẹo nhỏ để cả hai cùng dễ chịu.",
+  "cat": "Cặp đôi",
+  "date": "2026-12-18",
+  "modified": "2027-01-02",
+  "products": [
+   "okamoto-dau",
+   "sagami-spearmint",
+   "nhan-ciu"
+  ],
+  "faq": [
+   [
+    "Quan hệ bằng miệng có lây bệnh không?",
+    "Có. Theo CDC, các bệnh như lậu, chlamydia, giang mai, herpes và HPV có thể lây qua quan hệ bằng miệng. Dùng bao cao su là cách giảm nguy cơ."
+   ],
+   [
+    "Làm sao để không bị buồn nôn?",
+    "Đừng cố đưa sâu. Dùng tay nắm phần gốc, miệng chỉ tập trung phần đầu, thở bằng mũi và để người làm chủ động độ sâu."
+   ],
+   [
+    "Có bắt buộc phải nuốt không?",
+    "Không. Đó là lựa chọn của mỗi người. Hai bạn có thể thống nhất trước, ví dụ chàng báo hiệu khi sắp ra."
+   ],
+   [
+    "Bao cao su có hương dùng để làm gì?",
+    "Bao cao su có hương như dâu hoặc bạc hà được làm cho quan hệ bằng miệng, giúp bớt mùi cao su mà vẫn an toàn."
+   ]
+  ],
+  "sources": [
+   [
+    "STI risk and oral sex (CDC)",
+    "https://www.cdc.gov/sti/about/about-sti-risk-and-oral-sex.html"
+   ],
+   [
+    "What is oral sex? (Planned Parenthood)",
+    "https://www.plannedparenthood.org/learn/sex-pleasure-and-sexual-dysfunction/sex-and-pleasure/what-oral-sex"
+   ]
+  ],
+  "lede": "Mẹo quan hệ bằng miệng cho chàng dành cho người mới: hỏi trước, vệ sinh, dùng tay phối hợp, tránh răng, xử lý phản xạ nôn và dùng bao cao su có hương.",
+  "visual": false
+ },
+ {
+  "slug": "kich-thich-num-vu-va-kep-ti",
+  "title": "Kích thích núm vú và kẹp ti: cách chơi an toàn cho người mới",
+  "seo": "Kích thích núm vú và cách dùng kẹp ti an toàn",
+  "excerpt": "Kích thích núm vú giúp tăng hưng phấn ở khoảng 82% nữ và 52% nam theo nghiên cứu. Cách chạm, cách dùng máy rung, kẹp ti cho người mới và thời gian đeo an toàn.",
+  "card": "Vùng nhạy cảm hay bị bỏ quên: núm vú, cho cả nàng lẫn chàng.",
+  "cat": "Cơ thể",
+  "date": "2026-12-18",
+  "modified": "2027-01-02",
+  "products": [
+   "kep-ti-no-chuong",
+   "gay-zung-bullet",
+   "son-zung",
+   "co-zung"
+  ],
+  "faq": [
+   [
+    "Kích thích núm vú có làm lên đỉnh được không?",
+    "Một số ít người có thể, nhưng với đa số, đây là cách tăng hưng phấn hơn là \"đích đến\". Nghiên cứu năm 2006 cho thấy khoảng 82% nữ và 52% nam thấy hưng phấn hơn khi được kích thích núm vú."
+   ],
+   [
+    "Đeo kẹp ti bao lâu là an toàn?",
+    "Người mới nên đeo vài phút, không quá 10–15 phút mỗi lần, và tháo ngay nếu thấy tê, lạnh hoặc đau nhói."
+   ],
+   [
+    "Vì sao tháo kẹp ra lại đau hơn lúc đeo?",
+    "Khi tháo, máu dồn trở lại vùng bị kẹp gây cảm giác nhói. Tháo từ từ và xoa nhẹ ngay sau đó để đỡ hơn."
+   ],
+   [
+    "Ai không nên dùng kẹp ti?",
+    "Người đang mang thai, cho con bú, có vết thương, khuyên xỏ mới hoặc bệnh tuần hoàn nên tránh."
+   ]
+  ],
+  "sources": [
+   [
+    "Levin & Meston (2006), Nipple/breast stimulation and sexual arousal in young men and women (PubMed)",
+    "https://pubmed.ncbi.nlm.nih.gov/16681470/"
+   ],
+   [
+    "Go Ask Alice, Columbia University: Is it possible to orgasm from nipple play?",
+    "https://goaskalice.columbia.edu/answered-questions/it-possible-orgasm-nipple-play"
+   ]
+  ],
+  "lede": "Kích thích núm vú giúp tăng hưng phấn ở khoảng 82% nữ và 52% nam theo nghiên cứu. Cách chạm, cách dùng máy rung, kẹp ti cho người mới và thời gian đeo an toàn.",
+  "visual": false
+ },
+ {
+  "slug": "kich-thich-bang-tay-cho-nang",
+  "title": "Kích thích bằng tay cho nàng: cách chạm đúng điểm C và điểm G",
+  "seo": "Kích thích bằng tay cho nàng (fingering) đúng cách",
+  "excerpt": "Hướng dẫn kích thích bằng tay cho nàng: chuẩn bị móng tay, dùng gel, chạm điểm C trước, tìm điểm G bằng động tác “lại đây”, đọc phản ứng và những lỗi hay gặp.",
+  "card": "Đôi tay là “đồ chơi” đầu tiên: chạm đúng chỗ, đúng nhịp, đúng lúc.",
+  "cat": "Cho nàng",
+  "date": "2026-12-18",
+  "modified": "2027-01-02",
+  "products": [
+   "gel-vanessa",
+   "magic-master",
+   "gay-zung-bullet"
+  ],
+  "faq": [
+   [
+    "Kích thích bằng tay có lây bệnh không?",
+    "Nguy cơ thấp hơn quan hệ thâm nhập nhưng vẫn có, ví dụ HPV hay herpes qua da tiếp xúc. Rửa tay sạch, không dùng tay khi có vết thương hở và có thể đeo găng hoặc bao ngón tay."
+   ],
+   [
+    "Vì sao nàng thấy đau hoặc rát?",
+    "Thường do móng dài, tay khô, vào quá sớm khi nàng chưa hưng phấn hoặc ấn quá mạnh. Cắt móng, dùng gel và bắt đầu từ bên ngoài."
+   ],
+   [
+    "Nên dùng mấy ngón?",
+    "Bắt đầu với một ngón, chỉ thêm ngón thứ hai khi nàng muốn và đã đủ trơn."
+   ]
+  ],
+  "sources": [
+   [
+    "Herbenick và cộng sự (2017), Journal of Sex & Marital Therapy (EurekAlert)",
+    "https://www.eurekalert.org/news-releases/840893"
+   ],
+   [
+    "Hensel và cộng sự (2021), Women's techniques for making vaginal penetration more pleasurable (PLoS One)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8046227/"
+   ],
+   [
+    "CDC: STI risk and oral sex",
+    "https://www.cdc.gov/sti/about/about-sti-risk-and-oral-sex.html"
+   ]
+  ],
+  "lede": "Hướng dẫn kích thích bằng tay cho nàng: chuẩn bị móng tay, dùng gel, chạm điểm C trước, tìm điểm G bằng động tác “lại đây”, đọc phản ứng và những lỗi hay gặp.",
+  "visual": false
+ },
+ {
+  "slug": "khong-nen-tu-che-sextoy",
+  "title": "Vì sao không nên tự chế sextoy tại nhà? 6 rủi ro bác sĩ cảnh báo",
+  "seo": "Có nên tự chế sextoy? 6 rủi ro và lựa chọn an toàn",
+  "excerpt": "Tự chế sextoy từ rau củ, chai lọ, máy hút bụi có thể khiến bạn vào phòng cấp cứu. 6 rủi ro theo dữ liệu y khoa và gợi ý món an toàn chỉ từ 85.000đ.",
+  "card": "Rau củ, chai lọ, đồ gia dụng: vì sao đồ chơi “tự chế” hay đưa người vào viện.",
+  "cat": "Chăm sóc",
+  "date": "2026-12-18",
+  "modified": "2027-01-02",
+  "products": [
+   "buttplug-trai-tim",
+   "gay-zung-bullet",
+   "trung-tenga",
+   "chuoi-hat-4-nac"
+  ],
+  "faq": [
+   [
+    "Dùng rau củ như dưa leo, cà rốt có an toàn không?",
+    "Không nên. Rau củ có thể mang vi khuẩn, thuốc trừ sâu, dễ gãy vụn bên trong và không có đế chặn. Nếu vẫn muốn dùng, phải rửa thật kỹ, trùm bao cao su và tuyệt đối không dùng cho cửa sau."
+   ],
+   [
+    "Lỡ một món đồ bị kẹt bên trong thì làm sao?",
+    "Đừng cố moi bằng dụng cụ. Thư giãn, thử rặn nhẹ. Nếu không ra, đau bụng, chảy máu hoặc sốt, hãy đến cơ sở y tế ngay. Bác sĩ gặp chuyện này thường xuyên, bạn không cần ngại."
+   ],
+   [
+    "Đồ chơi rẻ nhất ở Toydi giá bao nhiêu?",
+    "Trứng thủ dâm Tenga 130.000đ, Butt plug trái tim 115.000đ, Chuỗi hạt 4 nấc 115.000đ, Gậy rung Bullet 265.000đ."
+   ]
+  ],
+  "sources": [
+   [
+    "Vibrator and dildo injuries in the US, 2000–2019 (J Sex Marital Ther, 2021)",
+    "https://doi.org/10.1080/0092623X.2021.1938319"
+   ],
+   [
+    "Rectal foreign bodies in US emergency departments 2012–2021, NEISS (PMC)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10404145/"
+   ],
+   [
+    "Retained rectal foreign bodies in Sweden 2005–2016 (Int J Colorectal Dis)",
+    "https://link.springer.com/article/10.1007/s00384-018-3125-4"
+   ]
+  ],
+  "lede": "Tự chế sextoy từ rau củ, chai lọ, máy hút bụi có thể khiến bạn vào phòng cấp cứu. 6 rủi ro theo dữ liệu y khoa và gợi ý món an toàn chỉ từ 85.000đ.",
+  "visual": false
+ },
+ {
+  "slug": "do-choi-tinh-duc-cho-gay",
+  "title": "Đồ chơi tình dục cho gay: chọn món cho cửa sau, điểm P và cặp đôi",
+  "seo": "Đồ chơi tình dục cho gay: butt plug, máy rung, vòng",
+  "excerpt": "Gợi ý đồ chơi tình dục cho gay và nam yêu nam: butt plug, chuỗi hạt, máy rung điểm P, vòng đeo dương vật, cốc thủ dâm. Kèm cách dùng an toàn và vệ sinh.",
+  "card": "Cửa sau, điểm P, vòng đeo, cốc: gợi ý đồ chơi cho các chàng yêu chàng.",
+  "cat": "Cho chàng",
+  "date": "2026-12-18",
+  "modified": "2027-01-02",
+  "products": [
+   "buttplug-5-nac",
+   "buttplug-zung-3-nac",
+   "chuoi-hat-4-nac",
+   "nhan-ciu",
+   "coc-trail",
+   "gel-vanessa"
+  ],
+  "faq": [
+   [
+    "Gay nên chọn đồ chơi nào đầu tiên?",
+    "Một butt plug nhỏ có đế hoặc chuỗi hạt cho cửa sau, kèm một chai gel. Nếu chưa muốn thử cửa sau, vòng đeo dương vật hoặc cốc thủ dâm là lựa chọn dễ bắt đầu."
+   ],
+   [
+    "Dùng chung đồ chơi với bạn tình có an toàn không?",
+    "Nên trùm bao cao su mới khi đổi người, và rửa sạch trước khi dùng lại. Đồ chơi cửa sau có thể truyền vi khuẩn và bệnh lây qua đường tình dục."
+   ],
+   [
+    "Đồ chơi cửa sau dùng gel loại nào?",
+    "Gel gốc nước hợp với mọi chất liệu. Gel silicone trơn lâu hơn nhưng không dùng với đồ chơi silicone."
+   ]
+  ],
+  "sources": [
+   [
+    "Healthline: Male G-spot (prostate)",
+    "https://www.healthline.com/health/healthy-sex/male-g-spot"
+   ],
+   [
+    "Cleveland Clinic: Is Anal Sex Safe?",
+    "https://health.clevelandclinic.org/anal-sex-safety"
+   ],
+   [
+    "WHO: HIV and AIDS fact sheet",
+    "https://www.who.int/news-room/fact-sheets/detail/hiv-aids"
+   ]
+  ],
+  "lede": "Gợi ý đồ chơi tình dục cho gay và nam yêu nam: butt plug, chuỗi hạt, máy rung điểm P, vòng đeo dương vật, cốc thủ dâm. Kèm cách dùng an toàn và vệ sinh.",
+  "visual": false
+ },
+ {
+  "slug": "bao-cao-su-sagami-loai-nao-tot",
+  "title": "Bao cao su Sagami loại nào tốt? So sánh 10 dòng Sagami tại Toydi",
+  "seo": "Bao cao su Sagami loại nào tốt? So sánh 0.01, 0.02",
+  "excerpt": "So sánh các dòng bao cao su Sagami: 0.01, 0.02, 0.02 L-size, Extra Gel, Super Thin mỏng bao nhiêu, Miracle Fit, Exceed 2000, Feel Up, 0.09 Super Dot và bạc hà.",
+  "card": "Sagami có hơn 10 dòng: siêu mỏng, cỡ lớn, có gai, kéo dài… chọn loại nào?",
+  "cat": "Bao cao su",
+  "date": "2026-12-18",
+  "modified": "2027-01-02",
+  "products": [
+   "sagami-0-01",
+   "sagami-0-02",
+   "sagami-0-02-l",
+   "sagami-0-02-extra-gel",
+   "sagami-super-thin",
+   "sagami-miracle-fit"
+  ],
+  "faq": [
+   [
+    "Sagami Super Thin mỏng bao nhiêu?",
+    "Sagami Super Thin dày khoảng 0,04 mm, là dòng latex, hộp 10 chiếc giá 80.000đ tại Toydi."
+   ],
+   [
+    "Sagami 0.01 và 0.02 khác gì nhau?",
+    "Cả hai đều làm từ polyurethane, không latex. 0.01 mỏng hơn, gần như không cảm giác có bao, giá cao hơn. 0.02 rẻ hơn nhiều, vẫn rất mỏng và có thêm bản cỡ L, bản Extra Gel."
+   ],
+   [
+    "Dị ứng latex nên dùng Sagami nào?",
+    "Chọn dòng polyurethane: Sagami Original 0.01, 0.02, 0.02 L-size hoặc 0.02 Extra Gel."
+   ],
+   [
+    "Sagami 0.02 L-size rộng bao nhiêu?",
+    "Bản L của dòng 0.02 có chiều rộng khoảng 5,8 cm, dành cho người thấy bao thường bị chật. Xem thêm cách chọn size bao cao su."
+   ]
+  ],
+  "sources": [
+   [
+    "Sagami Rubber Industries (trang chính thức)",
+    "https://www.sagami-gomu.co.jp/"
+   ],
+   [
+    "CDC: Contraception",
+    "https://www.cdc.gov/contraception/about/index.html"
+   ]
+  ],
+  "lede": "So sánh các dòng bao cao su Sagami: 0.01, 0.02, 0.02 L-size, Extra Gel, Super Thin mỏng bao nhiêu, Miracle Fit, Exceed 2000, Feel Up, 0.09 Super Dot và bạc hà.",
   "visual": false
  },
  {
@@ -756,107 +1188,6 @@
    ]
   ],
   "lede": "Squirt là gì, khác xuất tinh nữ thế nào, có phải nước tiểu không và có cần squirt mới là lên đỉnh? Giải thích theo nghiên cứu, kèm mẹo thả lỏng cho nàng.",
-  "visual": false
- },
- {
-  "slug": "sextoy-cho-nguoi-chua-quan-he",
-  "title": "Sextoy cho người chưa quan hệ: chọn món dùng bên ngoài, an toàn",
-  "seo": "Sextoy cho người chưa quan hệ: món nào an toàn, có ảnh hưởng màng trinh?",
-  "excerpt": "Chưa quan hệ có dùng sextoy được không, có ảnh hưởng màng trinh không? Gợi ý món dùng bên ngoài, nhỏ gọn, êm cho bạn nữ lần đầu khám phá cơ thể.",
-  "card": "Chưa “yêu” lần nào vẫn có thể khám phá cơ thể mình: bắt đầu từ bên ngoài.",
-  "cat": "Cho nàng",
-  "date": "2026-12-18",
-  "modified": "2026-12-20",
-  "products": [
-   "son-zung",
-   "little-fish",
-   "gay-zung-bullet",
-   "co-zung",
-   "soc-hong",
-   "gel-vanessa"
-  ],
-  "faq": [
-   [
-    "Chưa quan hệ dùng sextoy có sao không?",
-    "Không sao. Khám phá cơ thể mình là chuyện bình thường. Với người chưa quan hệ, nên bắt đầu với món dùng bên ngoài, chạm vào điểm C, không đưa vào trong."
-   ],
-   [
-    "Dùng máy rung bên ngoài có làm rách màng trinh không?",
-    "Không. Món dùng bên ngoài chỉ chạm vùng âm vật và môi bé, không đi vào cửa mình nên không tác động đến màng trinh."
-   ],
-   [
-    "Màng trinh có phải \"bằng chứng\" còn trinh không?",
-    "Không. Theo Cleveland Clinic và Đại học Ohio State, màng trinh là mô mềm, co giãn, có thể giãn và mỏng dần do vận động hay dùng tampon. Không có cách y khoa nào kiểm tra được ai đó còn trinh hay không."
-   ],
-   [
-    "Nên chọn món nào đầu tiên?",
-    "Một món nhỏ, êm, ít chế độ, dễ giấu như son rung, máy rung Little Fish hay gậy Bullet. Giá khoảng 265.000–320.000đ."
-   ]
-  ],
-  "sources": [
-   [
-    "Hymen (Cleveland Clinic)",
-    "https://my.clevelandclinic.org/health/body/22718-hymen"
-   ],
-   [
-    "Myths and facts about the hymen (Ohio State University Wexner Medical Center)",
-    "https://health.osu.edu/health/ob-gyn/myths-and-facts-about-hymen"
-   ],
-   [
-    "Debunking common myths about tampons (Cleveland Clinic)",
-    "https://health.clevelandclinic.org/common-misconceptions-about-tampons"
-   ]
-  ],
-  "lede": "Chưa quan hệ có dùng sextoy được không, có ảnh hưởng màng trinh không? Gợi ý món dùng bên ngoài, nhỏ gọn, êm cho bạn nữ lần đầu khám phá cơ thể.",
-  "visual": false
- },
- {
-  "slug": "quan-he-khi-den-ky-kinh",
-  "title": "Quan hệ khi đến kỳ kinh: có sao không, có thai được không?",
-  "seo": "Quan hệ khi đến tháng có sao không? Có thai không và cần lưu ý gì",
-  "excerpt": "Quan hệ khi đang có kinh có an toàn không, có thai được không, có dễ lây bệnh hơn không? Giải đáp theo Cleveland Clinic, kèm mẹo cho đỡ ngại, đỡ dơ.",
-  "card": "Đến tháng vẫn muốn “yêu”? Những điều cần biết để an toàn và thoải mái.",
-  "cat": "Sức khỏe",
-  "date": "2026-12-18",
-  "modified": "2026-12-20",
-  "products": [
-   "sagami-0-02",
-   "sagami-super-thin",
-   "gay-zung-bullet"
-  ],
-  "faq": [
-   [
-    "Quan hệ khi đến kỳ kinh có thai không?",
-    "Có thể, dù khả năng thấp. Theo Cleveland Clinic, tinh trùng sống được tới 5 ngày trong cơ thể nữ, nên nếu rụng trứng sớm, nhất là khi chu kỳ ngắn hoặc kỳ kinh dài, vẫn có thể có thai."
-   ],
-   [
-    "Quan hệ lúc có kinh có dễ lây bệnh hơn không?",
-    "Có. Máu kinh có thể làm một số bệnh như HIV, viêm gan B dễ lây hơn. Hãy dùng bao cao su nếu chưa chắc tình trạng sức khỏe của nhau."
-   ],
-   [
-    "Quan hệ khi có kinh có giảm đau bụng kinh không?",
-    "Một số người thấy dễ chịu hơn nhờ cực khoái giúp cơ tử cung thư giãn và cơ thể tiết endorphin, nhưng mỗi người mỗi khác. Nếu đau nhiều, đừng cố."
-   ],
-   [
-    "Có nên quan hệ trong những ngày ra nhiều nhất?",
-    "Tùy cảm giác của hai bạn. Nhiều cặp chọn những ngày cuối, khi lượng máu ít hơn, để đỡ ngại."
-   ]
-  ],
-  "sources": [
-   [
-    "Can you get pregnant on your period? (Cleveland Clinic)",
-    "https://health.clevelandclinic.org/can-you-get-pregnant-on-your-period/"
-   ],
-   [
-    "Sex during your period (KidsHealth, Nemours)",
-    "https://kidshealth.org/en/teens/sex-period.html"
-   ],
-   [
-    "NHS: Sexually transmitted infections",
-    "https://www.nhs.uk/conditions/sexually-transmitted-infections-stis/"
-   ]
-  ],
-  "lede": "Quan hệ khi đang có kinh có an toàn không, có thai được không, có dễ lây bệnh hơn không? Giải đáp theo Cleveland Clinic, kèm mẹo cho đỡ ngại, đỡ dơ.",
   "visual": false
  },
  {
@@ -913,289 +1244,6 @@
   "visual": false
  },
  {
-  "slug": "may-tap-duong-vat-co-tac-dung-khong",
-  "title": "Máy tập dương vật (penis pump) có làm to thật không? Hiểu đúng trước khi mua",
-  "seo": "Máy tập dương vật có tác dụng không? Penis pump làm to thật hay chỉ tạm thời",
-  "excerpt": "Máy tập dương vật (penis pump) hoạt động thế nào, có làm to vĩnh viễn không, dùng cho ai và rủi ro gì. Tổng hợp từ Mayo Clinic, WebMD và nghiên cứu y khoa.",
-  "card": "Quảng cáo nói “to vĩnh viễn”, bác sĩ nói gì về máy tập dương vật?",
-  "cat": "Cho chàng",
-  "date": "2026-12-18",
-  "modified": "2026-12-20",
-  "products": [
-   "nhan-ciu",
-   "coc-trail",
-   "trung-tenga"
-  ],
-  "faq": [
-   [
-    "Máy tập dương vật có làm to vĩnh viễn không?",
-    "Không. Theo WebMD, hiệu quả chỉ kéo dài khoảng 10–15 phút, lâu hơn nếu đeo vòng giữ ở gốc. Một nghiên cứu năm 2006 trên BJU International cho 37 người dùng 6 tháng cũng không ghi nhận dương vật dài thêm có ý nghĩa."
-   ],
-   [
-    "Penis pump dùng cho ai?",
-    "Trong y khoa, máy hút chân không được dùng cho người rối loạn cương dương, nhất là khi thuốc không hiệu quả hoặc không dùng được, hay sau phẫu thuật tuyến tiền liệt."
-   ],
-   [
-    "Đeo vòng giữ sau khi bơm được bao lâu?",
-    "Không quá 30 phút. Giữ máu lâu hơn có thể gây tổn thương."
-   ],
-   [
-    "Toydi có bán máy tập dương vật không?",
-    "Hiện Toydi không bán. Nếu muốn giữ cương lâu hơn khi quan hệ, vòng đeo dương vật silicone là lựa chọn đơn giản, giá mềm."
-   ]
-  ],
-  "sources": [
-   [
-    "Penis pump (Mayo Clinic)",
-    "https://www.mayoclinic.org/tests-procedures/penis-pump/about/pac-20385225"
-   ],
-   [
-    "What Does a Penis Pump Do? (WebMD)",
-    "https://webmd.com/sex/what-is-a-penis-pump"
-   ],
-   [
-    "How to use a penis pump (Healthline)",
-    "https://www.healthline.com/health/mens-health/how-to-use-a-penis-pump"
-   ],
-   [
-    "Aghamir và cộng sự (2006), A vacuum device for penile elongation: fact or fiction? (BJU International)",
-    "https://pubmed.ncbi.nlm.nih.gov/16536772/"
-   ]
-  ],
-  "lede": "Máy tập dương vật (penis pump) hoạt động thế nào, có làm to vĩnh viễn không, dùng cho ai và rủi ro gì. Tổng hợp từ Mayo Clinic, WebMD và nghiên cứu y khoa.",
-  "visual": false
- },
- {
-  "slug": "ky-nang-quan-he-bang-mieng-cho-chang",
-  "title": "Quan hệ bằng miệng cho chàng: mẹo để cả hai đều thoải mái",
-  "seo": "Tips blowjob cho người mới: quan hệ bằng miệng cho chàng an toàn, dễ chịu",
-  "excerpt": "Mẹo quan hệ bằng miệng cho chàng dành cho người mới: hỏi trước, vệ sinh, dùng tay phối hợp, tránh răng, xử lý phản xạ nôn và dùng bao cao su có hương.",
-  "card": "Không cần “diễn” như phim: vài mẹo nhỏ để cả hai cùng dễ chịu.",
-  "cat": "Cặp đôi",
-  "date": "2026-12-18",
-  "modified": "2026-12-20",
-  "products": [
-   "okamoto-dau",
-   "sagami-spearmint",
-   "nhan-ciu"
-  ],
-  "faq": [
-   [
-    "Quan hệ bằng miệng có lây bệnh không?",
-    "Có. Theo CDC, các bệnh như lậu, chlamydia, giang mai, herpes và HPV có thể lây qua quan hệ bằng miệng. Dùng bao cao su là cách giảm nguy cơ."
-   ],
-   [
-    "Làm sao để không bị buồn nôn?",
-    "Đừng cố đưa sâu. Dùng tay nắm phần gốc, miệng chỉ tập trung phần đầu, thở bằng mũi và để người làm chủ động độ sâu."
-   ],
-   [
-    "Có bắt buộc phải nuốt không?",
-    "Không. Đó là lựa chọn của mỗi người. Hai bạn có thể thống nhất trước, ví dụ chàng báo hiệu khi sắp ra."
-   ],
-   [
-    "Bao cao su có hương dùng để làm gì?",
-    "Bao cao su có hương như dâu hoặc bạc hà được làm cho quan hệ bằng miệng, giúp bớt mùi cao su mà vẫn an toàn."
-   ]
-  ],
-  "sources": [
-   [
-    "STI risk and oral sex (CDC)",
-    "https://www.cdc.gov/sti/about/about-sti-risk-and-oral-sex.html"
-   ],
-   [
-    "What is oral sex? (Planned Parenthood)",
-    "https://www.plannedparenthood.org/learn/sex-pleasure-and-sexual-dysfunction/sex-and-pleasure/what-oral-sex"
-   ]
-  ],
-  "lede": "Mẹo quan hệ bằng miệng cho chàng dành cho người mới: hỏi trước, vệ sinh, dùng tay phối hợp, tránh răng, xử lý phản xạ nôn và dùng bao cao su có hương.",
-  "visual": false
- },
- {
-  "slug": "kich-thich-num-vu-va-kep-ti",
-  "title": "Kích thích núm vú và kẹp ti: cách chơi an toàn cho người mới",
-  "seo": "Kích thích núm vú đúng cách và cách dùng kẹp ti an toàn cho người mới",
-  "excerpt": "Kích thích núm vú giúp tăng hưng phấn ở khoảng 82% nữ và 52% nam theo nghiên cứu. Cách chạm, cách dùng máy rung, kẹp ti cho người mới và thời gian đeo an toàn.",
-  "card": "Vùng nhạy cảm hay bị bỏ quên: núm vú, cho cả nàng lẫn chàng.",
-  "cat": "Cơ thể",
-  "date": "2026-12-18",
-  "modified": "2026-12-20",
-  "products": [
-   "kep-ti-no-chuong",
-   "gay-zung-bullet",
-   "son-zung",
-   "co-zung"
-  ],
-  "faq": [
-   [
-    "Kích thích núm vú có làm lên đỉnh được không?",
-    "Một số ít người có thể, nhưng với đa số, đây là cách tăng hưng phấn hơn là \"đích đến\". Nghiên cứu năm 2006 cho thấy khoảng 82% nữ và 52% nam thấy hưng phấn hơn khi được kích thích núm vú."
-   ],
-   [
-    "Đeo kẹp ti bao lâu là an toàn?",
-    "Người mới nên đeo vài phút, không quá 10–15 phút mỗi lần, và tháo ngay nếu thấy tê, lạnh hoặc đau nhói."
-   ],
-   [
-    "Vì sao tháo kẹp ra lại đau hơn lúc đeo?",
-    "Khi tháo, máu dồn trở lại vùng bị kẹp gây cảm giác nhói. Tháo từ từ và xoa nhẹ ngay sau đó để đỡ hơn."
-   ],
-   [
-    "Ai không nên dùng kẹp ti?",
-    "Người đang mang thai, cho con bú, có vết thương, khuyên xỏ mới hoặc bệnh tuần hoàn nên tránh."
-   ]
-  ],
-  "sources": [
-   [
-    "Levin & Meston (2006), Nipple/breast stimulation and sexual arousal in young men and women (PubMed)",
-    "https://pubmed.ncbi.nlm.nih.gov/16681470/"
-   ],
-   [
-    "Go Ask Alice, Columbia University: Is it possible to orgasm from nipple play?",
-    "https://goaskalice.columbia.edu/answered-questions/it-possible-orgasm-nipple-play"
-   ]
-  ],
-  "lede": "Kích thích núm vú giúp tăng hưng phấn ở khoảng 82% nữ và 52% nam theo nghiên cứu. Cách chạm, cách dùng máy rung, kẹp ti cho người mới và thời gian đeo an toàn.",
-  "visual": false
- },
- {
-  "slug": "kich-thich-bang-tay-cho-nang",
-  "title": "Kích thích bằng tay cho nàng: cách chạm đúng điểm C và điểm G",
-  "seo": "Cách kích thích bằng tay cho nàng (fingering) đúng cách, không đau",
-  "excerpt": "Hướng dẫn kích thích bằng tay cho nàng: chuẩn bị móng tay, dùng gel, chạm điểm C trước, tìm điểm G bằng động tác “lại đây”, đọc phản ứng và những lỗi hay gặp.",
-  "card": "Đôi tay là “đồ chơi” đầu tiên: chạm đúng chỗ, đúng nhịp, đúng lúc.",
-  "cat": "Cho nàng",
-  "date": "2026-12-18",
-  "modified": "2026-12-20",
-  "products": [
-   "gel-vanessa",
-   "magic-master",
-   "gay-zung-bullet"
-  ],
-  "faq": [
-   [
-    "Kích thích bằng tay có lây bệnh không?",
-    "Nguy cơ thấp hơn quan hệ thâm nhập nhưng vẫn có, ví dụ HPV hay herpes qua da tiếp xúc. Rửa tay sạch, không dùng tay khi có vết thương hở và có thể đeo găng hoặc bao ngón tay."
-   ],
-   [
-    "Vì sao nàng thấy đau hoặc rát?",
-    "Thường do móng dài, tay khô, vào quá sớm khi nàng chưa hưng phấn hoặc ấn quá mạnh. Cắt móng, dùng gel và bắt đầu từ bên ngoài."
-   ],
-   [
-    "Nên dùng mấy ngón?",
-    "Bắt đầu với một ngón, chỉ thêm ngón thứ hai khi nàng muốn và đã đủ trơn."
-   ]
-  ],
-  "sources": [
-   [
-    "Herbenick và cộng sự (2017), Journal of Sex & Marital Therapy (EurekAlert)",
-    "https://www.eurekalert.org/news-releases/840893"
-   ],
-   [
-    "Hensel và cộng sự (2021), Women's techniques for making vaginal penetration more pleasurable (PLoS One)",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8046227/"
-   ],
-   [
-    "CDC: STI risk and oral sex",
-    "https://www.cdc.gov/sti/about/about-sti-risk-and-oral-sex.html"
-   ]
-  ],
-  "lede": "Hướng dẫn kích thích bằng tay cho nàng: chuẩn bị móng tay, dùng gel, chạm điểm C trước, tìm điểm G bằng động tác “lại đây”, đọc phản ứng và những lỗi hay gặp.",
-  "visual": false
- },
- {
-  "slug": "khong-nen-tu-che-sextoy",
-  "title": "Vì sao không nên tự chế sextoy tại nhà? 6 rủi ro bác sĩ cảnh báo",
-  "seo": "Có nên tự chế sextoy tại nhà? 6 rủi ro và lựa chọn an toàn giá rẻ",
-  "excerpt": "Tự chế sextoy từ rau củ, chai lọ, máy hút bụi có thể khiến bạn vào phòng cấp cứu. 6 rủi ro theo dữ liệu y khoa và gợi ý món an toàn chỉ từ 85.000đ.",
-  "card": "Rau củ, chai lọ, đồ gia dụng: vì sao đồ chơi “tự chế” hay đưa người vào viện.",
-  "cat": "Chăm sóc",
-  "date": "2026-12-18",
-  "modified": "2026-12-20",
-  "products": [
-   "buttplug-trai-tim",
-   "gay-zung-bullet",
-   "trung-tenga",
-   "chuoi-hat-4-nac"
-  ],
-  "faq": [
-   [
-    "Dùng rau củ như dưa leo, cà rốt có an toàn không?",
-    "Không nên. Rau củ có thể mang vi khuẩn, thuốc trừ sâu, dễ gãy vụn bên trong và không có đế chặn. Nếu vẫn muốn dùng, phải rửa thật kỹ, trùm bao cao su và tuyệt đối không dùng cho cửa sau."
-   ],
-   [
-    "Lỡ một món đồ bị kẹt bên trong thì làm sao?",
-    "Đừng cố moi bằng dụng cụ. Thư giãn, thử rặn nhẹ. Nếu không ra, đau bụng, chảy máu hoặc sốt, hãy đến cơ sở y tế ngay. Bác sĩ gặp chuyện này thường xuyên, bạn không cần ngại."
-   ],
-   [
-    "Đồ chơi rẻ nhất ở Toydi giá bao nhiêu?",
-    "Trứng thủ dâm Tenga 130.000đ, Butt plug trái tim 115.000đ, Chuỗi hạt 4 nấc 115.000đ, Gậy rung Bullet 265.000đ."
-   ]
-  ],
-  "sources": [
-   [
-    "Vibrator and dildo injuries in the US, 2000–2019 (J Sex Marital Ther, 2021)",
-    "https://doi.org/10.1080/0092623X.2021.1938319"
-   ],
-   [
-    "Rectal foreign bodies in US emergency departments 2012–2021, NEISS (PMC)",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10404145/"
-   ],
-   [
-    "Retained rectal foreign bodies in Sweden 2005–2016 (Int J Colorectal Dis)",
-    "https://link.springer.com/article/10.1007/s00384-018-3125-4"
-   ]
-  ],
-  "lede": "Tự chế sextoy từ rau củ, chai lọ, máy hút bụi có thể khiến bạn vào phòng cấp cứu. 6 rủi ro theo dữ liệu y khoa và gợi ý món an toàn chỉ từ 85.000đ.",
-  "visual": false
- },
- {
-  "slug": "do-choi-tinh-duc-cho-gay",
-  "title": "Đồ chơi tình dục cho gay: chọn món cho cửa sau, điểm P và cặp đôi",
-  "seo": "Đồ chơi tình dục cho gay: butt plug, máy rung, vòng đeo cho nam đồng tính",
-  "excerpt": "Gợi ý đồ chơi tình dục cho gay và nam yêu nam: butt plug, chuỗi hạt, máy rung điểm P, vòng đeo dương vật, cốc thủ dâm. Kèm cách dùng an toàn và vệ sinh.",
-  "card": "Cửa sau, điểm P, vòng đeo, cốc: gợi ý đồ chơi cho các chàng yêu chàng.",
-  "cat": "Cho chàng",
-  "date": "2026-12-18",
-  "modified": "2026-12-20",
-  "products": [
-   "buttplug-5-nac",
-   "buttplug-zung-3-nac",
-   "chuoi-hat-4-nac",
-   "nhan-ciu",
-   "coc-trail",
-   "gel-vanessa"
-  ],
-  "faq": [
-   [
-    "Gay nên chọn đồ chơi nào đầu tiên?",
-    "Một butt plug nhỏ có đế hoặc chuỗi hạt cho cửa sau, kèm một chai gel. Nếu chưa muốn thử cửa sau, vòng đeo dương vật hoặc cốc thủ dâm là lựa chọn dễ bắt đầu."
-   ],
-   [
-    "Dùng chung đồ chơi với bạn tình có an toàn không?",
-    "Nên trùm bao cao su mới khi đổi người, và rửa sạch trước khi dùng lại. Đồ chơi cửa sau có thể truyền vi khuẩn và bệnh lây qua đường tình dục."
-   ],
-   [
-    "Đồ chơi cửa sau dùng gel loại nào?",
-    "Gel gốc nước hợp với mọi chất liệu. Gel silicone trơn lâu hơn nhưng không dùng với đồ chơi silicone."
-   ]
-  ],
-  "sources": [
-   [
-    "Healthline: Male G-spot (prostate)",
-    "https://www.healthline.com/health/healthy-sex/male-g-spot"
-   ],
-   [
-    "Cleveland Clinic: Is Anal Sex Safe?",
-    "https://health.clevelandclinic.org/anal-sex-safety"
-   ],
-   [
-    "WHO: HIV and AIDS fact sheet",
-    "https://www.who.int/news-room/fact-sheets/detail/hiv-aids"
-   ]
-  ],
-  "lede": "Gợi ý đồ chơi tình dục cho gay và nam yêu nam: butt plug, chuỗi hạt, máy rung điểm P, vòng đeo dương vật, cốc thủ dâm. Kèm cách dùng an toàn và vệ sinh.",
-  "visual": false
- },
- {
   "slug": "cosplay-nhap-vai-cho-cap-doi",
   "title": "Cosplay sexy và nhập vai cho cặp đôi: 7 ý tưởng cho người mới",
   "seo": "Cosplay sexy cho cặp đôi: 7 ý tưởng nhập vai và cách chuẩn bị",
@@ -1236,54 +1284,6 @@
    ]
   ],
   "lede": "Cosplay sexy cho cặp đôi: 7 ý tưởng nhập vai dễ làm như bé thỏ, cáo nhỏ, sếp và thư ký, người lạ ở quán bar. Cách chọn trang phục, phụ kiện và giữ an toàn.",
-  "visual": false
- },
- {
-  "slug": "bao-cao-su-sagami-loai-nao-tot",
-  "title": "Bao cao su Sagami loại nào tốt? So sánh 10 dòng Sagami tại Toydi",
-  "seo": "Bao cao su Sagami loại nào tốt: so sánh 0.01, 0.02, Super Thin, Miracle Fit",
-  "excerpt": "So sánh các dòng bao cao su Sagami: 0.01, 0.02, 0.02 L-size, Extra Gel, Super Thin mỏng bao nhiêu, Miracle Fit, Exceed 2000, Feel Up, 0.09 Super Dot và bạc hà.",
-  "card": "Sagami có hơn 10 dòng: siêu mỏng, cỡ lớn, có gai, kéo dài… chọn loại nào?",
-  "cat": "Bao cao su",
-  "date": "2026-12-18",
-  "modified": "2026-12-20",
-  "products": [
-   "sagami-0-01",
-   "sagami-0-02",
-   "sagami-0-02-l",
-   "sagami-0-02-extra-gel",
-   "sagami-super-thin",
-   "sagami-miracle-fit"
-  ],
-  "faq": [
-   [
-    "Sagami Super Thin mỏng bao nhiêu?",
-    "Sagami Super Thin dày khoảng 0,04 mm, là dòng latex, hộp 10 chiếc giá 80.000đ tại Toydi."
-   ],
-   [
-    "Sagami 0.01 và 0.02 khác gì nhau?",
-    "Cả hai đều làm từ polyurethane, không latex. 0.01 mỏng hơn, gần như không cảm giác có bao, giá cao hơn. 0.02 rẻ hơn nhiều, vẫn rất mỏng và có thêm bản cỡ L, bản Extra Gel."
-   ],
-   [
-    "Dị ứng latex nên dùng Sagami nào?",
-    "Chọn dòng polyurethane: Sagami Original 0.01, 0.02, 0.02 L-size hoặc 0.02 Extra Gel."
-   ],
-   [
-    "Sagami 0.02 L-size rộng bao nhiêu?",
-    "Bản L của dòng 0.02 có chiều rộng khoảng 5,8 cm, dành cho người thấy bao thường bị chật. Xem thêm cách chọn size bao cao su."
-   ]
-  ],
-  "sources": [
-   [
-    "Sagami Rubber Industries (trang chính thức)",
-    "https://www.sagami-gomu.co.jp/"
-   ],
-   [
-    "CDC: Contraception",
-    "https://www.cdc.gov/contraception/about/index.html"
-   ]
-  ],
-  "lede": "So sánh các dòng bao cao su Sagami: 0.01, 0.02, 0.02 L-size, Extra Gel, Super Thin mỏng bao nhiêu, Miracle Fit, Exceed 2000, Feel Up, 0.09 Super Dot và bạc hà.",
   "visual": false
  },
  {
@@ -1330,14 +1330,61 @@
   "visual": false
  },
  {
+  "slug": "vong-co-roi-cong-bdsm-cho-nguoi-moi",
+  "title": "Vòng cổ, roi da, còng tay: đồ chơi BDSM cho người mới bắt đầu",
+  "seo": "Đồ BDSM cho người mới: roi da, còng tay, vòng cổ",
+  "excerpt": "Vòng cổ BDSM, roi da, còng tay dùng để làm gì, chọn món nào trước và dùng sao cho an toàn. Hướng dẫn mua đồ BDSM đầu tiên cho cặp đôi.",
+  "card": "Ba món BDSM nhập môn: vòng cổ, roi, còng. Chọn sao, chơi sao?",
+  "cat": "BDSM",
+  "date": "2026-12-11",
+  "modified": "2027-01-02",
+  "products": [
+   "set-vong-co-va-tay",
+   "roi-da",
+   "cong-chu-x",
+   "set-vong-co-chan-tay",
+   "set-toan-than"
+  ],
+  "faq": [
+   [
+    "Đeo vòng cổ BDSM có nguy hiểm không?",
+    "Vòng cổ chỉ mang tính biểu tượng và để gắn dây dắt. Không bao giờ kéo mạnh hay siết vòng cổ quanh cổ, và luôn chừa đủ chỗ để luồn hai ngón tay."
+   ],
+   [
+    "Nên mua món BDSM nào đầu tiên?",
+    "Còng tay hoặc bịt mắt là dễ nhất. Sau đó tới roi và vòng cổ khi hai bạn đã quen với việc trao quyền cho nhau."
+   ],
+   [
+    "Tét roi vào đâu thì an toàn?",
+    "Vùng nhiều thịt như mông và đùi sau. Tránh thận, cột sống, xương cụt, đầu, cổ và mặt."
+   ],
+   [
+    "Còng tay bằng kim loại có nên dùng không?",
+    "Người mới nên chọn còng da hoặc còng vải có đệm. Còng kim loại dễ cấn vào xương cổ tay và gây tê."
+   ]
+  ],
+  "sources": [
+   [
+    "BDSM injuries and marks survey (PMC)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10236207"
+   ],
+   [
+    "Bondage Safety Flyer (Twisted Windows)",
+    "https://twistedwindows.squarespace.com/bondagesafety/flyers"
+   ]
+  ],
+  "lede": "Vòng cổ BDSM, roi da, còng tay dùng để làm gì, chọn món nào trước và dùng sao cho an toàn. Hướng dẫn mua đồ BDSM đầu tiên cho cặp đôi.",
+  "visual": false
+ },
+ {
   "slug": "trung-tenga-la-gi",
   "title": "Tenga là gì? Trứng Tenga dùng được mấy lần, các dòng Tenga và cách dùng",
-  "seo": "Tenga là gì? Trứng Tenga dùng được mấy lần, các dòng Tenga phổ biến",
+  "seo": "Tenga là gì? Trứng Tenga dùng được mấy lần?",
   "excerpt": "Trứng Tenga là gì, dùng một lần hay nhiều lần, dùng với gel gì và vì sao hợp làm quà. Giải đáp nhanh cho chàng lần đầu thử trứng thủ dâm.",
   "card": "Quả trứng co giãn siêu tốt, nhỏ gọn, hợp lần đầu thử của chàng.",
   "cat": "Cho chàng",
   "date": "2026-12-11",
-  "modified": "2026-12-29",
+  "modified": "2027-01-02",
   "products": [
    "trung-tenga",
    "coc-moon",
@@ -1378,12 +1425,12 @@
  {
   "slug": "shibari-la-gi",
   "title": "Shibari, kinbaku là gì? Nghệ thuật trói Nhật Bản cho người mới bắt đầu",
-  "seo": "Shibari là gì, kinbaku là gì? Nghệ thuật trói dây Nhật Bản cho người mới",
+  "seo": "Shibari là gì, kinbaku là gì? Trói dây Nhật cho người mới",
   "excerpt": "Shibari là gì, khác kinbaku ra sao, cần chuẩn bị gì và trói thế nào cho an toàn. Hướng dẫn cho cặp đôi mới tò mò về nghệ thuật trói Nhật Bản.",
   "card": "Nghệ thuật trói Nhật Bản: đẹp mắt, nhiều cảm xúc, nhưng phải biết an toàn trước.",
   "cat": "BDSM",
   "date": "2026-12-11",
-  "modified": "2026-12-29",
+  "modified": "2027-01-02",
   "products": [
    "set-bdsm-10-mon",
    "bang-dinh-sm",
@@ -1426,14 +1473,122 @@
   "visual": false
  },
  {
+  "slug": "mua-sextoy-da-nang-ha-noi-tphcm",
+  "title": "Mua sextoy ở Đà Nẵng, Hà Nội, TP.HCM: giao hỏa tốc trong ngày, hộp kín",
+  "seo": "Mua sextoy ở Đà Nẵng, Hà Nội, TP.HCM uy tín, kín đáo",
+  "excerpt": "Mua sextoy ở Đà Nẵng, Hà Nội, TP.HCM sao cho kín đáo và nhanh? Toydi giao hỏa tốc trong ngày, hộp kín không tên sản phẩm, COD kiểm tra rồi trả.",
+  "card": "Ở Đà Nẵng, Hà Nội, TP.HCM? Đặt hôm nay, nhận trong ngày, hộp kín.",
+  "cat": "Về Toydi",
+  "date": "2026-12-11",
+  "modified": "2027-01-02",
+  "products": [
+   "trung-zung-whale",
+   "gay-zung-tai-tho",
+   "trung-tenga",
+   "gel-vanessa"
+  ],
+  "faq": [
+   [
+    "Toydi có giao hỏa tốc ở Đà Nẵng không?",
+    "Có. Toydi giao hỏa tốc trong ngày ở Hà Nội, TP.HCM và Đà Nẵng, từ 9h đến 21h. Một số sản phẩm có hỏa tốc ở Đà Nẵng tùy kho, Toydi sẽ báo khi xác nhận đơn."
+   ],
+   [
+    "Shipper có biết mình mua gì không?",
+    "Không. Hàng được đóng hộp carton kín, không ghi tên sản phẩm. Vận đơn ghi tên chung chung và không hiện trên app giao hàng."
+   ],
+   [
+    "Phí ship bao nhiêu?",
+    "Phí ship 35.000đ, miễn phí cho đơn từ 500.000đ. Giao tiêu chuẩn mất 1–2 ngày ở Hà Nội và 3–4 ngày ở các tỉnh khác."
+   ],
+   [
+    "Có được kiểm tra hàng trước khi trả tiền không?",
+    "Có. Nếu chọn COD, bạn được kiểm tra hàng rồi mới thanh toán."
+   ]
+  ],
+  "sources": [
+   [
+    "Chính sách giao hàng Toydi",
+    "https://toydi.vn/chinh-sach/index.html#giao-hang"
+   ],
+   [
+    "Cách đặt hàng trên Toydi",
+    "https://toydi.vn/cach-dat-hang/index.html"
+   ]
+  ],
+  "lede": "Mua sextoy ở Đà Nẵng, Hà Nội, TP.HCM sao cho kín đáo và nhanh? Toydi giao hỏa tốc trong ngày, hộp kín không tên sản phẩm, COD kiểm tra rồi trả.",
+  "visual": false
+ },
+ {
+  "slug": "mau-m-mau-s-la-gi",
+  "title": "Máu M là gì, máu S là gì? Nghĩa, dấu hiệu nhận biết và có bình thường không",
+  "seo": "Máu M là gì? Máu S là gì? Dấu hiệu người máu M",
+  "excerpt": "Máu M là gì, máu S là gì, người máu M là người thế nào? Giải nghĩa từ lóng, dấu hiệu nhận biết, khác dom/sub ra sao và bắt đầu thế nào cho an toàn.",
+  "card": "Thích bị “hành” hay thích “hành” người ấy? Giải mã máu M, máu S.",
+  "cat": "BDSM",
+  "date": "2026-12-11",
+  "modified": "2027-01-02",
+  "products": [
+   "roi-da",
+   "kep-ti-no-chuong",
+   "set-vong-co-va-tay",
+   "set-bdsm-10-mon"
+  ],
+  "faq": [
+   [
+    "Máu M là máu gì, nghĩa là gì?",
+    "Máu M không phải nhóm máu. Đây là từ lóng, chữ M viết tắt của masochist: người thấy hưng phấn khi nhận cảm giác đau nhẹ, bị trói, bị ra lệnh trong cuộc chơi có đồng thuận."
+   ],
+   [
+    "Người máu M là người như thế nào?",
+    "Là người thích vai nhận trong BDSM: thích bị tét mông, cắn nhẹ, kẹp, giữ chặt hoặc bị dẫn dắt. Ngoài đời họ có thể rất mạnh mẽ, máu M chỉ nói về sở thích trong phòng ngủ."
+   ],
+   [
+    "Máu S là gì?",
+    "Máu S (sadist) là người thích tạo ra cảm giác mạnh cho người ấy, như tét, kẹp, ra lệnh, trong giới hạn hai bên đã đồng ý."
+   ],
+   [
+    "Có máu M có phải là bệnh không?",
+    "Không. Nếu là sở thích giữa những người trưởng thành, có đồng thuận rõ ràng và không ai bị tổn hại ngoài ý muốn, thì đó là một sở thích tình dục bình thường như bao sở thích khác."
+   ],
+   [
+    "Một người có thể vừa máu M vừa máu S không?",
+    "Có. Người như vậy thường được gọi là switch, lúc thích nhận, lúc thích làm."
+   ],
+   [
+    "Làm sao biết mình có máu M hay máu S?",
+    "Để ý những gì làm bạn hứng thú khi tưởng tượng hoặc khi xem phim. Sau đó nói chuyện với người ấy và thử những điều nhẹ nhàng, có từ an toàn, rồi xem mình cảm thấy thế nào."
+   ],
+   [
+    "Máu M có nghĩa là phải chịu đau thật nhiều?",
+    "Không. Mỗi người có ngưỡng khác nhau. Có người chỉ thích một cái tét nhẹ, có người thích cảm giác mạnh hơn. Ngưỡng do chính người nhận quyết định."
+   ]
+  ],
+  "sources": [
+   [
+    "The Role of Consent in the Context of BDSM (PubMed)",
+    "https://pubmed.ncbi.nlm.nih.gov/31010393/"
+   ],
+   [
+    "BDSM: a biopsychosocial review (PMC)",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6525106/"
+   ],
+   [
+    "Kink culture practice brief (American Counseling Association)",
+    "https://www.counseling.org/docs/default-source/practice-briefs/acapb-kink-culture-2020.pdf"
+   ]
+  ],
+  "lede": "Máu M là gì, máu S là gì, người máu M là người thế nào? Giải nghĩa từ lóng, dấu hiệu nhận biết, khác dom/sub ra sao và bắt đầu thế nào cho an toàn.",
+  "visual": false
+ },
+ {
   "slug": "butt-plug-la-gi",
   "title": "Butt plug là gì? Các loại, cách chọn size và cách dùng an toàn cho người mới",
-  "seo": "Butt plug là gì? Các loại butt plug, chọn size và cách dùng an toàn",
+  "seo": "Butt plug là gì? Các loại, chọn size, cách dùng",
   "excerpt": "Butt plug là gì, có những loại nào, chọn size bao nhiêu cho lần đầu, dùng gel gì và cách vệ sinh. Hướng dẫn cửa sau an toàn từ Toydi.",
   "card": "Món cửa sau phổ biến nhất: chọn size nhỏ, đế loe, nhiều gel.",
   "cat": "Cửa sau",
   "date": "2026-12-11",
-  "modified": "2026-12-29",
+  "modified": "2027-01-02",
   "products": [
    "buttplug-trai-tim",
    "buttplug-5-nac",
@@ -1489,114 +1644,6 @@
   "visual": false
  },
  {
-  "slug": "mau-m-mau-s-la-gi",
-  "title": "Máu M là gì, máu S là gì? Nghĩa, dấu hiệu nhận biết và có bình thường không",
-  "seo": "Máu M là gì? Máu S là gì? Nghĩa và dấu hiệu nhận biết người máu M",
-  "excerpt": "Máu M là gì, máu S là gì, người máu M là người thế nào? Giải nghĩa từ lóng, dấu hiệu nhận biết, khác dom/sub ra sao, có bình thường không và bắt đầu thế nào cho an toàn.",
-  "card": "Thích bị “hành” hay thích “hành” người ấy? Giải mã máu M, máu S.",
-  "cat": "BDSM",
-  "date": "2026-12-11",
-  "modified": "2026-12-29",
-  "products": [
-   "roi-da",
-   "kep-ti-no-chuong",
-   "set-vong-co-va-tay",
-   "set-bdsm-10-mon"
-  ],
-  "faq": [
-   [
-    "Máu M là máu gì, nghĩa là gì?",
-    "Máu M không phải nhóm máu. Đây là từ lóng, chữ M viết tắt của masochist: người thấy hưng phấn khi nhận cảm giác đau nhẹ, bị trói, bị ra lệnh trong cuộc chơi có đồng thuận."
-   ],
-   [
-    "Người máu M là người như thế nào?",
-    "Là người thích vai nhận trong BDSM: thích bị tét mông, cắn nhẹ, kẹp, giữ chặt hoặc bị dẫn dắt. Ngoài đời họ có thể rất mạnh mẽ, máu M chỉ nói về sở thích trong phòng ngủ."
-   ],
-   [
-    "Máu S là gì?",
-    "Máu S (sadist) là người thích tạo ra cảm giác mạnh cho người ấy, như tét, kẹp, ra lệnh, trong giới hạn hai bên đã đồng ý."
-   ],
-   [
-    "Có máu M có phải là bệnh không?",
-    "Không. Nếu là sở thích giữa những người trưởng thành, có đồng thuận rõ ràng và không ai bị tổn hại ngoài ý muốn, thì đó là một sở thích tình dục bình thường như bao sở thích khác."
-   ],
-   [
-    "Một người có thể vừa máu M vừa máu S không?",
-    "Có. Người như vậy thường được gọi là switch, lúc thích nhận, lúc thích làm."
-   ],
-   [
-    "Làm sao biết mình có máu M hay máu S?",
-    "Để ý những gì làm bạn hứng thú khi tưởng tượng hoặc khi xem phim. Sau đó nói chuyện với người ấy và thử những điều nhẹ nhàng, có từ an toàn, rồi xem mình cảm thấy thế nào."
-   ],
-   [
-    "Máu M có nghĩa là phải chịu đau thật nhiều?",
-    "Không. Mỗi người có ngưỡng khác nhau. Có người chỉ thích một cái tét nhẹ, có người thích cảm giác mạnh hơn. Ngưỡng do chính người nhận quyết định."
-   ]
-  ],
-  "sources": [
-   [
-    "The Role of Consent in the Context of BDSM (PubMed)",
-    "https://pubmed.ncbi.nlm.nih.gov/31010393/"
-   ],
-   [
-    "BDSM: a biopsychosocial review (PMC)",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC6525106/"
-   ],
-   [
-    "Kink culture practice brief (American Counseling Association)",
-    "https://www.counseling.org/docs/default-source/practice-briefs/acapb-kink-culture-2020.pdf"
-   ]
-  ],
-  "lede": "Máu M là gì, máu S là gì, người máu M là người thế nào? Giải nghĩa từ lóng, dấu hiệu nhận biết, khác dom/sub ra sao, có bình thường không và bắt đầu thế nào cho an toàn.",
-  "visual": false
- },
- {
-  "slug": "mua-sextoy-da-nang-ha-noi-tphcm",
-  "title": "Mua sextoy ở Đà Nẵng, Hà Nội, TP.HCM: giao hỏa tốc trong ngày, hộp kín",
-  "seo": "Mua sextoy ở Đà Nẵng, Hà Nội, TP.HCM uy tín, giao hỏa tốc trong ngày",
-  "excerpt": "Mua sextoy ở Đà Nẵng, Hà Nội, TP.HCM sao cho kín đáo và nhanh? Toydi giao hỏa tốc trong ngày, hộp kín không tên sản phẩm, COD kiểm tra rồi trả.",
-  "card": "Ở Đà Nẵng, Hà Nội, TP.HCM? Đặt hôm nay, nhận trong ngày, hộp kín.",
-  "cat": "Về Toydi",
-  "date": "2026-12-11",
-  "modified": "2026-12-11",
-  "products": [
-   "trung-zung-whale",
-   "gay-zung-tai-tho",
-   "trung-tenga",
-   "gel-vanessa"
-  ],
-  "faq": [
-   [
-    "Toydi có giao hỏa tốc ở Đà Nẵng không?",
-    "Có. Toydi giao hỏa tốc trong ngày ở Hà Nội, TP.HCM và Đà Nẵng, từ 9h đến 21h. Một số sản phẩm có hỏa tốc ở Đà Nẵng tùy kho, Toydi sẽ báo khi xác nhận đơn."
-   ],
-   [
-    "Shipper có biết mình mua gì không?",
-    "Không. Hàng được đóng hộp carton kín, không ghi tên sản phẩm. Vận đơn ghi tên chung chung và không hiện trên app giao hàng."
-   ],
-   [
-    "Phí ship bao nhiêu?",
-    "Phí ship 35.000đ, miễn phí cho đơn từ 500.000đ. Giao tiêu chuẩn mất 1–2 ngày ở Hà Nội và 3–4 ngày ở các tỉnh khác."
-   ],
-   [
-    "Có được kiểm tra hàng trước khi trả tiền không?",
-    "Có. Nếu chọn COD, bạn được kiểm tra hàng rồi mới thanh toán."
-   ]
-  ],
-  "sources": [
-   [
-    "Chính sách giao hàng Toydi",
-    "https://toydi.vn/chinh-sach/index.html#giao-hang"
-   ],
-   [
-    "Cách đặt hàng trên Toydi",
-    "https://toydi.vn/cach-dat-hang/index.html"
-   ]
-  ],
-  "lede": "Mua sextoy ở Đà Nẵng, Hà Nội, TP.HCM sao cho kín đáo và nhanh? Toydi giao hỏa tốc trong ngày, hộp kín không tên sản phẩm, COD kiểm tra rồi trả.",
-  "visual": false
- },
- {
   "slug": "may-rung-tai-tho-la-gi",
   "title": "Máy rung tai thỏ là gì? Cách dùng và chọn loại hợp với nàng",
   "seo": "Máy rung tai thỏ là gì? Cách dùng, cách chọn cho nữ",
@@ -1643,53 +1690,6 @@
    ]
   ],
   "lede": "Máy rung tai thỏ là gì, vì sao được gọi là “huyền thoại” của đồ chơi cho nữ, cách dùng cho lần đầu và cách chọn giữa các loại tai thỏ ở Toydi.",
-  "visual": false
- },
- {
-  "slug": "vong-co-roi-cong-bdsm-cho-nguoi-moi",
-  "title": "Vòng cổ, roi da, còng tay: đồ chơi BDSM cho người mới bắt đầu",
-  "seo": "Vòng cổ BDSM, roi da, còng tay: chọn và dùng an toàn cho người mới",
-  "excerpt": "Vòng cổ BDSM, roi da, còng tay dùng để làm gì, chọn món nào trước và dùng sao cho an toàn. Hướng dẫn mua đồ BDSM đầu tiên cho cặp đôi.",
-  "card": "Ba món BDSM nhập môn: vòng cổ, roi, còng. Chọn sao, chơi sao?",
-  "cat": "BDSM",
-  "date": "2026-12-11",
-  "modified": "2026-12-11",
-  "products": [
-   "set-vong-co-va-tay",
-   "roi-da",
-   "cong-chu-x",
-   "set-vong-co-chan-tay",
-   "set-toan-than"
-  ],
-  "faq": [
-   [
-    "Đeo vòng cổ BDSM có nguy hiểm không?",
-    "Vòng cổ chỉ mang tính biểu tượng và để gắn dây dắt. Không bao giờ kéo mạnh hay siết vòng cổ quanh cổ, và luôn chừa đủ chỗ để luồn hai ngón tay."
-   ],
-   [
-    "Nên mua món BDSM nào đầu tiên?",
-    "Còng tay hoặc bịt mắt là dễ nhất. Sau đó tới roi và vòng cổ khi hai bạn đã quen với việc trao quyền cho nhau."
-   ],
-   [
-    "Tét roi vào đâu thì an toàn?",
-    "Vùng nhiều thịt như mông và đùi sau. Tránh thận, cột sống, xương cụt, đầu, cổ và mặt."
-   ],
-   [
-    "Còng tay bằng kim loại có nên dùng không?",
-    "Người mới nên chọn còng da hoặc còng vải có đệm. Còng kim loại dễ cấn vào xương cổ tay và gây tê."
-   ]
-  ],
-  "sources": [
-   [
-    "BDSM injuries and marks survey (PMC)",
-    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10236207"
-   ],
-   [
-    "Bondage Safety Flyer (Twisted Windows)",
-    "https://twistedwindows.squarespace.com/bondagesafety/flyers"
-   ]
-  ],
-  "lede": "Vòng cổ BDSM, roi da, còng tay dùng để làm gì, chọn món nào trước và dùng sao cho an toàn. Hướng dẫn mua đồ BDSM đầu tiên cho cặp đôi.",
   "visual": false
  },
  {
@@ -1744,14 +1744,14 @@
  },
  {
   "slug": "duong-vat-gia-la-gi",
-  "title": "Dương vật giả là gì? Loại có rung, có dây đeo và cách chọn cho người mới",
-  "seo": "Dương vật giả: loại có rung, có dây đeo, cách chọn",
-  "excerpt": "Dương vật giả (dildo) là gì, khác máy rung thế nào, nên chọn loại thường, loại có rung, rung thụt hay có dây đeo. Cách chọn kích thước, chất liệu, cách dùng lần đầu và vệ sinh.",
-  "lede": "Dương vật giả (dildo) là gì, khác máy rung thế nào, nên chọn loại thường, loại có rung, rung thụt hay có dây đeo. Cách chọn kích thước, chất liệu, cách dùng lần đầu và vệ sinh.",
+  "title": "Các loại dương vật giả: loại thường, có rung, rung thụt và có dây đeo",
+  "seo": "Các loại dương vật giả: có rung, rung thụt, dây đeo",
+  "excerpt": "Các loại dương vật giả: loại thường, có rung, rung thụt và có dây đeo (strap-on). Mỗi loại hợp với ai, cách chọn size, chất liệu và dùng lần đầu.",
+  "lede": "Các loại dương vật giả: loại thường, có rung, rung thụt và có dây đeo (strap-on). Mỗi loại hợp với ai, cách chọn size, chất liệu và dùng lần đầu.",
   "card": "Dương vật giả (dildo) là gì, khác máy rung thế nào, nên chọn loại thường, loại có rung, rung thụt hay có dây đeo. Cách chọn kích thước, chất liệu, cách dùng lần đầu và vệ sinh.",
   "cat": "Cho nàng",
   "date": "2026-12-08",
-  "modified": "2026-12-08",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "dildo-trong-suot",
@@ -1841,12 +1841,12 @@
   "slug": "may-rung-la-gi",
   "title": "Máy rung là gì? 8 loại máy rung tình yêu và cách chọn đúng loại",
   "seo": "Máy rung cho nữ là gì? 8 loại máy rung tình yêu và bảng giá",
-  "excerpt": "Máy rung tình yêu là gì, khác máy rung massage thế nào, và 8 loại phổ biến: bullet, trứng rung, gậy điểm G, tai thỏ, chày rung, sóng hút, rung thụt, máy rung đeo. Mỗi loại hợp với ai.",
-  "lede": "Máy rung tình yêu là gì, khác máy rung massage thế nào, và 8 loại phổ biến: bullet, trứng rung, gậy điểm G, tai thỏ, chày rung, sóng hút, rung thụt, máy rung đeo. Mỗi loại hợp với ai.",
+  "excerpt": "Máy rung tình yêu là gì, khác máy massage ra sao. 8 loại phổ biến: bullet, trứng rung, điểm G, tai thỏ, chày rung, sóng hút, rung thụt, máy đeo.",
+  "lede": "Máy rung tình yêu là gì, khác máy massage ra sao. 8 loại phổ biến: bullet, trứng rung, điểm G, tai thỏ, chày rung, sóng hút, rung thụt, máy đeo.",
   "card": "Máy rung tình yêu là gì, khác máy rung massage thế nào, và 8 loại phổ biến: bullet, trứng rung, gậy điểm G, tai thỏ, chày rung, sóng hút, rung thụt, máy rung đeo. Mỗi loại hợp với ai.",
   "cat": "Nhập môn",
   "date": "2026-12-08",
-  "modified": "2026-12-18",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "gay-zung-bullet",
@@ -1950,12 +1950,12 @@
   "slug": "do-choi-nguoi-lon-cho-nam",
   "title": "Đồ chơi người lớn cho nam: 10 món theo nhu cầu và ngân sách",
   "seo": "Đồ chơi người lớn cho nam: 10 món theo nhu cầu",
-  "excerpt": "Đồ chơi người lớn cho nam gồm những gì: cốc thủ dâm, trứng Tenga, cốc rung tự làm ấm, vòng đeo, máy rung điểm P. 10 món tại Toydi chia theo nhu cầu và ngân sách, kèm lưu ý vệ sinh.",
-  "lede": "Đồ chơi người lớn cho nam gồm những gì: cốc thủ dâm, trứng Tenga, cốc rung tự làm ấm, vòng đeo, máy rung điểm P. 10 món tại Toydi chia theo nhu cầu và ngân sách, kèm lưu ý vệ sinh.",
+  "excerpt": "Đồ chơi người lớn cho nam: cốc thủ dâm, trứng Tenga, cốc tự làm ấm, vòng đeo, máy rung điểm P. 10 món chia theo nhu cầu, ngân sách, kèm lưu ý vệ sinh.",
+  "lede": "Đồ chơi người lớn cho nam: cốc thủ dâm, trứng Tenga, cốc tự làm ấm, vòng đeo, máy rung điểm P. 10 món chia theo nhu cầu, ngân sách, kèm lưu ý vệ sinh.",
   "card": "Đồ chơi người lớn cho nam gồm những gì: cốc thủ dâm, trứng Tenga, cốc rung tự làm ấm, vòng đeo, máy rung điểm P. 10 món tại Toydi chia theo nhu cầu và ngân sách, kèm lưu ý vệ sinh.",
   "cat": "Cho chàng",
   "date": "2026-12-08",
-  "modified": "2026-12-08",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "trung-tenga",
@@ -2009,12 +2009,12 @@
   "slug": "qua-noel-cho-nguoi-yeu-nu",
   "title": "Quà Noel cho người yêu nữ: 8 món quà 18+ khiến nàng nhớ mãi",
   "seo": "Quà Noel cho người yêu nữ: 8 món quà 18+ tinh tế",
-  "excerpt": "Noel tặng gì cho người yêu nữ ngoài nến thơm và gấu bông? 8 món quà 18+ tinh tế tại Toydi, từ máy rung tự làm ấm cho mùa lạnh tới đồ chơi điều khiển qua app cho cặp yêu xa, kèm cách tặng khéo.",
-  "lede": "Noel tặng gì cho người yêu nữ ngoài nến thơm và gấu bông? 8 món quà 18+ tinh tế tại Toydi, từ máy rung tự làm ấm cho mùa lạnh tới đồ chơi điều khiển qua app cho cặp yêu xa, kèm cách tặng khéo.",
+  "excerpt": "Noel tặng gì cho người yêu nữ ngoài nến thơm, gấu bông? 8 món quà 18+ tinh tế, từ máy rung tự làm ấm tới đồ điều khiển qua app, kèm cách tặng khéo.",
+  "lede": "Noel tặng gì cho người yêu nữ ngoài nến thơm, gấu bông? 8 món quà 18+ tinh tế, từ máy rung tự làm ấm tới đồ điều khiển qua app, kèm cách tặng khéo.",
   "card": "Noel tặng gì cho người yêu nữ ngoài nến thơm và gấu bông? 8 món quà 18+ tinh tế tại Toydi, từ máy rung tự làm ấm cho mùa lạnh tới đồ chơi điều khiển qua app cho cặp yêu xa, kèm cách tặng khéo.",
   "cat": "Cặp đôi",
   "date": "2026-12-08",
-  "modified": "2026-12-08",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "tai-tho-heat",
@@ -2062,12 +2062,12 @@
   "slug": "qua-noel-cho-nguoi-yeu-nam",
   "title": "Quà Noel cho người yêu nam: 7 món quà 18+ chàng không ngờ tới",
   "seo": "Quà Noel cho người yêu nam: 7 món quà 18+ bất ngờ",
-  "excerpt": "Noel tặng gì cho người yêu nam ngoài ví, áo len và nước hoa? 7 món quà 18+ tại Toydi, từ cốc tự làm ấm 42°C cho mùa đông tới vòng rung để nàng giữ remote, kèm cách tặng khéo.",
-  "lede": "Noel tặng gì cho người yêu nam ngoài ví, áo len và nước hoa? 7 món quà 18+ tại Toydi, từ cốc tự làm ấm 42°C cho mùa đông tới vòng rung để nàng giữ remote, kèm cách tặng khéo.",
+  "excerpt": "Noel tặng gì cho người yêu nam ngoài ví, áo len? 7 món quà 18+ tại Toydi, từ cốc tự làm ấm 42°C tới vòng rung để nàng giữ remote, kèm cách tặng khéo.",
+  "lede": "Noel tặng gì cho người yêu nam ngoài ví, áo len? 7 món quà 18+ tại Toydi, từ cốc tự làm ấm 42°C tới vòng rung để nàng giữ remote, kèm cách tặng khéo.",
   "card": "Noel tặng gì cho người yêu nam ngoài ví, áo len và nước hoa? 7 món quà 18+ tại Toydi, từ cốc tự làm ấm 42°C cho mùa đông tới vòng rung để nàng giữ remote, kèm cách tặng khéo.",
   "cat": "Cặp đôi",
   "date": "2026-12-08",
-  "modified": "2026-12-08",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "coc-otouch",
@@ -2124,7 +2124,7 @@
   "card": "Quà Noel cho người yêu không cần đắt. 10 món quà 18+ dưới 400K tại Toydi cho nàng, cho chàng và cho cả hai, kèm 3 gói quà ghép sẵn vừa đủ mức miễn phí ship.",
   "cat": "Cặp đôi",
   "date": "2026-12-08",
-  "modified": "2026-12-08",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "son-zung",
@@ -2217,7 +2217,7 @@
   "card": "Ngân sách dưới 300K vẫn mua được đồ chơi tình dục tử tế. 12 món tại Toydi cho nàng, cho chàng, cho cửa sau và cho cặp đôi, kèm 3 combo đủ mức miễn phí ship.",
   "cat": "Nhập môn",
   "date": "2026-12-05",
-  "modified": "2026-12-05",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "gay-zung-bullet",
@@ -2262,12 +2262,12 @@
   "slug": "trung-rung-ca-voi",
   "title": "Trứng rung cá voi Whale: review, cách dùng và giá 525K",
   "seo": "Trứng rung cá voi: review, cách dùng, giá",
-  "excerpt": "Review trứng rung cá voi Whale tại Toydi: điều khiển qua app, 10 chế độ rung và 10 chế độ sốc điện nhẹ. Cách dùng, lưu ý an toàn khi dùng sốc điện, giá 525K và lựa chọn thay thế.",
-  "lede": "Review trứng rung cá voi Whale tại Toydi: điều khiển qua app, 10 chế độ rung và 10 chế độ sốc điện nhẹ. Cách dùng, lưu ý an toàn khi dùng sốc điện, giá 525K và lựa chọn thay thế.",
+  "excerpt": "Review trứng rung cá voi Whale: điều khiển qua app, 10 chế độ rung, 10 chế độ sốc điện nhẹ. Cách dùng, lưu ý an toàn khi dùng sốc điện và giá 525K.",
+  "lede": "Review trứng rung cá voi Whale: điều khiển qua app, 10 chế độ rung, 10 chế độ sốc điện nhẹ. Cách dùng, lưu ý an toàn khi dùng sốc điện và giá 525K.",
   "card": "Review trứng rung cá voi Whale tại Toydi: điều khiển qua app, 10 chế độ rung và 10 chế độ sốc điện nhẹ. Cách dùng, lưu ý an toàn khi dùng sốc điện, giá 525K và lựa chọn thay thế.",
   "cat": "Cặp đôi",
   "date": "2026-12-05",
-  "modified": "2026-12-05",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "trung-zung-whale",
@@ -2799,7 +2799,7 @@
   "card": "Ham muốn chênh lệch giữa hai người là chuyện rất thường gặp. Hiểu ham muốn tự phát và đáp ứng, điều gì làm tắt ham muốn và cách hai người dung hòa.",
   "cat": "Cặp đôi",
   "date": "2026-11-28",
-  "modified": "2026-11-28",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "trung-zung-lilo-dieu-khien",
@@ -2888,7 +2888,7 @@
   "card": "Khô hạn âm đạo do nội tiết, thuốc tránh thai, stress, cho con bú hay mãn kinh. Cách tự chăm sóc, chọn gel bôi trơn phù hợp và khi nào nên đi khám.",
   "cat": "Sức khỏe",
   "date": "2026-11-28",
-  "modified": "2026-11-28",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "gel-sagami",
@@ -2973,7 +2973,7 @@
   "card": "Cách nói chuyện “chuyện ấy” với người yêu: nói về mong muốn, giới hạn, lời khen và góp ý không làm tổn thương, kèm câu mẫu tiếng Việt dùng được ngay.",
   "cat": "Cặp đôi",
   "date": "2026-11-28",
-  "modified": "2026-11-28",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "gel-vanessa",
@@ -3095,7 +3095,7 @@
   "card": "Giữ lửa khi yêu lâu: vì sao ham muốn giảm theo thời gian, ham muốn đáp ứng theo Emily Nagoski, nghiên cứu về điều mới lạ và cách lên lịch hẹn cùng nhau.",
   "cat": "Cặp đôi",
   "date": "2026-11-28",
-  "modified": "2026-11-28",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "vong-rung-erocome",
@@ -3508,7 +3508,7 @@
   "card": "Vệ sinh sextoy đúng cách theo từng chất liệu: rửa bằng xà phòng dịu, khi nào được đun sôi, vì sao không ngâm đồ có pin và vì sao luôn bọc bao khi dùng chung.",
   "cat": "Chăm sóc",
   "date": "2026-11-28",
-  "modified": "2026-11-28",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "sagami-0-02",
@@ -3647,7 +3647,7 @@
   "card": "Mua sextoy ở đâu uy tín, kín đáo tại Việt Nam? 6 tiêu chí chọn shop đồ chơi người lớn: giá niêm yết, chất liệu, giao kín, bảo hành, tư vấn và video thật.",
   "cat": "Về Toydi",
   "date": "2026-11-21",
-  "modified": "2026-11-21",
+  "modified": "2027-01-02",
   "visual": true,
   "products": [
    "but-zung-mini",
@@ -3715,13 +3715,13 @@
  {
   "slug": "do-choi-yeu-xa-dieu-khien-qua-app",
   "title": "Trứng rung điều khiển từ xa bằng điện thoại: chọn và chơi cho cặp đôi yêu xa",
-  "seo": "Sextoy không dây điều khiển qua điện thoại, Bluetooth cho cặp yêu xa",
-  "excerpt": "Trứng rung điều khiển từ xa bằng điện thoại và các sextoy kết nối app giúp cặp đôi yêu xa vẫn \"chạm\" được nhau. Cách chọn, Bluetooth khác điều khiển qua mạng thế nào, cách chơi và lưu ý bảo mật.",
-  "lede": "Trứng rung điều khiển từ xa bằng điện thoại và các sextoy kết nối app giúp cặp đôi yêu xa vẫn “chạm” được nhau. Cách chọn, Bluetooth khác điều khiển qua mạng thế nào, cách chơi và lưu ý bảo mật.",
+  "seo": "Sextoy điều khiển qua app, Bluetooth cho cặp yêu xa",
+  "excerpt": "Sextoy điều khiển qua app giúp cặp yêu xa vẫn “chạm” được nhau. Bluetooth khác điều khiển qua mạng thế nào, cách chọn, cách chơi và lưu ý bảo mật.",
+  "lede": "Sextoy điều khiển qua app giúp cặp yêu xa vẫn “chạm” được nhau. Bluetooth khác điều khiển qua mạng thế nào, cách chọn, cách chơi và lưu ý bảo mật.",
   "card": "Trứng rung điều khiển từ xa bằng điện thoại và các sextoy kết nối app giúp cặp đôi yêu xa vẫn “chạm” được nhau. Cách chọn, Bluetooth khác điều khiển qua mạng thế nào, cách chơi và lưu ý bảo mật.",
   "cat": "Cặp đôi",
   "date": "2026-11-21",
-  "modified": "2026-12-18",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "thien-nga-swan",
@@ -3880,14 +3880,14 @@
  },
  {
   "slug": "bdsm-nhe-cho-nguoi-moi",
-  "title": "BDSM là gì? Hướng dẫn chơi BDSM nhẹ an toàn cho người mới",
-  "seo": "BDSM là gì? Cách chơi BDSM nhẹ an toàn cho người mới",
-  "excerpt": "BDSM là gì, vì sao đồng thuận và safeword là cốt lõi. Hướng dẫn chơi BDSM nhẹ cho người mới với bịt mắt, còng mềm, quy tắc trói an toàn và aftercare.",
-  "lede": "BDSM là gì, vì sao đồng thuận và safeword là cốt lõi. Hướng dẫn chơi BDSM nhẹ cho người mới với bịt mắt, còng mềm, quy tắc trói an toàn và aftercare.",
+  "title": "BDSM nhẹ cho người mới: hướng dẫn chơi an toàn, đồng thuận",
+  "seo": "BDSM nhẹ cho người mới: cách chơi an toàn, đồng thuận",
+  "excerpt": "Cách chơi BDSM nhẹ cho người mới: đồng thuận, safeword, bịt mắt, còng mềm, quy tắc trói an toàn và aftercare. Bắt đầu chậm, an toàn cho cả hai.",
+  "lede": "Cách chơi BDSM nhẹ cho người mới: đồng thuận, safeword, bịt mắt, còng mềm, quy tắc trói an toàn và aftercare. Bắt đầu chậm, an toàn cho cả hai.",
   "card": "BDSM là gì, vì sao đồng thuận và safeword là cốt lõi. Hướng dẫn chơi BDSM nhẹ cho người mới với bịt mắt, còng mềm, quy tắc trói an toàn và aftercare.",
   "cat": "BDSM",
   "date": "2026-11-21",
-  "modified": "2026-11-21",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "set-bdsm-10-mon",
@@ -3962,12 +3962,13 @@
   "card": "Bao cao su 0.01, 0.02 làm từ polyurethane: mỏng vậy có dễ rách, có an toàn không, khác latex thế nào và hợp với ai. So sánh Sagami 0.01, 0.02 với Okamoto 0.01.",
   "cat": "Bao cao su",
   "date": "2026-11-21",
-  "modified": "2026-11-21",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "sagami-0-01",
    "okamoto-0-01-l",
-   "sagami-0-02"
+   "sagami-0-02",
+   "sagami-0-02-l"
   ],
   "faq": [
    [
@@ -3977,12 +3978,24 @@
    [
     "Bao cao su siêu mỏng có hợp với người dị ứng latex không?",
     "Các dòng 0.01, 0.02 của Nhật thường làm từ polyurethane thay vì latex, nên là lựa chọn cho người dị ứng latex."
+   ],
+   [
+    "Bao 0.01 có dùng được với gel gốc dầu không?",
+    "Bao polyurethane không bị dầu làm hỏng như latex. Dù vậy gel gốc nước vẫn dễ rửa và an toàn nhất, nhất là khi dùng cùng đồ chơi."
+   ],
+   [
+    "Nên chọn 0.01 hay 0.02?",
+    "0.01 mỏng nhất, hợp dịp đặc biệt. 0.02 cảm giác gần như vậy nhưng giá mềm hơn nhiều, hợp dùng thường xuyên."
    ]
   ],
   "sources": [
    [
     "CDC – Condom Use: An Overview",
     "https://www.cdc.gov/condom-use"
+   ],
+   [
+    "Cochrane – Non-latex versus latex male condoms for contraception",
+    "https://www.cochranelibrary.com/cdsr/doi/10.1002/14651858.CD003550.pub2/full"
    ]
   ]
  },
@@ -4261,16 +4274,17 @@
   "title": "Điểm P là gì? Cách khám phá tuyến tiền liệt an toàn cho nam",
   "seo": "Điểm P là gì? Cách kích thích điểm P an toàn cho nam",
   "excerpt": "Điểm P (tuyến tiền liệt) là \"điểm G của nam\". Điểm P ở đâu, cách kích thích an toàn cho người mới và đồ chơi massage điểm P có đế chặn.",
-  "lede": "Điểm P (tuyến tiền liệt) là “điểm G của nam”. Điểm P ở đâu, cách kích thích an toàn cho người mới và đồ chơi massage điểm P có đế chặn.",
+  "lede": "Điểm P (tuyến tiền liệt) là \"điểm G của nam\". Điểm P ở đâu, cách kích thích an toàn cho người mới và đồ chơi massage điểm P có đế chặn.",
   "card": "Điểm P (tuyến tiền liệt) là “điểm G của nam”. Điểm P ở đâu, cách kích thích an toàn cho người mới và đồ chơi massage điểm P có đế chặn.",
   "cat": "Cho chàng",
   "date": "2026-11-21",
-  "modified": "2026-11-21",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "may-zung-aaron",
-   "set-4-buttplug",
-   "buttplug-zung-3-nac"
+   "buttplug-5-nac",
+   "buttplug-zung-3-nac",
+   "buttplug-trai-tim"
   ],
   "faq": [
    [
@@ -4280,6 +4294,14 @@
    [
     "Thích kích thích điểm P có liên quan đến xu hướng tính dục không?",
     "Không. Thích điểm P không nói lên điều gì về xu hướng tính dục của bạn. Đây chỉ là một vùng nhạy cảm của cơ thể."
+   ],
+   [
+    "Kích thích điểm P có đau không?",
+    "Không nên đau. Dùng nhiều gel, đi thật chậm và dừng lại ngay khi thấy đau. Có thể bắt đầu từ bên ngoài qua vùng đáy chậu."
+   ],
+   [
+    "Người mới nên dùng đồ chơi điểm P nào?",
+    "Bắt đầu với butt plug nhỏ có đế chặn, như Butt plug 5 nấc hoặc Butt plug trái tim, rồi mới lên món có rung."
    ]
   ],
   "sources": [
@@ -4302,12 +4324,13 @@
   "card": "Gợi ý quà tặng người yêu 18+: chọn đồ chơi người lớn theo kiểu người ấy và theo ngân sách dưới 300K, 300–600K, trên 600K, kèm cách gói quà kín đáo.",
   "cat": "Quà tặng",
   "date": "2026-11-21",
-  "modified": "2026-11-21",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "but-zung-pencil",
    "son-zung",
-   "vong-rung-erocome"
+   "trung-zung-lilo-dieu-khien",
+   "thien-nga-swan"
   ],
   "faq": [
    [
@@ -4317,6 +4340,14 @@
    [
     "Quà 18+ cho người yêu kín đáo nên chọn gì?",
     "Chọn món trông như phụ kiện bình thường, như Son rung giống thỏi son hay Bút rung Pencil giống cây bút."
+   ],
+   [
+    "Quà 18+ cho cả hai nên chọn gì?",
+    "Món có remote hoặc chơi qua app như trứng rung Lilo hay máy rung Swan: một người dùng, người kia điều khiển, cả hai cùng vui."
+   ],
+   [
+    "Tặng quà 18+ có cần gói riêng không?",
+    "Toydi giao hộp carton trơn, không tên sản phẩm. Nếu muốn, bạn tự gói thêm và kèm một tấm thiệp viết tay."
    ]
   ],
   "sources": []
@@ -4358,13 +4389,13 @@
  {
   "slug": "cach-ve-sinh-bao-quan-sextoy",
   "title": "Cách vệ sinh và bảo quản sextoy để pin, mô-tơ bền lâu",
-  "seo": "Cách vệ sinh, bảo quản sextoy để bền lâu",
-  "excerpt": "Cách vệ sinh sextoy theo chất liệu, sạc pin đúng, chọn gel phù hợp và cất đồ chơi người lớn đúng chỗ để máy rung, mô-tơ bền lâu, sạch sẽ.",
-  "lede": "Cách vệ sinh sextoy theo chất liệu, sạc pin đúng, chọn gel phù hợp và cất đồ chơi người lớn đúng chỗ để máy rung, mô-tơ bền lâu, sạch sẽ.",
+  "seo": "Bảo quản sextoy bền lâu: sạc pin, cất giữ, chọn gel",
+  "excerpt": "Cách bảo quản sextoy để pin, mô-tơ bền lâu: rửa nhanh sau mỗi lần dùng, sạc pin đúng, cất túi riêng, chọn gel hợp chất liệu và khi nào nên thay món mới.",
+  "lede": "Cách bảo quản sextoy để pin, mô-tơ bền lâu: rửa nhanh sau mỗi lần dùng, sạc pin đúng, cất túi riêng, chọn gel hợp chất liệu và khi nào nên thay món mới.",
   "card": "Cách vệ sinh sextoy theo chất liệu, sạc pin đúng, chọn gel phù hợp và cất đồ chơi người lớn đúng chỗ để máy rung, mô-tơ bền lâu, sạch sẽ.",
   "cat": "Chăm sóc",
   "date": "2026-11-21",
-  "modified": "2026-11-21",
+  "modified": "2027-01-02",
   "visual": true,
   "products": [
    "gay-zung-tai-tho",
@@ -4462,9 +4493,13 @@
   "card": "Mua sextoy online có lộ không? Toydi đóng gói hộp carton trơn, vận đơn ghi tên chung chung, giao Hà Nội 1–2 ngày, toàn quốc 3–4 ngày, COD hoặc chuyển khoản.",
   "cat": "Về Toydi",
   "date": "2026-11-21",
-  "modified": "2026-11-21",
+  "modified": "2027-01-02",
   "visual": false,
-  "products": [],
+  "products": [
+   "son-zung",
+   "co-zung",
+   "gel-vanessa"
+  ],
   "faq": [
    [
     "Shipper có biết mình mua sextoy không?",
@@ -4473,6 +4508,14 @@
    [
     "Phí ship đồ chơi người lớn của Toydi là bao nhiêu?",
     "Ship 35.000đ, miễn phí cho đơn từ 500.000đ. Hỏa tốc trong ngày ở Hà Nội, TP.HCM và Đà Nẵng khoảng 20.000–100.000đ tùy địa chỉ."
+   ],
+   [
+    "Chuyển khoản có hiện tên sản phẩm trên sao kê không?",
+    "Không. Nội dung chuyển khoản chỉ là mã đơn dạng TOYDI…, không có tên hay loại sản phẩm."
+   ],
+   [
+    "Nhận hàng COD có được mở ra xem không?",
+    "Có. Bạn được kiểm tra hàng trước khi trả tiền, và được đổi 1–1 trong 14 ngày nếu sản phẩm lỗi do nhà sản xuất."
    ]
   ],
   "sources": []
@@ -4586,7 +4629,7 @@
   "card": "Lâu không quan hệ, quay lại bị đau hoặc rát: nguyên nhân thường gặp (chưa đủ hưng phấn, căng thẳng, khô), nên làm gì và khi nào cần đi khám phụ khoa.",
   "cat": "Cơ thể",
   "date": "2026-11-21",
-  "modified": "2026-11-21",
+  "modified": "2027-01-02",
   "visual": false,
   "products": [
    "but-zung-mini",

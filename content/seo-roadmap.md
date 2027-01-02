@@ -52,3 +52,10 @@ Viết mới: chay-rung-la-gi (chày rung mini 15 · 9,6), may-dildo-la-gi (máy
 Tối ưu: mau-m-mau-s-la-gi (cụm "máu m là gì" ~100 · 10–11), butt-plug-la-gi (100 · 10), coc-thu-dam-cho-nguoi-moi (bảng các loại), shibari-la-gi (+kinbaku 30 · 5–6), trung-tenga-la-gi (+các dòng Tenga, tenga 58 · 8,8).
 Ảnh bìa 5 bài mới đang dùng ảnh sản phẩm tạm, thay bằng ảnh stock khi có trình duyệt.
 Kế tiếp: Quà 8/3 cho nàng (đăng đầu tháng 2); bài Tết về nhà cất giấu / mang sextoy đi xa (trước 6/2/2027, tránh trùng 2 bài cũ). Kiểm tra lại thứ hạng khoảng 12/1.
+
+## Rà soát SEO 02/01/2027
+- Sửa 33 tiêu đề dài (≤65 ký tự gồm "| Toydi"), 20 mô tả dài (≤160).
+- Chống trùng từ khóa: bdsm-nhe (đổi H1/tiêu đề), duong-vat-gia-la-gi → "Các loại dương vật giả", cach-ve-sinh-bao-quan → tập trung bảo quản; thêm link chéo.
+- Link nội bộ cho 5 bài mồ côi + 12 bài ít link; bài Noel link sang Valentine.
+- Bổ sung nội dung 6 bài mỏng: toydi-dong-goi-kin-the-nao, bao-cao-su-sieu-mong, qua-tang-nguoi-yeu, diem-p-la-gi, cach-ve-sinh-bao-quan (khối chữ), mua-sextoy-o-dau-uy-tin (khối chữ).
+- Còn lại: 6 tiêu đề 67–69 ký tự, 2 mô tả 166 ký tự (chấp nhận được).

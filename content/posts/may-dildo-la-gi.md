@@ -1,8 +1,8 @@
 ---
 slug: may-dildo-la-gi
 title: "Máy dildo (dương vật giả tự thụt) là gì? Có nên mua, dùng thế nào cho an toàn"
-seo: "Máy dildo là gì? Dương vật giả tự thụt có nên mua và cách dùng an toàn"
-excerpt: "Máy dildo là dương vật giả có motor tự thụt ra vào, nhiều loại còn rung và làm ấm. Bài viết giải thích máy dildo là gì, khác dildo thường và máy rung thụt ra sao, chọn size, cách dùng và vệ sinh an toàn."
+seo: "Máy dildo là gì? Dương vật giả tự thụt có nên mua?"
+excerpt: "Máy dildo là dương vật giả có motor tự thụt, nhiều loại còn rung và làm ấm. Khác dildo thường, máy rung thụt ra sao, cách chọn size, dùng và vệ sinh."
 card: "Dương vật giả tự chuyển động: rảnh tay, cảm giác gần thật. Cần biết chọn size và dùng đúng."
 cat: Cho nàng
 date: 2026-12-29

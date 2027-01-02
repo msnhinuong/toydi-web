@@ -1,7 +1,7 @@
 ---
 slug: khong-nen-tu-che-sextoy
 title: "Vì sao không nên tự chế sextoy tại nhà? 6 rủi ro bác sĩ cảnh báo"
-seo: "Có nên tự chế sextoy tại nhà? 6 rủi ro và lựa chọn an toàn giá rẻ"
+seo: "Có nên tự chế sextoy? 6 rủi ro và lựa chọn an toàn"
 excerpt: "Tự chế sextoy từ rau củ, chai lọ, máy hút bụi có thể khiến bạn vào phòng cấp cứu. 6 rủi ro theo dữ liệu y khoa và gợi ý món an toàn chỉ từ 85.000đ."
 card: "Rau củ, chai lọ, đồ gia dụng: vì sao đồ chơi “tự chế” hay đưa người vào viện."
 cat: Chăm sóc
@@ -76,3 +76,5 @@ Tự gắn động cơ, pin, dây điện vào đồ chơi có thể gây bỏng
 | [Gậy rung Bullet](sp:gay-zung-bullet) | 265.000đ | Bàn chải điện, máy mát xa gia dụng |
 
 Xem thêm [đồ chơi tình dục dưới 300K](post:do-choi-tinh-duc-duoi-300k) và [chất liệu sextoy an toàn](post:chat-lieu-sextoy-an-toan).
+
+Còn nhiều hiểu lầm khác về sextoy, xem [Hiểu lầm về sextoy: 5 lời đồn và điều nghiên cứu thật sự nói](post:hieu-lam-ve-sextoy).

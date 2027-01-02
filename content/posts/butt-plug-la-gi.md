@@ -1,7 +1,7 @@
 ---
 slug: butt-plug-la-gi
 title: "Butt plug là gì? Các loại, cách chọn size và cách dùng an toàn cho người mới"
-seo: "Butt plug là gì? Các loại butt plug, chọn size và cách dùng an toàn"
+seo: "Butt plug là gì? Các loại, chọn size, cách dùng"
 excerpt: "Butt plug là gì, có những loại nào, chọn size bao nhiêu cho lần đầu, dùng gel gì và cách vệ sinh. Hướng dẫn cửa sau an toàn từ Toydi."
 card: "Món cửa sau phổ biến nhất: chọn size nhỏ, đế loe, nhiều gel."
 cat: Cửa sau

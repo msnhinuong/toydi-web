@@ -1,8 +1,8 @@
 ---
 slug: rimming-la-gi
 title: "Rimming (rimjob) là gì? Hướng dẫn cho người mới: vệ sinh, an toàn và cách làm"
-seo: "Rimming (rimjob) là gì? Cách vệ sinh, an toàn và mẹo cho người mới"
-excerpt: "Rimming hay rimjob là kích thích vùng hậu môn bằng miệng. Bài viết giải thích vì sao nhiều người thích, rủi ro lây bệnh, cách vệ sinh, dùng tấm chắn miệng và mẹo cho người mới."
+seo: "Rimming (rimjob) là gì? Vệ sinh và an toàn cho người mới"
+excerpt: "Rimming (rimjob) là kích thích vùng hậu môn bằng miệng. Vì sao nhiều người thích, rủi ro lây bệnh, cách vệ sinh, tấm chắn miệng và mẹo cho người mới."
 card: "Vùng “cửa sau” có rất nhiều đầu dây thần kinh. Muốn thử rimming thì vệ sinh và an toàn phải đi trước."
 cat: Cửa sau
 date: 2026-12-21

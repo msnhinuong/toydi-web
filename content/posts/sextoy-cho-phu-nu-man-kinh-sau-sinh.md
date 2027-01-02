@@ -1,7 +1,7 @@
 ---
 slug: sextoy-cho-phu-nu-man-kinh-sau-sinh
 title: "Sextoy cho phụ nữ sau sinh và tuổi mãn kinh: chọn món êm, dùng thế nào"
-seo: "Sextoy cho phụ nữ sau sinh, tuổi mãn kinh: khô rát, đau khi quan hệ và cách chọn"
+seo: "Sextoy cho phụ nữ sau sinh, mãn kinh: khô rát, đau"
 excerpt: "Sau sinh và tuổi mãn kinh, nhiều chị em bị khô, rát, giảm ham muốn. Bao lâu sau sinh nên quan hệ lại, gel nào hợp, sextoy nào êm và khi nào cần đi khám."
 card: "Khô, rát, khó lên đỉnh sau sinh hay khi mãn kinh: không phải hết thời, chỉ cần đổi cách."
 cat: Sức khỏe

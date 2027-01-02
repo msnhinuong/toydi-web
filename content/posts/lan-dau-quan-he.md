@@ -1,8 +1,8 @@
 ---
 slug: lan-dau-quan-he
 title: "Lần đầu quan hệ cần lưu ý gì? Chuẩn bị, có đau, có chảy máu không và chăm sóc sau đó"
-seo: "Lần đầu quan hệ cần lưu ý gì? Có đau, có chảy máu không và cách chuẩn bị"
-excerpt: "Hướng dẫn lần đầu quan hệ cho người trưởng thành: khi nào là sẵn sàng, chuẩn bị bao cao su và gel, lần đầu có đau, có chảy máu không, sự thật về màng trinh, tư thế dễ và cần làm gì sau khi quan hệ."
+seo: "Lần đầu quan hệ cần lưu ý gì? Có đau, chảy máu không"
+excerpt: "Lần đầu quan hệ: khi nào là sẵn sàng, chuẩn bị bao cao su và gel, có đau, có chảy máu không, sự thật về màng trinh, tư thế dễ và cần làm gì sau đó."
 card: "Không có chuẩn mực nào cho lần đầu. Chỉ cần sẵn sàng, an toàn, đi chậm và nói chuyện với nhau."
 cat: Nhập môn
 date: 2026-12-30
@@ -104,3 +104,5 @@ Lần đầu thường **vụng về, có lúc buồn cười**, có thể chàn
 ## Lời khuyên cuối
 
 Lần đầu chỉ là lần đầu, không định nghĩa con người bạn. Điều đáng giá nhất là được trải nghiệm với người bạn tin tưởng, theo cách cả hai cùng muốn và an toàn. Nếu chưa sẵn sàng quan hệ mà vẫn muốn tìm hiểu cơ thể mình, bạn có thể bắt đầu với [sextoy dùng bên ngoài cho người chưa quan hệ](post:sextoy-cho-nguoi-chua-quan-he).
+
+Băn khoăn chuyện quan hệ lúc đến tháng? Xem [Quan hệ khi đến kỳ kinh: có sao không, có thai được không?](post:quan-he-khi-den-ky-kinh). Nếu chàng cong lên hoặc cong xuống, xem [Dương vật cong lên, cong xuống: tư thế quan hệ phù hợp cho từng dáng](post:duong-vat-cong-tu-the-phu-hop).

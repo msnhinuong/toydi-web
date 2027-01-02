@@ -1,8 +1,8 @@
 ---
 slug: duong-vat-cong-tu-the-phu-hop
 title: "Dương vật cong lên, cong xuống: tư thế quan hệ phù hợp cho từng dáng"
-seo: "Dương vật cong lên, cong xuống: tư thế nào phù hợp? Hướng dẫn cho cặp đôi"
-excerpt: "Ciu cong lên hay cong xuống đều rất phổ biến và có thể là lợi thế nếu chọn đúng tư thế. Bài viết gợi ý tư thế phù hợp cho dương vật cong lên, cong xuống, mẹo chỉnh góc và khi nào độ cong là dấu hiệu cần đi khám."
+seo: "Dương vật cong lên, cong xuống: tư thế nào hợp?"
+excerpt: "Ciu cong lên hay cong xuống đều phổ biến và có thể là lợi thế. Tư thế phù hợp cho từng kiểu cong, mẹo chỉnh góc và khi nào cần đi khám."
 card: "Cong lên hay cong xuống không phải khuyết điểm. Chọn đúng tư thế, độ cong còn giúp chạm điểm G dễ hơn."
 cat: Cặp đôi
 date: 2026-12-30
